@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Pencil, Trash2 } from "lucide-react";
+import { MoreVertical, Pencil, Trash2 } from "lucide-react";
 import { format, parseISO } from "date-fns";
 import { useSelector } from "react-redux";
 import { ConfirmModal } from "../../../components";
@@ -11,6 +11,13 @@ import useDeleteExpense from "../hooks/useDeleteExpense";
 import type { Expense } from "../types";
 import { canChangeExpense, formatCurrency, formatGbp } from "../utils";
 import ExpenseModal from "./ExpenseModal";
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuItem,
+  DropdownMenuSeparator,
+  DropdownMenuTrigger,
+} from "../../../components/ui/dropdown-menu";
 
 export default function ExpenseList({
   trip,
@@ -42,51 +49,61 @@ export default function ExpenseList({
         {expenses.map((expense) => (
           <li
             key={expense.id}
-            className="flex items-center justify-between gap-3 py-3"
+            className="grid grid-cols-[52px_minmax(0,1fr)_auto_32px] items-center gap-3 py-3"
           >
+            <time
+              dateTime={expense.spentOn}
+              className="text-[13px] text-text-secondary tabular-nums"
+            >
+              {format(parseISO(expense.spentOn), "d MMM")}
+            </time>
             <div className="min-w-0">
-              <p className="font-medium text-text-primary truncate">
+              <h3 className="truncate text-sm font-semibold">
                 {expense.description}
-              </p>
-              <p className="text-xs text-text-secondary">
-                {format(parseISO(expense.spentOn), "d MMM yyyy")} ·{" "}
-                <span className="capitalize">{expense.category}</span> · paid by{" "}
+              </h3>
+              <p className="text-[13px] text-text-secondary">
+                <span className="capitalize">{expense.category}</span> · Paid by{" "}
                 {expense.paidBy?.username ?? "someone"}
                 {linkedName(expense) ? ` · ${linkedName(expense)}` : ""}
               </p>
             </div>
-            <div className="flex items-center gap-2 shrink-0">
-              <div className="text-right">
-                <span className="font-semibold text-text-primary">
-                  {formatCurrency(expense.amount, expense.currency)}
-                </span>
-                {expense.currency !== BASE_CURRENCY && (
-                  <p className="text-xs text-text-secondary">
-                    {formatGbp(expense.amountGbp)}
-                  </p>
-                )}
-              </div>
-              {canChange(expense) && (
-                <>
-                  <button
-                    type="button"
-                    aria-label={`Edit ${expense.description}`}
-                    className="p-1 rounded hover:bg-surface-muted text-text-secondary"
-                    onClick={() => setEditing(expense)}
-                  >
-                    <Pencil size={16} />
-                  </button>
-                  <button
-                    type="button"
-                    aria-label={`Delete ${expense.description}`}
-                    className="p-1 rounded hover:bg-surface-muted text-error"
-                    onClick={() => setDeleting(expense)}
-                  >
-                    <Trash2 size={16} />
-                  </button>
-                </>
+            <div className="text-right">
+              <span className="font-semibold tabular-nums">
+                {formatCurrency(expense.amount, expense.currency)}
+              </span>
+              {expense.currency !== BASE_CURRENCY && (
+                <p className="text-xs text-text-secondary tabular-nums">
+                  {formatGbp(expense.amountGbp)}
+                </p>
               )}
             </div>
+            {canChange(expense) && (
+              <DropdownMenu>
+                <DropdownMenuTrigger
+                  aria-label={`${expense.description} options`}
+                  className="btn-menu p-1.5 text-text-secondary"
+                >
+                  <MoreVertical size={16} />
+                </DropdownMenuTrigger>
+                <DropdownMenuContent align="end" className="min-w-36">
+                  <DropdownMenuItem
+                    onClick={() => setEditing(expense)}
+                    className="flex items-center gap-2"
+                  >
+                    <Pencil size={16} />
+                    Edit
+                  </DropdownMenuItem>
+                  <DropdownMenuSeparator />
+                  <DropdownMenuItem
+                    onClick={() => setDeleting(expense)}
+                    className="flex items-center gap-2 text-error"
+                  >
+                    <Trash2 size={16} />
+                    Delete
+                  </DropdownMenuItem>
+                </DropdownMenuContent>
+              </DropdownMenu>
+            )}
           </li>
         ))}
       </ul>

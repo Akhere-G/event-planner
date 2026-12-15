@@ -67,9 +67,10 @@ test.describe("Budget tab", () => {
 
     await page.goto("/trips/1?activeTab=budget");
 
-    await expect(page.getByText("£0.00 spent of £200.00")).toBeVisible();
+    const budget = page.getByRole("region", { name: "Budget" });
+    await expect(budget).toContainText("£0.00spent of £200.00");
     await expect(
-      page.getByText("No expenses yet. Add the first one to start tracking."),
+      page.getByRole("heading", { name: "No expenses yet" }),
     ).toBeVisible();
 
     await page.getByRole("button", { name: "Add expense" }).first().click();
@@ -79,8 +80,10 @@ test.describe("Budget tab", () => {
 
     await expect(page.getByText("Expense added.")).toBeVisible();
     await expect(page.getByText("Dinner at the harbour")).toBeVisible();
-    await expect(page.getByText("£50.00 spent of £200.00")).toBeVisible();
-    await expect(page.getByText("£150.00 left")).toBeVisible();
-    await expect(page.getByText("owes £25.00")).toBeVisible();
+    await expect(budget).toContainText("£50.00spent of £200.00");
+    await expect(budget).toContainText("£150.00 left · 25% used");
+    await expect(
+      page.getByRole("region", { name: "Balances" }),
+    ).toContainText("owes£25.00");
   });
 });

@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { ArrowRight, Trash2 } from "lucide-react";
+import { Trash2 } from "lucide-react";
 import { format, parseISO } from "date-fns";
 import { useSelector } from "react-redux";
 import { ConfirmModal, StateGate } from "../../../components";
@@ -12,7 +12,7 @@ import { canChangeSettlement, formatGbp } from "../utils";
 
 export default function PaymentsList({ trip }: { trip: Trip }) {
   const userId = useSelector((state: RootState) => state.auth.userId);
-  const { data, isLoading, isError } = useGetSettlementsQuery(trip.id);
+  const { data, isLoading, isError, refetch } = useGetSettlementsQuery(trip.id);
   const { remove } = useDeleteSettlement(trip.id);
   const [deleting, setDeleting] = useState<Settlement | null>(null);
   const payments = data?.data ?? [];
@@ -22,48 +22,56 @@ export default function PaymentsList({ trip }: { trip: Trip }) {
   };
 
   return (
-    <div className="border-t border-surface-border pt-3 flex flex-col gap-2">
-      <h4 className="text-sm font-semibold text-text-secondary">Payments</h4>
+    <section aria-label="Payments" className="flex flex-col gap-1">
+      <div className="section-head">
+        <h2>Payments</h2>
+      </div>
       <StateGate
-        loadingStateProps={{ isLoading }}
-        errorStateProps={{ isError }}
+        loadingStateProps={{
+          isLoading,
+          customSkeleton: <span className="skeleton block h-10" />,
+        }}
+        errorStateProps={{
+          isError,
+          message: "Couldn't load payments",
+          onRetry: refetch,
+        }}
         emptyStateProps={{
           isEmpty: payments.length === 0,
           message: "No payments recorded yet.",
         }}
       >
-        <ul className="flex flex-col gap-2">
+        <ul className="divide-y divide-surface-border">
           {payments.map((payment) => {
             const from = payment.fromUser?.username ?? "Someone";
             const to = payment.toUser?.username ?? "someone";
             return (
               <li
                 key={payment.id}
-                className="flex items-center justify-between gap-2 text-sm"
+                className="flex items-center gap-2.5 py-2.5 text-sm"
               >
-                <div className="min-w-0">
-                  <p className="flex items-center gap-2 text-text-primary">
-                    {from} <ArrowRight size={14} /> {to}
-                  </p>
-                  <p className="text-xs text-text-secondary">
-                    {format(parseISO(payment.settledOn), "d MMM yyyy")}
-                  </p>
-                </div>
-                <div className="flex items-center gap-2 shrink-0">
-                  <span className="font-semibold">
-                    {formatGbp(payment.amountGbp)}
-                  </span>
-                  {canChangeSettlement(trip.role, userId, payment) && (
-                    <button
-                      type="button"
-                      aria-label={`Delete payment from ${from} to ${to}`}
-                      className="p-1 rounded hover:bg-surface-muted text-error"
-                      onClick={() => setDeleting(payment)}
-                    >
-                      <Trash2 size={16} />
-                    </button>
-                  )}
-                </div>
+                <span>
+                  {from} paid {to}
+                </span>
+                <span className="font-semibold tabular-nums">
+                  {formatGbp(payment.amountGbp)}
+                </span>
+                <time
+                  dateTime={payment.settledOn}
+                  className="ml-auto text-[13px] text-text-secondary tabular-nums"
+                >
+                  {format(parseISO(payment.settledOn), "d MMM")}
+                </time>
+                {canChangeSettlement(trip.role, userId, payment) && (
+                  <button
+                    type="button"
+                    aria-label={`Delete payment from ${from} to ${to}`}
+                    className="btn-menu p-1.5 text-text-secondary hover:text-error"
+                    onClick={() => setDeleting(payment)}
+                  >
+                    <Trash2 size={16} />
+                  </button>
+                )}
               </li>
             );
           })}
@@ -77,6 +85,6 @@ export default function PaymentsList({ trip }: { trip: Trip }) {
           confirmAction={handleDelete}
         />
       )}
-    </div>
+    </section>
   );
 }

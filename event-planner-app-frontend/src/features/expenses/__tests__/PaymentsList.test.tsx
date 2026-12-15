@@ -51,9 +51,9 @@ describe("PaymentsList", () => {
     stubApi([payment(1, 5)]);
     renderList("viewer", 9);
 
-    expect(await screen.findByText(/sam\s+kit/)).toBeInTheDocument();
+    expect(await screen.findByText("sam paid kit")).toBeInTheDocument();
     expect(screen.getByText("£12.50")).toBeInTheDocument();
-    expect(screen.getByText("2 Aug 2026")).toBeInTheDocument();
+    expect(screen.getByText("2 Aug")).toBeInTheDocument();
   });
 
   it("says so when no payment has been recorded", async () => {
