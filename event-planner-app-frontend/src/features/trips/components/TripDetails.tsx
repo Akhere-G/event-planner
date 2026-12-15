@@ -13,12 +13,7 @@ import { BudgetPage } from "../../expenses/components";
 import { ProposalsHost, TaskProgressCards } from "../../aiTasks/components";
 
 type TabOption =
-  | "activities"
-  | "tips"
-  | "accommodation"
-  | "flights"
-  | "packing"
-  | "budget";
+  "activities" | "tips" | "accommodation" | "flights" | "packing" | "budget";
 
 const tabs: { name: string; tab: TabOption }[] = [
   { name: "Activities", tab: "activities" },
@@ -46,18 +41,18 @@ export default function TripDetails(trip: Trip) {
 
   return (
     <div className="flex flex-col gap-6">
-      <div className="">
-        <TripSummary
-          isSummary={true}
-          trip={trip}
-          showActions={isAdmin(trip.role)}
-        />
-      </div>
-      {canUserEdit(trip.role) && (
-        <div className="flex justify-end">
-          <EditTripDrawer trip={trip} />
-        </div>
-      )}
+      <TripSummary
+        isSummary={true}
+        trip={trip}
+        showActions={isAdmin(trip.role)}
+        actions={
+          canUserEdit(trip.role) && (
+            <div>
+              <EditTripDrawer trip={trip} />
+            </div>
+          )
+        }
+      />
       <TaskProgressCards tripId={trip.id} />
       {canUserEdit(trip.role) && <ProposalsHost tripId={trip.id} />}
       <div>

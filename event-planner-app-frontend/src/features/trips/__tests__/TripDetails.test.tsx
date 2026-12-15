@@ -5,7 +5,9 @@ import TripDetails from "../components/TripDetails";
 import type { Trip } from "../types";
 import { TRIP } from "../../aiTasks/__tests__/fixtures";
 
-vi.mock("../components/TripSummary", () => ({ default: () => null }));
+vi.mock("../components/TripSummary", () => ({
+  default: ({ actions }: { actions?: React.ReactNode }) => actions,
+}));
 vi.mock("../components/TripActivities", () => ({ default: () => null }));
 vi.mock("../../accommodations/components/AccommodationPage", () => ({
   default: () => null,

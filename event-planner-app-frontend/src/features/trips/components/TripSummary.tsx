@@ -22,7 +22,7 @@ import { isFetchBaseQueryError } from "../../api/utils";
 import { toast } from "sonner";
 import type { RootState } from "../../../store";
 import { ConfirmModal, PlaceImage, UnsplashCredit } from "../../../components";
-import { useState } from "react";
+import { useState, type ReactNode } from "react";
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -49,12 +49,15 @@ interface TripSummaryProps {
   showActions?: boolean;
   hideTitle?: boolean;
   isSummary?: boolean;
+  /** Controls shown under the description, such as the AI edit button. */
+  actions?: ReactNode;
 }
 export default function TripSummary({
   trip,
   showActions,
   hideTitle,
   isSummary,
+  actions,
 }: TripSummaryProps) {
   const [modalOpen, setIsModalOpen] = useState(false);
   const [modalType, setModalType] = useState<ModalType>(null);
@@ -97,130 +100,141 @@ export default function TripSummary({
     }
   };
 
-  return (
-    <div className="relative flex flex-col">
-      {trip.backgroundImageUrl && (
-        <div className="relative">
-          <PlaceImage
-            src={trip.backgroundImageUrl}
-            className="h-40 md:h-56 w-full md:rounded-md md:rounded-b-none"
-          />
-          <UnsplashCredit image={trip} className="absolute bottom-2 right-2" />
-        </div>
-      )}
-      <div
-        className={`${isSummary ? "card" : ""} flex flex-col gap-6 rounded-t-none!`}
-      >
-        <div className="relative flex justify-between items-start">
-          <div>
-            {!hideTitle && <h2 className="title">{name}</h2>}
-            <p className="text-text-secondary">{description}</p>
-          </div>
+  const Heading = isSummary ? "h1" : "h2";
 
-          {isSummary && (
-            <DropdownMenu>
-              <DropdownMenuTrigger className="-mt-2 -mr-4 p-2 btn bg">
-                <MoreVertical size={20} />
-              </DropdownMenuTrigger>
-              <DropdownMenuContent align="end">
-                <DropdownMenuItem
-                  disabled={isRemoveLoading}
-                  onClick={async () => {
-                    const { exportToCalendar } = await import("../utils");
-                    let flights: Flight[] = [];
-                    try {
-                      flights = (await fetchFlights(trip.id).unwrap()).data;
-                    } catch {
-                      toast.error(
-                        "Could not load flights; exporting without them.",
-                      );
-                    }
-                    exportToCalendar(
-                      trip.name,
-                      events,
-                      userMemberships,
-                      flights,
-                    );
-                    posthog?.capture("export_to_calendar", {
-                      trip_id: trip.id,
-                    });
-                  }}
-                  className="flex gap-2 items-center"
+  return (
+    <div className="relative">
+      <div
+        className={`${isSummary ? "card" : ""} grid gap-4 sm:grid-cols-[minmax(0,1fr)_auto]`}
+      >
+        {trip.backgroundImageUrl && (
+          <div className="relative order-first self-start sm:order-none sm:col-start-2 sm:row-start-1">
+            <PlaceImage
+              src={trip.backgroundImageUrl}
+              className="h-40 w-full rounded-md sm:h-32 sm:w-52"
+            />
+            <UnsplashCredit
+              image={trip}
+              className="absolute bottom-1.5 right-1.5"
+            />
+          </div>
+        )}
+        <div className="flex min-w-0 flex-col gap-3">
+          <div className="flex items-start gap-2">
+            {!hideTitle && (
+              <Heading className="text-2xl font-semibold tracking-tight text-text-primary">
+                {name}
+              </Heading>
+            )}
+            {isSummary && (
+              <DropdownMenu>
+                <DropdownMenuTrigger
+                  aria-label="Trip options"
+                  className="btn-menu ml-auto p-2 text-text-secondary"
                 >
-                  <Calendar size={16} />
-                  Export to calendar
-                </DropdownMenuItem>
-                <DropdownMenuItem
-                  onClick={async () => {
-                    const { exportToDoc } = await import("../utils");
-                    exportToDoc(trip, events);
-                    posthog?.capture("export_to_doc", { trip_id: trip.id });
-                  }}
-                  className="flex gap-2 items-center"
-                >
-                  <FileText size={16} />
-                  Export to Word
-                </DropdownMenuItem>
-                {!anonTrip && <TripSyncMenuItem tripId={trip.id} />}
-                {isAdmin(trip.role) && (
-                  <>
-                    <DropdownMenuItem
-                      onClick={handleEdit}
-                      className="flex gap-2 items-center"
-                    >
-                      <Pencil size={16} />
-                      Edit
-                    </DropdownMenuItem>
-                    {!anonTrip && !isDemo && (
-                      <DropdownMenuItem
-                        onClick={() => setModalType("publish")}
-                        className="flex gap-2 items-center"
-                      >
-                        <Globe size={16} />
-                        Publish as template
-                      </DropdownMenuItem>
-                    )}
-                  </>
-                )}
-                {!anonTrip && (
+                  <MoreVertical size={18} />
+                </DropdownMenuTrigger>
+                <DropdownMenuContent align="end">
                   <DropdownMenuItem
                     disabled={isRemoveLoading}
-                    onClick={() => setIsModalOpen(true)}
-                    className="flex gap-2 items-center text-error"
+                    onClick={async () => {
+                      const { exportToCalendar } = await import("../utils");
+                      let flights: Flight[] = [];
+                      try {
+                        flights = (await fetchFlights(trip.id).unwrap()).data;
+                      } catch {
+                        toast.error(
+                          "Could not load flights; exporting without them.",
+                        );
+                      }
+                      exportToCalendar(
+                        trip.name,
+                        events,
+                        userMemberships,
+                        flights,
+                      );
+                      posthog?.capture("export_to_calendar", {
+                        trip_id: trip.id,
+                      });
+                    }}
+                    className="flex gap-2 items-center"
                   >
-                    <SquareArrowRightExit size={16} />
-                    Leave
+                    <Calendar size={16} />
+                    Export to calendar
                   </DropdownMenuItem>
-                )}
-                {isAdmin(trip.role) && (
                   <DropdownMenuItem
-                    onClick={handleDelete}
-                    className="flex gap-2 items-center text-error"
+                    onClick={async () => {
+                      const { exportToDoc } = await import("../utils");
+                      exportToDoc(trip, events);
+                      posthog?.capture("export_to_doc", { trip_id: trip.id });
+                    }}
+                    className="flex gap-2 items-center"
                   >
-                    <Trash size={16} />
-                    Delete
+                    <FileText size={16} />
+                    Export to Word
                   </DropdownMenuItem>
-                )}
-              </DropdownMenuContent>
-            </DropdownMenu>
-          )}
-        </div>
-        <div className="flex justify-between">
-          <div className="flex gap-2 items-center">
-            <Calendar size={20} /> {formatDateRange(startDate, endDate)}
+                  {!anonTrip && <TripSyncMenuItem tripId={trip.id} />}
+                  {isAdmin(trip.role) && (
+                    <>
+                      <DropdownMenuItem
+                        onClick={handleEdit}
+                        className="flex gap-2 items-center"
+                      >
+                        <Pencil size={16} />
+                        Edit
+                      </DropdownMenuItem>
+                      {!anonTrip && !isDemo && (
+                        <DropdownMenuItem
+                          onClick={() => setModalType("publish")}
+                          className="flex gap-2 items-center"
+                        >
+                          <Globe size={16} />
+                          Publish as template
+                        </DropdownMenuItem>
+                      )}
+                    </>
+                  )}
+                  {!anonTrip && (
+                    <DropdownMenuItem
+                      disabled={isRemoveLoading}
+                      onClick={() => setIsModalOpen(true)}
+                      className="flex gap-2 items-center text-error"
+                    >
+                      <SquareArrowRightExit size={16} />
+                      Leave
+                    </DropdownMenuItem>
+                  )}
+                  {isAdmin(trip.role) && (
+                    <DropdownMenuItem
+                      onClick={handleDelete}
+                      className="flex gap-2 items-center text-error"
+                    >
+                      <Trash size={16} />
+                      Delete
+                    </DropdownMenuItem>
+                  )}
+                </DropdownMenuContent>
+              </DropdownMenu>
+            )}
           </div>
-          <div className="flex items-center gap-3">
+          <div className="flex flex-wrap items-center gap-x-3 gap-y-2 text-sm text-text-secondary">
+            <span className="flex items-center gap-1.5 tabular-nums">
+              <Calendar size={16} aria-hidden />
+              {formatDateRange(startDate, endDate)}
+            </span>
             <UserAvatarList users={userMemberships} />
             {showActions && (
               <button
-                className="p-2"
+                className="btn-menu p-1.5 text-text-secondary"
                 aria-label="View Users"
                 onClick={openUsersView}
               >
-                <UserCog aria-hidden />
+                <UserCog size={18} aria-hidden />
               </button>
             )}
           </div>
+          {description && <p className="text-text-secondary">{description}</p>}
+          {actions}
         </div>
       </div>
       {modalOpen && (
