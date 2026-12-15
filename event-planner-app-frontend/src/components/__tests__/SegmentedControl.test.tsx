@@ -47,4 +47,25 @@ describe("SegmentedControl", () => {
 
     expect(onChange).toHaveBeenCalledWith("calendar");
   });
+
+  it("shows a count beside an option when given one", () => {
+    render(
+      <SegmentedControl
+        label="Packing list"
+        options={[
+          { value: "personal", label: "My items", count: 13 },
+          { value: "shared", label: "Group gear", count: 0 },
+        ]}
+        value="personal"
+        onChange={() => {}}
+      />,
+    );
+
+    expect(
+      screen.getByRole("button", { name: "My items 13" }),
+    ).toBeInTheDocument();
+    expect(
+      screen.getByRole("button", { name: "Group gear 0" }),
+    ).toBeInTheDocument();
+  });
 });

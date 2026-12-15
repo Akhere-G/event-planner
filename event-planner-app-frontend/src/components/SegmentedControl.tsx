@@ -4,6 +4,7 @@ export interface SegmentedOption<T extends string> {
   value: T;
   label: string;
   icon?: ReactNode;
+  count?: number;
 }
 
 export default function SegmentedControl<T extends string>({
@@ -28,6 +29,12 @@ export default function SegmentedControl<T extends string>({
         >
           {option.icon}
           {option.label}
+          {option.count !== undefined && " "}
+          {option.count !== undefined && (
+            <span className="text-xs text-text-secondary tabular-nums">
+              {option.count}
+            </span>
+          )}
         </button>
       ))}
     </div>
