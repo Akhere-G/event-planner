@@ -464,6 +464,18 @@
     @apply inline-flex items-center gap-2 rounded-lg border border-brand-primary/30 bg-brand-primary/10 px-3 py-1.5 text-sm font-semibold text-brand-primary;
   }
 
+  .segmented {
+    @apply inline-flex gap-0.5 rounded-lg bg-surface-muted p-0.5;
+  }
+
+  .segmented > button {
+    @apply flex items-center gap-1.5 rounded-md px-3 py-1.5 text-sm font-medium text-text-secondary hover:brightness-100 hover:text-text-primary;
+  }
+
+  .segmented > button[aria-pressed="true"] {
+    @apply bg-surface text-text-primary shadow-sm;
+  }
+
   .btn-menu {
     @apply hover:bg-surface-muted disabled:hover:bg-inherit rounded-md
   }

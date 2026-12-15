@@ -1,19 +1,22 @@
 import { useSearchParams } from "react-router";
-import { Accordion } from "../../../components";
+import {
+  Accordion,
+  SegmentedControl,
+  type SegmentedOption,
+} from "../../../components";
 import { TripCalendar } from "../../calendar/components";
 import { DayList, EventViewToggle } from "../../events/components";
 import WishlistPanel from "../../wishlist/components/WishlistPanel";
 import type { Trip } from "../types";
 import { useEffect } from "react";
 import { usePostHog } from "@posthog/react";
+import { CalendarDays, List } from "lucide-react";
 
 type ActivityView = "list" | "calendar";
 
-// TODO: Use tab group
-
-const viewOptions: { name: string; view: ActivityView }[] = [
-  { name: "List", view: "list" },
-  { name: "Calendar", view: "calendar" },
+const viewOptions: SegmentedOption<ActivityView>[] = [
+  { value: "list", label: "List", icon: <List size={16} /> },
+  { value: "calendar", label: "Calendar", icon: <CalendarDays size={16} /> },
 ];
 
 export default function TripActivities({ trip }: { trip: Trip }) {
@@ -63,36 +66,13 @@ export default function TripActivities({ trip }: { trip: Trip }) {
         />
       </div>
 
-      <div className="flex flex-wrap items-center justify-between gap-2">
-        <div className="flex items-center">
-          {viewOptions.map((option, index) => {
-            let classNames =
-              "btn-secondary px-4 py-2 border-2 border-surface-border border-l-0 rounded-none active:scale-100";
-
-            if (activityView === option.view) {
-              classNames +=
-                " brightness-110 bg-brand-primary/10 border-brand-primary/50 text-text-primary font-bold";
-            }
-            if (index === 0) {
-              classNames += " rounded-l-xl border-l-2";
-            }
-            if (index === viewOptions.length - 1) {
-              classNames += " rounded-r-xl!";
-            }
-
-            return (
-              <button
-                key={option.view}
-                type="button"
-                onClick={() => setActivityView(option.view)}
-                className={classNames}
-                aria-pressed={activityView === option.view}
-              >
-                {option.name}
-              </button>
-            );
-          })}
-        </div>
+      <div className="flex flex-wrap items-center gap-2">
+        <SegmentedControl
+          label="Activities view"
+          options={viewOptions}
+          value={activityView}
+          onChange={setActivityView}
+        />
         {activityView === "list" && <EventViewToggle />}
       </div>
 
