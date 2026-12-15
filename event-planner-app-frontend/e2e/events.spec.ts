@@ -35,11 +35,12 @@ const events = () => [
 const eventCard = (page: Page, name: string) =>
   page.getByTestId("event-card").filter({ hasText: name });
 
-async function openTrip(page: Page, role: string) {
+async function openTrip(page: Page, role: string, now?: Date) {
   const stored = events();
   const deleted: number[] = [];
 
   await mockApiDefaults(page);
+  if (now) await page.clock.setFixedTime(now);
   await mockAuth(page, { signedIn: true });
   await mockTrip(page, buildTrip({ role }));
   await page.route("**/api/itineraries/1/events", (route) =>
@@ -98,5 +99,67 @@ test.describe("Trip events", () => {
     ).toBeVisible();
     await expect(page.getByRole("menuitem", { name: "Delete" })).toHaveCount(0);
     await expect(page.getByRole("menuitem", { name: "Edit" })).toHaveCount(0);
+  });
+
+  test("opens the first day and lets each day be collapsed and reopened", async ({
+    page,
+  }) => {
+    await openTrip(page, "viewer");
+
+    const firstDay = page.getByRole("button", { name: /Day 1.*2 events/ });
+    await expect(firstDay).toHaveAttribute("aria-expanded", "true");
+    await expect(eventCard(page, "Louvre visit")).toBeVisible();
+    await expect(
+      page.getByRole("button", { name: /Day 2.*No events/ }),
+    ).toHaveAttribute("aria-expanded", "false");
+
+    await firstDay.click();
+    await expect(firstDay).toHaveAttribute("aria-expanded", "false");
+    await expect(eventCard(page, "Louvre visit")).toBeHidden();
+
+    await firstDay.click();
+    await expect(eventCard(page, "Louvre visit")).toBeVisible();
+  });
+
+  test("puts each day's menu at the end of its row", async ({ page }) => {
+    await openTrip(page, "viewer");
+
+    const menu = page.getByRole("button", { name: "Day 1 options" });
+    const row = menu.locator("xpath=..");
+    const rowBox = (await row.boundingBox())!;
+    const menuBox = (await menu.boundingBox())!;
+
+    expect(rowBox.x + rowBox.width - (menuBox.x + menuBox.width)).toBeLessThan(
+      2,
+    );
+  });
+
+  test("opens today's day while the trip is under way", async ({ page }) => {
+    await openTrip(page, "viewer", new Date("2026-08-02T10:00:00"));
+
+    await expect(
+      page.getByRole("button", { name: /Day 2.*\(Today\)/ }),
+    ).toHaveAttribute("aria-expanded", "true");
+    await expect(
+      page.getByRole("button", { name: /Day 1.*2 events/ }),
+    ).toHaveAttribute("aria-expanded", "false");
+  });
+
+  test("offers directions from one event to the next", async ({ page }) => {
+    await openTrip(page, "viewer");
+
+    await expect(page.getByRole("button", { name: "Directions" })).toHaveCount(
+      1,
+    );
+    const maps = page.getByRole("link", { name: "Open in Maps" });
+    await expect(maps).toHaveAttribute(
+      "href",
+      /origin=Rue%20de%20Rivoli%2C%20Paris&destination=Port%20de%20la%20Bourdonnais%2C%20Paris&travelmode=walking/,
+    );
+
+    await page
+      .getByRole("combobox", { name: "Travel mode" })
+      .selectOption("TRANSIT");
+    await expect(maps).toHaveAttribute("href", /travelmode=transit/);
   });
 });
