@@ -1,5 +1,6 @@
 import { describe, expect, it, vi } from "vitest";
 import { screen } from "@testing-library/react";
+import userEvent from "@testing-library/user-event";
 import { renderWithProviders } from "../../../test-utils/renderWithProviders";
 import TripDetails from "../components/TripDetails";
 import type { Trip } from "../types";
@@ -48,5 +49,25 @@ describe("TripDetails", () => {
     expect(
       screen.queryByRole("button", { name: "Ask AI to edit" }),
     ).not.toBeInTheDocument();
+  });
+
+  it("marks the open tab and switches tabs", async () => {
+    renderAs("viewer");
+
+    expect(screen.getByRole("button", { name: "Activities" })).toHaveAttribute(
+      "aria-pressed",
+      "true",
+    );
+
+    await userEvent.click(screen.getByRole("button", { name: "Budget" }));
+
+    expect(screen.getByRole("button", { name: "Budget" })).toHaveAttribute(
+      "aria-pressed",
+      "true",
+    );
+    expect(screen.getByRole("button", { name: "Activities" })).toHaveAttribute(
+      "aria-pressed",
+      "false",
+    );
   });
 });

@@ -476,6 +476,18 @@
     @apply bg-surface text-text-primary shadow-sm;
   }
 
+  .tabs {
+    @apply flex overflow-x-auto border-b border-surface-border;
+  }
+
+  .tabs > button {
+    @apply -mb-px shrink-0 rounded-none border-b-2 border-transparent px-3 py-2 text-sm font-medium whitespace-nowrap text-text-secondary hover:brightness-100 hover:text-text-primary;
+  }
+
+  .tabs > button[aria-pressed="true"] {
+    @apply border-brand-primary text-text-primary;
+  }
+
   .btn-menu {
     @apply hover:bg-surface-muted disabled:hover:bg-inherit rounded-md
   }

@@ -56,34 +56,17 @@ export default function TripDetails(trip: Trip) {
       <TaskProgressCards tripId={trip.id} />
       {canUserEdit(trip.role) && <ProposalsHost tripId={trip.id} />}
       <div>
-        <div className="ml-auto w-full mb-4 flex items-center overflow-x-scroll">
-          {tabs.map((tab, i) => {
-            let classNames =
-              "btn-secondary px-4 py-2 border-2 border-surface-border border-l-0 rounded-none active:scale-100 ";
-
-            if (activeTab === tab.tab) {
-              classNames +=
-                " brightness-110 bg-brand-primary/10 border-brand-primary/50 text-text-primary font-bold";
-            }
-            if (i === 0) {
-              classNames += " rounded-l-xl border-l-2";
-            }
-
-            if (i === tabs.length - 1) {
-              classNames += " rounded-r-xl!";
-            }
-            return (
-              <button
-                key={tab.name}
-                type="button"
-                onClick={() => setActiveTab(tab.tab)}
-                className={classNames}
-                aria-pressed={activeTab === tab.tab}
-              >
-                {tab.name}
-              </button>
-            );
-          })}
+        <div className="tabs mb-4">
+          {tabs.map((tab) => (
+            <button
+              key={tab.name}
+              type="button"
+              onClick={() => setActiveTab(tab.tab)}
+              aria-pressed={activeTab === tab.tab}
+            >
+              {tab.name}
+            </button>
+          ))}
         </div>
 
         <div className="w-full">
