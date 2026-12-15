@@ -70,7 +70,7 @@ test.describe("Trip events", () => {
     await expect(louvre).toContainText("12:00");
     await expect(eventCard(page, "Seine dinner cruise")).toBeVisible();
 
-    await louvre.getByRole("button", { expanded: false }).first().click();
+    await page.getByRole("button", { name: "Louvre visit options" }).click();
     await page.getByRole("menuitem", { name: "Delete" }).click();
     await page
       .getByRole("dialog", { name: "Delete 'Louvre visit'" })
@@ -92,9 +92,9 @@ test.describe("Trip events", () => {
     await expect(louvre).toContainText("9:30");
     await expect(page.getByTitle("Change event times")).toHaveCount(0);
 
-    await louvre.getByRole("button", { expanded: false }).first().click();
+    await page.getByRole("button", { name: "Louvre visit options" }).click();
     await expect(
-      page.getByRole("menuitem", { name: "Copy Address" }),
+      page.getByRole("menuitem", { name: "Copy address" }),
     ).toBeVisible();
     await expect(page.getByRole("menuitem", { name: "Delete" })).toHaveCount(0);
     await expect(page.getByRole("menuitem", { name: "Edit" })).toHaveCount(0);
