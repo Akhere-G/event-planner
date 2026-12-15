@@ -20,11 +20,9 @@ export default function DayList({
       loadingStateProps={{ isLoading }}
       errorStateProps={{ isError, showReload: true }}
     >
-      <div className="flex flex-col gap-4">
+      <div className="card p-0 divide-y divide-surface-border">
         {days.map((day) => (
-          <div key={day.date} className="card p-0 ">
-            <DayCard day={day} canEdit={canUserEdit(role)} />
-          </div>
+          <DayCard key={day.date} day={day} canEdit={canUserEdit(role)} />
         ))}
       </div>
     </StateGate>

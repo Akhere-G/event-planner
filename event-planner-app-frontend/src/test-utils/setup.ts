@@ -44,6 +44,22 @@ if (typeof document.elementFromPoint !== "function") {
   document.elementFromPoint = () => null;
 }
 
+// The Maps script isn't loaded in tests; route code only reads the travel modes.
+if (typeof (globalThis as { google?: unknown }).google === "undefined") {
+  Object.defineProperty(globalThis, "google", {
+    value: {
+      maps: {
+        TravelMode: {
+          DRIVING: "DRIVING",
+          TRANSIT: "TRANSIT",
+          WALKING: "WALKING",
+        },
+      },
+    },
+    configurable: true,
+  });
+}
+
 afterEach(() => {
   cleanup();
   localStorage.clear();
