@@ -1,23 +1,14 @@
 import { mockApi } from "../../../test-utils/mockApi";
 import type { Day, Event } from "../types";
+import { TRIP_ID, ok, trip } from "../../../test-utils/tripFixtures";
 
-export const TRIP_ID = 5;
-export const TRIP_ROUTE = `/trips/${TRIP_ID}`;
-export const TRIP_PATH = "/trips/:tripId";
-
-export function trip(role: string) {
-  return {
-    id: TRIP_ID,
-    name: "Paris",
-    destination: "Paris",
-    timezone: "Europe/Paris",
-    role,
-    startDate: "2026-08-01",
-    endDate: "2026-08-03",
-    latitude: 0,
-    longitude: 0,
-  };
-}
+export {
+  TRIP_ID,
+  TRIP_PATH,
+  TRIP_ROUTE,
+  ok,
+  trip,
+} from "../../../test-utils/tripFixtures";
 
 export function event(id: number, overrides: Partial<Event> = {}): Event {
   return {
@@ -45,8 +36,6 @@ export function day(events: Event[], overrides: Partial<Day> = {}): Day {
     ...overrides,
   };
 }
-
-const ok = (data: unknown) => ({ success: true, message: "ok", data });
 
 /** Answers every request the trip page's day and event components make. */
 export function mockTripApi(role: string, events: Event[] = []) {
