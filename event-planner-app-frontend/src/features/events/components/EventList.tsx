@@ -35,16 +35,17 @@ export default function EventList({ events }: { events: Event[] }) {
         message: "Nothing planned yet.",
       }}
     >
-      <div className="flex flex-col gap-2 mb-4">
+      {/* The line runs down the middle of the gap between the time column and the cards. */}
+      <ol className="relative mb-4 flex flex-col before:absolute before:top-4 before:bottom-4 before:left-[57px] before:w-0.5 before:bg-surface-border">
         {events.map((event, i) => (
-          <div key={event.id} id={`event-card-${event.id}`}>
+          <li key={event.id} id={`event-card-${event.id}`}>
             <EventCard event={event} />
             {i !== events.length - 1 && (
               <EventActions from={event} to={events[i + 1]} />
             )}
-          </div>
+          </li>
         ))}
-      </div>
+      </ol>
     </StateGate>
   );
 }

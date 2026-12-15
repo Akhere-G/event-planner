@@ -1,17 +1,22 @@
 import { ExternalLink, Route } from "lucide-react";
 import { setRoutes } from "../../maps/service/mapSlice";
-import { useDispatch } from "react-redux";
+import { useDispatch, useSelector } from "react-redux";
 import type { Event } from "../types";
 import { useState } from "react";
 import { TravelModes } from "../../maps/constants";
 import { usePostHog } from "@posthog/react";
 import { useParams } from "react-router";
+import { selectIsCompactView } from "../service/eventViewSlice";
 
 export default function EventActions({ from, to }: { from: Event; to: Event }) {
   const tripId = Number(useParams()?.tripId);
-  const [mode, setMode] = useState(google?.maps?.TravelMode?.WALKING ?? "");
+  // Not read from google.maps: the Maps script may not have loaded yet.
+  const [mode, setMode] = useState(
+    TravelModes[0].value as google.maps.TravelMode,
+  );
   const dispatch = useDispatch();
   const posthog = usePostHog();
+  const isCompact = useSelector(selectIsCompactView);
 
   const mapsUrl = `https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent(from.address)}&destination=${encodeURIComponent(to.address)}&travelmode=${mode.toLowerCase()}`;
 
@@ -21,36 +26,43 @@ export default function EventActions({ from, to }: { from: Event; to: Event }) {
       trip_id: tripId,
     });
   };
+
   return (
-    <div className="flex justify-start items-center gap-2">
+    <div
+      className={`relative flex flex-wrap items-center gap-1 pl-17 text-sm text-text-secondary ${isCompact ? "py-0.5" : "py-2"}`}
+    >
+      <span
+        aria-hidden
+        className="absolute left-[55px] top-1/2 size-1.5 -translate-y-1/2 rounded-full bg-surface-border"
+      />
       <button
+        type="button"
         onClick={handleGetDirections}
-        className="btn p-1 transition-colors hover:bg-surface-muted flex gap-1 items-center"
+        className="btn-menu flex items-center gap-1.5 px-2 py-1 text-sm font-medium text-text-secondary"
       >
-        <Route size={12} />
-        <span className="text-xs font-normal">Directions</span>
+        <Route size={14} />
+        Directions
       </button>
-      <div>
-        <select
-          className="flex-0 text-xs p-0 border-none "
-          onChange={(e) => setMode(e.target.value as google.maps.TravelMode)}
-        >
-          {TravelModes.map((mode) => (
-            <option key={mode.value} value={mode.value}>
-              {mode.title}
-            </option>
-          ))}
-        </select>
-      </div>
+      <select
+        aria-label="Travel mode"
+        value={mode}
+        className="w-auto rounded-md border border-surface-border bg-surface px-1.5 py-1 text-sm text-text-secondary"
+        onChange={(e) => setMode(e.target.value as google.maps.TravelMode)}
+      >
+        {TravelModes.map((travelMode) => (
+          <option key={travelMode.value} value={travelMode.value}>
+            {travelMode.title}
+          </option>
+        ))}
+      </select>
       <a
         href={mapsUrl}
         target="_blank"
         rel="noreferrer"
-        className="btn p-1 hover:bg-brand-secondary/10 rounded transition-colors text-brand-secondary flex gap-1 text-xs items-center "
-        title="Open in Google Maps"
+        className="flex items-center gap-1 rounded-md px-2 py-1 text-sm no-underline! hover:bg-brand-primary/10"
       >
-        <span>Open in Maps</span>
-        <ExternalLink size={12} />
+        <span className="sr-only sm:not-sr-only">Open in Maps</span>
+        <ExternalLink size={14} />
       </a>
     </div>
   );
