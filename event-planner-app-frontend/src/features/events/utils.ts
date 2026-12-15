@@ -1,4 +1,12 @@
-import { addDays, differenceInDays, format } from "date-fns";
+import {
+  addDays,
+  differenceInDays,
+  format,
+  isAfter,
+  isBefore,
+  isSameDay,
+  startOfToday,
+} from "date-fns";
 import type { Day, Event } from "./types";
 
 export function makeDays(
@@ -104,4 +112,20 @@ export function mergeDays(existing: Day[], incoming: Day[]): Day[] {
       ? previous
       : merged;
   });
+}
+
+export function getDefaultOpenDate(startDate: string, endDate: string): string {
+  const today = startOfToday();
+  const tripStart = new Date(startDate);
+  const tripEnd = new Date(endDate);
+
+  if (
+    isSameDay(today, tripStart) ||
+    isSameDay(today, tripEnd) ||
+    (isAfter(today, tripStart) && isBefore(today, tripEnd))
+  ) {
+    return format(today, "yyyy-MM-dd");
+  }
+
+  return format(tripStart, "yyyy-MM-dd");
 }
