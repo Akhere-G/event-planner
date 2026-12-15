@@ -73,7 +73,7 @@ export default function TripActivities({ trip }: { trip: Trip }) {
           value={activityView}
           onChange={setActivityView}
         />
-        {activityView === "list" && <EventViewToggle />}
+        <EventViewToggle />
       </div>
 
       {activityView === "list" ? (
