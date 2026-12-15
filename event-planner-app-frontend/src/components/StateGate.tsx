@@ -44,10 +44,7 @@ export default function StateGate({
   } else if (errorStateProps?.isError) {
     mainContent = (
       <div className={containerClasses}>
-        <ErrorState
-          message={errorStateProps?.message}
-          showReload={errorStateProps?.showReload}
-        />
+        <ErrorState {...errorStateProps} />
       </div>
     );
   } else if (emptyStateProps?.isEmpty) {

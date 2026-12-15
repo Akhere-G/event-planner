@@ -488,6 +488,22 @@
     @apply border-brand-primary text-text-primary;
   }
 
+  .btn-sm {
+    @apply inline-flex items-center gap-1.5 px-3 py-1.5 text-sm font-medium;
+  }
+
+  .skeleton {
+    @apply rounded-md bg-surface-muted animate-pulse motion-reduce:animate-none;
+  }
+
+  .section-head {
+    @apply flex items-center gap-3;
+  }
+
+  .section-head > h2 {
+    @apply text-base font-semibold;
+  }
+
   .btn-menu {
     @apply hover:bg-surface-muted disabled:hover:bg-inherit rounded-md
   }
