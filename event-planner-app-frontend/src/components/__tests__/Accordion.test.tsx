@@ -32,4 +32,24 @@ describe("Accordion", () => {
 
     expect(screen.getByLabelText("Draft")).toHaveValue("half written");
   });
+
+  it("keeps its actions outside the toggle, so using them leaves it as it is", async () => {
+    const user = userEvent.setup();
+    render(
+      <Accordion
+        TitleComponent={() => <span>Day 1</span>}
+        ContentComponent={() => <p>Day 1 events</p>}
+        ActionsComponent={() => <button>Day 1 options</button>}
+      />,
+    );
+    const toggle = screen.getByRole("button", { name: "Day 1" });
+    const actions = screen.getByRole("button", { name: "Day 1 options" });
+
+    expect(toggle).not.toContainElement(actions);
+    await user.click(actions);
+    expect(toggle).toHaveAttribute("aria-expanded", "false");
+
+    await user.click(toggle);
+    expect(toggle).toHaveAttribute("aria-expanded", "true");
+  });
 });
