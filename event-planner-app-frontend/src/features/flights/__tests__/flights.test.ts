@@ -5,7 +5,6 @@ import {
   flightSearchSchema,
 } from "../schemas/flightSchema";
 import {
-  directFlightSummary,
   flightCardId,
   flightDetailsText,
   flightExpensePrefill,
@@ -128,13 +127,6 @@ describe("flight display helpers", () => {
   it("formats prices in whole pounds", () => {
     expect(formatGbp(57)).toBe("£57");
     expect(formatGbp(1234)).toBe("£1,234");
-  });
-
-  it("summarises a direct flight with its luggage notes", () => {
-    expect(directFlightSummary([])).toBe("Direct flight");
-    expect(directFlightSummary(["1 cabin bag included"])).toBe(
-      "Direct flight · 1 cabin bag included",
-    );
   });
 });
 

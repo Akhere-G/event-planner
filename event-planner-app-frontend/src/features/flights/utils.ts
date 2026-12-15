@@ -110,10 +110,6 @@ export const formatGbp = (amount: number) =>
     maximumFractionDigits: 0,
   }).format(amount);
 
-/** Every saved flight is a single nonstop leg; luggage notes follow when listed. */
-export const directFlightSummary = (luggage: string[]) =>
-  ["Direct flight", ...luggage].join(" · ");
-
 const stopsLabel = (stops: number) => {
   if (stops === 0) return "Direct flight";
   return stops === 1 ? "1 stop" : `${stops} stops`;
@@ -203,3 +199,25 @@ export const groupFlightsIntoJourneys = (flights: Flight[]) => {
 
 export const savedJourneyDetailsText = (journey: Flight[]) =>
   journey.map(flightDetailsText).join("\n\n");
+
+export const savedJourneyDurationMinutes = (journey: Flight[]) =>
+  differenceInMinutes(
+    new Date(journey[journey.length - 1].arriveAt),
+    new Date(journey[0].departAt),
+  );
+
+/** Each leg's own notes, once each, in flight order. */
+export const savedJourneyNotes = (journey: Flight[]) => {
+  const notes: string[] = [];
+  for (const flight of journey) {
+    if (flight.notes && !notes.includes(flight.notes)) notes.push(flight.notes);
+  }
+  return notes;
+};
+
+export const savedJourneyDateLabel = (journey: Flight[]) =>
+  formatInTimeZone(
+    journey[0].departAt,
+    journey[0].departureTimezone,
+    "EEE d MMM",
+  );

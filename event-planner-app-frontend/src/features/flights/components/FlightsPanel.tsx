@@ -1,21 +1,30 @@
-import { useEffect, useMemo, useState } from "react";
-import { Search } from "lucide-react";
+import { Fragment, useEffect, useMemo, useState } from "react";
+import { Plane, Search } from "lucide-react";
 import { StateGate } from "../../../components";
 import type { Trip } from "../../trips/types";
 import { canUserEdit } from "../../users/utils";
 import { useGetFlightsQuery } from "../flightApiSlice";
 import type { Flight } from "../types";
-import { flightCardId } from "../utils";
-import FlightCard from "./FlightCard";
+import {
+  flightCardId,
+  groupFlightsIntoJourneys,
+  savedJourneyDateLabel,
+} from "../utils";
 import FlightSearchSection from "./FlightSearchSection";
+import FlightsSkeleton from "./FlightsSkeleton";
+import SavedJourneyCard from "./SavedJourneyCard";
 
 const HIGHLIGHT_DURATION_MS = 3000;
 
+const countLabel = (count: number, noun: string) =>
+  `${count} ${noun}${count === 1 ? "" : "s"}`;
+
 export default function FlightsPanel({ trip }: { trip: Trip }) {
-  const { data, isLoading, error } = useGetFlightsQuery(trip.id);
+  const { data, isLoading, isError, refetch } = useGetFlightsQuery(trip.id);
   const [isSearchOpen, setIsSearchOpen] = useState(false);
   const canEdit = canUserEdit(trip.role);
   const flights = useMemo(() => data?.data ?? [], [data]);
+  const journeys = useMemo(() => groupFlightsIntoJourneys(flights), [flights]);
   const [scrollTargetId, setScrollTargetId] = useState<number | null>(null);
   const [highlightedIds, setHighlightedIds] = useState<number[]>([]);
 
@@ -49,50 +58,74 @@ export default function FlightsPanel({ trip }: { trip: Trip }) {
     return () => clearTimeout(timer);
   }, [highlightedIds]);
 
-  return (
-    <StateGate
-      loadingStateProps={{ isLoading, message: "Loading flights..." }}
-      errorStateProps={{ isError: !!error, message: "Failed to load flights" }}
-      emptyStateProps={{
-        height: 100,
-        isEmpty: flights.length === 0 && !isSearchOpen,
-        message: "No flights added yet",
-        actions: canEdit
-          ? [
-              {
-                text: "Search for a flight",
-                onClick: () => setIsSearchOpen(true),
-              },
-            ]
-          : [],
-      }}
-    >
-      <div className="space-y-4 pb-4">
-        {flights.length > 0 && (
-          <h2 className="text-sm font-bold text-text-main">
-            {flights.length === 1 ? "Saved flight" : "Saved flights"}
-          </h2>
-        )}
-        <div className="space-y-4">
-          {flights.map((flight) => (
-            <FlightCard
-              key={flight.id}
-              flight={flight}
-              trip={trip}
-              canEdit={canEdit}
-              isHighlighted={highlightedIds.includes(flight.id)}
-            />
-          ))}
-        </div>
+  const openSearch = () => setIsSearchOpen(true);
+  const isEmpty = flights.length === 0;
+  const searchButton = canEdit && !isSearchOpen && (
+    <button type="button" onClick={openSearch} className="btn-primary btn-sm">
+      <Search size={14} aria-hidden="true" />
+      Search flights
+    </button>
+  );
 
-        {canEdit && !isSearchOpen && (
-          <button
-            onClick={() => setIsSearchOpen(true)}
-            className="btn-primary flex items-center gap-2"
-          >
-            <Search size={18} />
-            Search for flights
-          </button>
+  return (
+    <section aria-label="Flights" className="flex flex-col gap-2 pb-4">
+      {!isEmpty && !isError && (
+        <div className="section-head">
+          <h2>Flights</h2>
+          {!isLoading && (
+            <span className="text-sm text-text-secondary tabular-nums">
+              {countLabel(journeys.length, "journey")} ·{" "}
+              {countLabel(flights.length, "flight")}
+            </span>
+          )}
+          <div className="ml-auto">{searchButton}</div>
+        </div>
+      )}
+      <StateGate
+        loadingStateProps={{ isLoading, customSkeleton: <FlightsSkeleton /> }}
+        errorStateProps={{
+          isError,
+          message: "Couldn't load flights",
+          description:
+            "Check your connection and try again. Your saved flights are safe.",
+          onRetry: refetch,
+        }}
+        emptyStateProps={{
+          isEmpty: isEmpty && !isSearchOpen,
+          icon: Plane,
+          message: "No flights yet",
+          description:
+            "Search by route or flight number and save the flights you're taking. They'll show here and on each day's timeline.",
+          actions: canEdit
+            ? [
+                {
+                  text: "Search flights",
+                  icon: Search,
+                  className: "btn-primary",
+                  onClick: openSearch,
+                },
+              ]
+            : [],
+        }}
+      >
+        {journeys.length > 0 && (
+          <ol className="flex flex-col">
+            {journeys.map((journey) => (
+              <Fragment key={journey[0].id}>
+                <li className="pt-2 text-[13px] font-semibold text-text-secondary">
+                  {savedJourneyDateLabel(journey)}
+                </li>
+                <SavedJourneyCard
+                  trip={trip}
+                  journey={journey}
+                  canEdit={canEdit}
+                  isHighlighted={journey.some((flight) =>
+                    highlightedIds.includes(flight.id),
+                  )}
+                />
+              </Fragment>
+            ))}
+          </ol>
         )}
 
         {canEdit && isSearchOpen && (
@@ -102,7 +135,7 @@ export default function FlightsPanel({ trip }: { trip: Trip }) {
             onSaved={handleSaved}
           />
         )}
-      </div>
-    </StateGate>
+      </StateGate>
+    </section>
   );
 }
