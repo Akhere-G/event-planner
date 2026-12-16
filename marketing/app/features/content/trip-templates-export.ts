@@ -17,7 +17,7 @@ export const tripTemplatesExportFeature: FeaturePage = {
     featureScreenshot(
       "trip-templates-export-1",
       "Publish as template dialog explaining what a template includes and excludes, with title, region and description fields",
-      "Publishing explains exactly what's shared: events, accommodation, shared packing and wishlist places, but never members, expenses or flights.",
+      "Publishing explains exactly what's shared: events, hotels, shared packing and wishlist places, but never members, expenses or flights.",
     ),
     featureScreenshot(
       "google-calendar-sync-1",

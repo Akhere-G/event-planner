@@ -17,7 +17,7 @@ export const groupExpensesFeature: FeaturePage = {
   screenshots: [
     featureScreenshot(
       "group-expenses-1",
-      "Trip budget showing £461.63 spent of £600, spending by category, balances per person and suggested payments",
+      "Trip budget showing £461.50 spent of £600, spending by category, balances per person and suggested payments",
       "The budget view: spending by category, each person's balance and the repayments that settle the group.",
     ),
     featureScreenshot(

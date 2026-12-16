@@ -16,7 +16,7 @@ export const directionsFeature: FeaturePage = {
   screenshots: [
     featureScreenshot(
       "directions-1",
-      "Map route from a Lisbon hostel to Time Out Market with a 12 minute, 0.9 km leg and step-by-step directions",
+      "Map route from a Lisbon hostel to Time Out Market with a 14 minute, 1 km leg and step-by-step directions",
       "View all routes walks through the day leg by leg, starting from your accommodation.",
     ),
   ],

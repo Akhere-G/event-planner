@@ -17,7 +17,7 @@ import {
 const SCREENSHOTS = [
   {
     src: "/screenshots/triptrack-calendar.png",
-    alt: "A month calendar of a Lisbon trip beside a map of the planned places.",
+    alt: "A week calendar of a Lisbon trip beside a map of the planned places.",
     caption: "The trip schedule as a calendar, next to its places on the map.",
   },
   {
@@ -42,7 +42,7 @@ const SCREENSHOTS = [
   },
   {
     src: "/screenshots/triptrack-routes.png",
-    alt: "A day's events with a walking route drawn on the map between two of them and step-by-step directions below.",
+    alt: "A day's events with a walking route from the hostel drawn on the map and step-by-step directions below.",
     caption: "Routes between events are drawn on the map, with walking or transit directions.",
   },
 ] as const;

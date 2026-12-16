@@ -47,7 +47,7 @@ export const tripCalendarFeature: FeaturePage = {
     "Everyone in the group sees the same calendar, which updates when someone changes the plan.",
   ],
   limits: [
-    "The in-app calendar shows events and flights. Accommodation stays on its own tab.",
+    "The in-app calendar shows events and flights. Hotels have their own tab.",
     "To see the trip in another calendar app, use Google Calendar sync or the .ics export.",
   ],
   faqs: [
