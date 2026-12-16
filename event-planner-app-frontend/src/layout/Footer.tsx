@@ -168,7 +168,7 @@ const Footer = ({ isAuthenticated }: { isAuthenticated: boolean }) => {
 
         <div className="border-t border-surface-border  pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-xs text-text-secondary">
-            &copy; {year} Task Manager. Built for focused minds.
+            &copy; {year} TripTrack. Built for travellers.
           </p>
           <div className="flex gap-6 text-xs text-text-secondary">
             <Link
