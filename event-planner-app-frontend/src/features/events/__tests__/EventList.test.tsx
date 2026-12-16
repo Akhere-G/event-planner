@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { screen } from "@testing-library/react";
+import userEvent from "@testing-library/user-event";
 import { renderWithProviders } from "../../../test-utils/renderWithProviders";
 import EventList from "../components/EventList";
 import type { Event } from "../types";
@@ -14,20 +15,25 @@ function renderList(events: Event[]) {
 }
 
 describe("EventList", () => {
-  it("puts directions between each event and the next", async () => {
+  it("offers directions to the next event from every event but the last", async () => {
     renderList([event(1), event(2), event(3)]);
 
+    await userEvent.click(
+      await screen.findByRole("button", { name: "Event 2 options" }),
+    );
     expect(
-      await screen.findAllByRole("button", { name: "Directions" }),
-    ).toHaveLength(2);
-  });
+      await screen.findByRole("menuitem", { name: "Directions to Event 3" }),
+    ).toBeInTheDocument();
+    await userEvent.keyboard("{Escape}");
 
-  it("has no directions for a single event", async () => {
-    renderList([event(1)]);
-
-    expect((await screen.findAllByText("Event 1")).length).toBeGreaterThan(0);
+    await userEvent.click(
+      screen.getByRole("button", { name: "Event 3 options" }),
+    );
     expect(
-      screen.queryByRole("button", { name: "Directions" }),
+      await screen.findByRole("menuitem", { name: "Open in Maps" }),
+    ).toBeInTheDocument();
+    expect(
+      screen.queryByRole("menuitem", { name: /^Directions to/ }),
     ).not.toBeInTheDocument();
   });
 

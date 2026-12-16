@@ -148,18 +148,21 @@ test.describe("Trip events", () => {
   test("offers directions from one event to the next", async ({ page }) => {
     await openTrip(page, "viewer");
 
-    await expect(page.getByRole("button", { name: "Directions" })).toHaveCount(
-      1,
-    );
-    const maps = page.getByRole("link", { name: "Open in Maps" });
-    await expect(maps).toHaveAttribute(
-      "href",
-      /origin=Rue%20de%20Rivoli%2C%20Paris&destination=Port%20de%20la%20Bourdonnais%2C%20Paris&travelmode=walking/,
-    );
+    await page.getByRole("button", { name: "Louvre visit options" }).click();
+    await expect(
+      page.getByRole("menuitem", { name: "Directions to Seine dinner cruise" }),
+    ).toBeVisible();
+    await page.keyboard.press("Escape");
+    await expect(page.getByRole("menu")).toHaveCount(0);
 
     await page
-      .getByRole("combobox", { name: "Travel mode" })
-      .selectOption("TRANSIT");
-    await expect(maps).toHaveAttribute("href", /travelmode=transit/);
+      .getByRole("button", { name: "Seine dinner cruise options" })
+      .click();
+    await expect(
+      page.getByRole("menuitem", { name: "Open in Maps" }),
+    ).toBeVisible();
+    await expect(
+      page.getByRole("menuitem", { name: /^Directions to/ }),
+    ).toHaveCount(0);
   });
 });

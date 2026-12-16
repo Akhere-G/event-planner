@@ -5,6 +5,7 @@ import {
   Eye,
   MapPin,
   MoreVertical,
+  Route,
   Trash,
 } from "lucide-react";
 import { format } from "date-fns";
@@ -27,7 +28,12 @@ import { useGetTripQuery } from "../../trips/services/tripsApiSlice";
 import { toast } from "sonner";
 import EditEventDatesModal from "./EditEventDatesModal";
 import { useDispatch, useSelector } from "react-redux";
-import { setIsMapView, setSelectedEvent } from "../../maps/service/mapSlice";
+import {
+  setIsMapView,
+  setRoutes,
+  setSelectedEvent,
+} from "../../maps/service/mapSlice";
+import { usePostHog } from "@posthog/react";
 import EditEventModal from "./EditEventModal";
 import { ExpenseChip } from "../../expenses/components";
 import {
@@ -40,10 +46,12 @@ import {
 
 export default function EventCard({
   event,
+  next,
   onDelete = () => {},
   onEdit = () => {},
 }: {
   event: Event;
+  next?: Event;
   onDelete?: () => void;
   onEdit?: () => void;
 }) {
@@ -66,6 +74,7 @@ export default function EventCard({
   });
 
   const dispatch = useDispatch();
+  const posthog = usePostHog();
   const isCompact = useSelector(selectIsCompactView);
 
   const updateEventData = async (newData: Partial<Event>) => {
@@ -98,6 +107,12 @@ export default function EventCard({
       `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(event.name)},${encodeURIComponent(event.address)}`,
       "_blank",
     );
+  };
+
+  const handleDirections = (to: Event) => {
+    // The route modal lets the user switch travel mode, so start on walking.
+    dispatch(setRoutes([{ from: event, to, mode: "WALKING" }]));
+    posthog?.capture("route_directions_viewed", { trip_id: tripId });
   };
 
   if (!trip) return null;
@@ -136,6 +151,15 @@ export default function EventCard({
           <ExternalLink size={16} />
           Open in Maps
         </DropdownMenuItem>
+        {next && (
+          <DropdownMenuItem
+            onClick={() => handleDirections(next)}
+            className="flex gap-2 items-center"
+          >
+            <Route size={16} />
+            Directions to {next.name}
+          </DropdownMenuItem>
+        )}
         {canEdit && (
           <>
             <DropdownMenuSeparator />

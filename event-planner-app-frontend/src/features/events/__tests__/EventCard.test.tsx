@@ -16,11 +16,19 @@ const louvre = event(1, {
   description: "Book ahead",
 });
 
-async function renderCard(role: string, view: EventViewMode = "detailed") {
-  mockTripApi(role, [louvre]);
-  const store = createTestStore();
+const eiffel = event(2, {
+  name: "Eiffel Tower",
+  address: "Port de la Bourdonnais, Paris",
+});
+
+async function renderCard(
+  role: string,
+  view: EventViewMode = "detailed",
+  store = createTestStore(),
+) {
+  mockTripApi(role, [louvre, eiffel]);
   store.dispatch(setEventViewMode(view));
-  renderWithProviders(<EventCard event={louvre} />, {
+  renderWithProviders(<EventCard event={louvre} next={eiffel} />, {
     store,
     route: TRIP_ROUTE,
     path: TRIP_PATH,
@@ -36,6 +44,7 @@ describe("EventCard", () => {
       "View",
       "Copy address",
       "Open in Maps",
+      "Directions to Eiffel Tower",
       "Edit",
       "Delete",
     ]) {
@@ -90,5 +99,19 @@ describe("EventCard", () => {
     expect(
       screen.getByTestId("event-card").querySelector("img"),
     ).not.toBeNull();
+  });
+
+  it("shows walking directions to the next event on the map", async () => {
+    const store = createTestStore();
+    await userEvent.click(await renderCard("viewer", "detailed", store));
+    await userEvent.click(
+      await screen.findByRole("menuitem", {
+        name: "Directions to Eiffel Tower",
+      }),
+    );
+
+    expect(store.getState().map.routes).toEqual([
+      { from: louvre, to: eiffel, mode: "WALKING" },
+    ]);
   });
 });
