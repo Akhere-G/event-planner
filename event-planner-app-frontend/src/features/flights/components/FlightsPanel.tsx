@@ -70,7 +70,7 @@ export default function FlightsPanel({ trip }: { trip: Trip }) {
   return (
     <section aria-label="Flights" className="flex flex-col gap-2 pb-4">
       {!isEmpty && !isError && (
-        <div className="section-head">
+        <div className="card section-head">
           <h2>Flights</h2>
           {!isLoading && (
             <span className="text-sm text-text-secondary tabular-nums">
@@ -81,61 +81,67 @@ export default function FlightsPanel({ trip }: { trip: Trip }) {
           <div className="ml-auto">{searchButton}</div>
         </div>
       )}
-      <StateGate
-        loadingStateProps={{ isLoading, customSkeleton: <FlightsSkeleton /> }}
-        errorStateProps={{
-          isError,
-          message: "Couldn't load flights",
-          description:
-            "Check your connection and try again. Your saved flights are safe.",
-          onRetry: refetch,
-        }}
-        emptyStateProps={{
-          isEmpty: isEmpty && !isSearchOpen,
-          icon: Plane,
-          message: "No flights yet",
-          description:
-            "Search by route or flight number and save the flights you're taking. They'll show here and on each day's timeline.",
-          actions: canEdit
-            ? [
-                {
-                  text: "Search flights",
-                  icon: Search,
-                  className: "btn-primary",
-                  onClick: openSearch,
-                },
-              ]
-            : [],
-        }}
-      >
-        {journeys.length > 0 && (
-          <ol className="flex flex-col">
-            {journeys.map((journey) => (
-              <Fragment key={journey[0].id}>
-                <li className="pt-2 text-[13px] font-semibold text-text-secondary">
-                  {savedJourneyDateLabel(journey)}
-                </li>
-                <SavedJourneyCard
-                  trip={trip}
-                  journey={journey}
-                  canEdit={canEdit}
-                  isHighlighted={journey.some((flight) =>
-                    highlightedIds.includes(flight.id),
-                  )}
-                />
-              </Fragment>
-            ))}
-          </ol>
-        )}
-
-        {canEdit && isSearchOpen && (
-          <FlightSearchSection
-            trip={trip}
-            onClose={() => setIsSearchOpen(false)}
-            onSaved={handleSaved}
-          />
-        )}
-      </StateGate>
+      {canEdit && isSearchOpen && (
+        <FlightSearchSection
+          trip={trip}
+          onClose={() => setIsSearchOpen(false)}
+          onSaved={handleSaved}
+        />
+      )}
+      {!(isEmpty && isSearchOpen) && (
+        <div className="card py-2">
+          <StateGate
+            loadingStateProps={{
+              isLoading,
+              customSkeleton: <FlightsSkeleton />,
+            }}
+            errorStateProps={{
+              isError,
+              message: "Couldn't load flights",
+              description:
+                "Check your connection and try again. Your saved flights are safe.",
+              onRetry: refetch,
+            }}
+            emptyStateProps={{
+              isEmpty: isEmpty && !isSearchOpen,
+              icon: Plane,
+              message: "No flights yet",
+              description:
+                "Search by route or flight number and save the flights you're taking. They'll show here and on each day's timeline.",
+              actions: canEdit
+                ? [
+                    {
+                      text: "Search flights",
+                      icon: Search,
+                      className: "btn-primary",
+                      onClick: openSearch,
+                    },
+                  ]
+                : [],
+            }}
+          >
+            {journeys.length > 0 && (
+              <ol className="flex flex-col">
+                {journeys.map((journey) => (
+                  <Fragment key={journey[0].id}>
+                    <li className="pt-2 text-[13px] font-semibold text-text-secondary not-first:mt-2 not-first:border-t not-first:border-surface-border not-first:pt-4">
+                      {savedJourneyDateLabel(journey)}
+                    </li>
+                    <SavedJourneyCard
+                      trip={trip}
+                      journey={journey}
+                      canEdit={canEdit}
+                      isHighlighted={journey.some((flight) =>
+                        highlightedIds.includes(flight.id),
+                      )}
+                    />
+                  </Fragment>
+                ))}
+              </ol>
+            )}
+          </StateGate>
+        </div>
+      )}
     </section>
   );
 }
