@@ -75,7 +75,11 @@ export default function PackingItemForm({
           <option key={category} value={category} />
         ))}
       </datalist>
-      <button type="submit" className="btn-primary btn-sm h-10" disabled={isLoading}>
+      <button
+        type="submit"
+        className="btn-primary btn-sm h-10"
+        disabled={isLoading}
+      >
         <Plus size={14} aria-hidden="true" />
         {isLoading ? "Adding..." : "Add"}
       </button>

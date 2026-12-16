@@ -164,7 +164,15 @@ export default function PackingPage({ trip }: { trip: Trip }) {
         )}
       </div>
       <StateGate
-        loadingStateProps={{ isLoading, customSkeleton: <PackingSkeleton /> }}
+        containerClasses="card"
+        loadingStateProps={{
+          isLoading,
+          customSkeleton: (
+            <div className="card">
+              <PackingSkeleton />
+            </div>
+          ),
+        }}
         errorStateProps={{
           isError,
           message: "Couldn't load your packing list",
@@ -174,9 +182,9 @@ export default function PackingPage({ trip }: { trip: Trip }) {
         }}
       >
         {items.length === 0 ? (
-          emptyList
+          <div className="card py-0">{emptyList}</div>
         ) : (
-          <div className="flex items-center gap-3 text-sm">
+          <div className="card flex items-center gap-3 text-sm">
             <span>
               <b className="tabular-nums">
                 {packed} of {items.length}
@@ -198,13 +206,19 @@ export default function PackingPage({ trip }: { trip: Trip }) {
             </div>
           </div>
         )}
-        <PackingItemForm
-          key={list}
-          isShared={isShared}
-          submitAction={handleAdd}
-          isLoading={isAdding}
-        />
-        <PackingItems packingItems={items} tripId={trip.id} />
+        <div className="card">
+          <PackingItemForm
+            key={list}
+            isShared={isShared}
+            submitAction={handleAdd}
+            isLoading={isAdding}
+          />
+        </div>
+        {items.length > 0 && (
+          <div className="card py-2">
+            <PackingItems packingItems={items} tripId={trip.id} />
+          </div>
+        )}
       </StateGate>
     </section>
   );
