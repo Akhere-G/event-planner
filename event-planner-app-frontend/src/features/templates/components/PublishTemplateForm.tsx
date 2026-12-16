@@ -87,10 +87,10 @@ export default function PublishTemplateForm({
     <>
       <p>
         Anyone can view and copy a template without logging in. It includes your
-        events, stays, shared packing items and wishlist places, with dates made
-        relative to the start. Members, expenses, flights and personal packing
-        items are never included. Republish to refresh it after you change the
-        trip.
+        events, hotels, shared packing items and wishlist places, with dates
+        made relative to the start. Members, expenses, flights and personal
+        packing items are never included. Republish to refresh it after you
+        change the trip.
       </p>
       {isPublished && status.slug && (
         <p>

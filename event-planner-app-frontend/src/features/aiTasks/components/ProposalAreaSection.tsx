@@ -30,8 +30,8 @@ const AREAS: Record<
     Icon: Luggage,
   },
   accommodation: {
-    title: "Accommodation",
-    subtitle: "Stays and room details",
+    title: "Hotels",
+    subtitle: "Check-in, check-out and address",
     Icon: BedDouble,
   },
   wishlist_item: {

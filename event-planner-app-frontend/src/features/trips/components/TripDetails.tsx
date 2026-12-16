@@ -18,7 +18,7 @@ type TabOption =
 const tabs: { name: string; tab: TabOption }[] = [
   { name: "Activities", tab: "activities" },
   { name: "Tips", tab: "tips" },
-  { name: "Accommodation", tab: "accommodation" },
+  { name: "Hotels", tab: "accommodation" },
   { name: "Flights", tab: "flights" },
   { name: "Budget", tab: "budget" },
   { name: "Packing", tab: "packing" },

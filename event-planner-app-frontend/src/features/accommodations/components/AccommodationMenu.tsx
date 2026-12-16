@@ -52,13 +52,13 @@ export default function AccommodationMenu({
         accommodationId: accommodation.id,
       }).unwrap();
       setIsDeleteModalOpen(false);
-      toast.success("Successfully deleted accommodation.");
+      toast.success("Hotel deleted.");
       onDeleted?.();
     } catch (err) {
       if (isApiError(err)) {
         return toast.error(err.data.message);
       }
-      toast.error("Could not delete accommodation.");
+      toast.error("Could not delete the hotel.");
     }
   };
 

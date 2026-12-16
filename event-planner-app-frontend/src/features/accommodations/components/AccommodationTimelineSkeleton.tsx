@@ -2,7 +2,7 @@ export default function AccommodationTimelineSkeleton() {
   return (
     <ol
       aria-busy="true"
-      aria-label="Loading accommodation"
+      aria-label="Loading hotels"
       className="relative flex flex-col gap-3.5 pl-21"
     >
       {[0, 1].map((row) => (

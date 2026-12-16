@@ -26,7 +26,7 @@ export default function UpdateAccommodationModal({
     <ConfirmModal
       open={open}
       onOpenChange={onOpenChange}
-      title="Update Accommodation"
+      title="Edit hotel"
       hideButtons
     >
       {accommodation && (

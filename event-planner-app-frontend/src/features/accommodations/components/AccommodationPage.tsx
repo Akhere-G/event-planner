@@ -53,10 +53,10 @@ export default function AccommodationPage({
   const openForm = () => setShowAddForm(true);
 
   return (
-    <section aria-label="Accommodation" className="flex flex-col gap-2">
+    <section aria-label="Hotels" className="flex flex-col gap-2">
       {!isEmpty && !isError && (
         <div className="section-head">
-          <h2>Where you're staying</h2>
+          <h2>Hotels</h2>
           {!isLoading && accommodations.length > 0 && (
             <span className="text-sm text-text-secondary tabular-nums">
               {nights} {nights === 1 ? "night" : "nights"}
@@ -69,7 +69,7 @@ export default function AccommodationPage({
               className="btn-primary btn-sm ml-auto"
             >
               <Plus size={14} aria-hidden="true" />
-              Add accommodation
+              Add hotel
             </button>
           )}
         </div>
@@ -81,7 +81,7 @@ export default function AccommodationPage({
         }}
         errorStateProps={{
           isError,
-          message: "Couldn't load accommodation",
+          message: "Couldn't load hotels",
           description:
             "Check your connection and try again. Nothing you've added has been lost.",
           onRetry: refetch,
@@ -89,13 +89,13 @@ export default function AccommodationPage({
         emptyStateProps={{
           isEmpty,
           icon: BedDouble,
-          message: "No accommodation yet",
+          message: "No hotels yet",
           description:
-            "Add where you're staying and it appears here in check-in order, with its address on the map.",
+            "Add a hotel and it appears here in check-in order, with its address on the map.",
           actions: editable
             ? [
                 {
-                  text: "Add accommodation",
+                  text: "Add hotel",
                   icon: Plus,
                   className: "btn-primary",
                   onClick: openForm,

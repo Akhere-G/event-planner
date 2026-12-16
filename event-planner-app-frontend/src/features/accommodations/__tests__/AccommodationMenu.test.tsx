@@ -57,7 +57,7 @@ describe("AccommodationMenu", () => {
     expect(writeText).toHaveBeenCalledWith("3 Rua Augusta, Lisbon");
   });
 
-  it("deletes the accommodation once confirmed", async () => {
+  it("deletes the hotel once confirmed", async () => {
     const onDeleted = vi.fn();
     const { requests } = await openMenu("editor", onDeleted);
 
@@ -65,7 +65,7 @@ describe("AccommodationMenu", () => {
       await screen.findByRole("menuitem", { name: "Delete" }),
     );
     await userEvent.click(
-      await screen.findByRole("button", { name: "Delete accommodation" }),
+      await screen.findByRole("button", { name: "Delete hotel" }),
     );
 
     await waitFor(() => expect(onDeleted).toHaveBeenCalledOnce());

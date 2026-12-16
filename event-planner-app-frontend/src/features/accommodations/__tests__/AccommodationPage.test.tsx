@@ -47,7 +47,7 @@ const alfama = accommodation(1, {
 afterEach(() => vi.unstubAllGlobals());
 
 describe("AccommodationPage", () => {
-  it("lists accommodation in check-in order with nights and check-out", async () => {
+  it("lists hotels in check-in order with nights and check-out", async () => {
     renderPage("viewer", ok([sintra, alfama] satisfies Accommodation[]));
 
     await screen.findByText("Memmo Alfama");
@@ -61,11 +61,11 @@ describe("AccommodationPage", () => {
     expect(screen.getByText("3 nights")).toBeInTheDocument();
   });
 
-  it("lets an editor add accommodation but not a viewer", async () => {
+  it("lets an editor add a hotel but not a viewer", async () => {
     renderPage("editor", ok([alfama]));
 
     await userEvent.click(
-      await screen.findByRole("button", { name: "Add accommodation" }),
+      await screen.findByRole("button", { name: "Add hotel" }),
     );
     expect(
       screen.getByRole("form", { name: "Accommodation form" }),
@@ -77,19 +77,17 @@ describe("AccommodationPage", () => {
 
     await screen.findByText("Memmo Alfama");
     expect(
-      screen.queryByRole("button", { name: "Add accommodation" }),
+      screen.queryByRole("button", { name: "Add hotel" }),
     ).not.toBeInTheDocument();
   });
 
-  it("invites an editor to add the first accommodation", async () => {
+  it("invites an editor to add the first hotel", async () => {
     renderPage("editor", ok([]));
 
     expect(
-      await screen.findByRole("heading", { name: "No accommodation yet" }),
+      await screen.findByRole("heading", { name: "No hotels yet" }),
     ).toBeInTheDocument();
-    await userEvent.click(
-      screen.getByRole("button", { name: "Add accommodation" }),
-    );
+    await userEvent.click(screen.getByRole("button", { name: "Add hotel" }));
     expect(
       screen.getByRole("form", { name: "Accommodation form" }),
     ).toBeInTheDocument();
@@ -103,7 +101,7 @@ describe("AccommodationPage", () => {
     });
 
     expect(await screen.findByRole("alert")).toHaveTextContent(
-      "Couldn't load accommodation",
+      "Couldn't load hotels",
     );
     await userEvent.click(screen.getByRole("button", { name: "Try again" }));
     expect(await screen.findByText("Memmo Alfama")).toBeInTheDocument();

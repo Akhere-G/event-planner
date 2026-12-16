@@ -35,7 +35,7 @@ const splitOptions = [
 const linkOptions = [
   { name: "Not linked", value: "none" },
   { name: "An event", value: "event" },
-  { name: "An accommodation", value: "accommodation" },
+  { name: "A hotel", value: "accommodation" },
   { name: "A flight", value: "flight" },
 ];
 
@@ -247,12 +247,12 @@ export default function ExpenseForm({
         )}
         {link === "accommodation" && (
           <FormSelect
-            label="Accommodation"
+            label="Hotel"
             errorMessage={formState.errors.accommodationId?.message}
             {...register("accommodationId")}
             value={watch("accommodationId") ?? ""}
             options={[
-              { name: "Choose an accommodation", value: "" },
+              { name: "Choose a hotel", value: "" },
               ...accommodations.map((a) => ({
                 name: a.name,
                 value: String(a.id),

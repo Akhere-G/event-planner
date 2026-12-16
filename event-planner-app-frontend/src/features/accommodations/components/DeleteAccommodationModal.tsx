@@ -18,8 +18,8 @@ export default function DeleteAccommodationModal({
     <ConfirmModal
       open={open}
       onOpenChange={onOpenChange}
-      title="Delete accommodation"
-      confirmText="Delete accommodation"
+      title="Delete hotel"
+      confirmText="Delete hotel"
       confirmAction={onConfirm}
     >
       <div className="py-4">
