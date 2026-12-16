@@ -21,6 +21,7 @@ export default function BudgetPage({ trip }: { trip: Trip }) {
   return (
     <StateGate
       loadingStateProps={{ isLoading, customSkeleton: <BudgetSkeleton /> }}
+      containerClasses="card"
       errorStateProps={{
         isError,
         message: "Couldn't load the budget",
@@ -29,31 +30,33 @@ export default function BudgetPage({ trip }: { trip: Trip }) {
         onRetry: refetch,
       }}
     >
-      <div className="flex flex-col gap-8 pb-4">
+      <div className="flex flex-col gap-4 pb-4">
         <BudgetSummary trip={trip} expenses={expenses} />
 
         {expenses.length === 0 ? (
-          <EmptyState
-            icon={Receipt}
-            message="No expenses yet"
-            description="Add what the group spends, who paid and how to split it. Balances and suggested payments work themselves out."
-            actions={
-              canEdit
-                ? [
-                    {
-                      text: "Add expense",
-                      icon: Plus,
-                      className: "btn-primary",
-                      onClick: openForm,
-                    },
-                  ]
-                : []
-            }
-          />
+          <div className="card">
+            <EmptyState
+              icon={Receipt}
+              message="No expenses yet"
+              description="Add what the group spends, who paid and how to split it. Balances and suggested payments work themselves out."
+              actions={
+                canEdit
+                  ? [
+                      {
+                        text: "Add expense",
+                        icon: Plus,
+                        className: "btn-primary",
+                        onClick: openForm,
+                      },
+                    ]
+                  : []
+              }
+            />
+          </div>
         ) : (
           <>
             <BalancesPanel trip={trip} />
-            <section aria-label="Expenses" className="flex flex-col gap-1">
+            <section aria-label="Expenses" className="card flex flex-col gap-1">
               <div className="section-head">
                 <h2>Expenses</h2>
                 <span className="text-sm text-text-secondary tabular-nums">

@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { ArrowRight, HandCoins } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { useSelector } from "react-redux";
 import { StateGate } from "../../../components";
 import type { RootState } from "../../../store";
@@ -18,9 +18,7 @@ const balanceLabel = (netGbp: number) => {
 export default function BalancesPanel({ trip }: { trip: Trip }) {
   const userId = useSelector((state: RootState) => state.auth.userId);
   const { data, isLoading, isError, refetch } = useGetBalancesQuery(trip.id);
-  const [settling, setSettling] = useState<{ suggestion?: Transfer } | null>(
-    null,
-  );
+  const [suggestion, setSuggestion] = useState<Transfer | null>(null);
 
   const balances = data?.data;
   const canMarkPaid = (t: Transfer) =>
@@ -29,19 +27,9 @@ export default function BalancesPanel({ trip }: { trip: Trip }) {
     balances?.balances.find((b) => b.userId === id)?.username ?? "Unknown";
 
   return (
-    <section aria-label="Balances" className="flex flex-col gap-3">
+    <section aria-label="Balances" className="card flex flex-col gap-3">
       <div className="section-head">
         <h2>Balances</h2>
-        {canUserEdit(trip.role) && (
-          <button
-            type="button"
-            className="btn-secondary btn-sm ml-auto"
-            onClick={() => setSettling({})}
-          >
-            <HandCoins size={14} aria-hidden="true" />
-            Record payment
-          </button>
-        )}
       </div>
       <StateGate
         loadingStateProps={{
@@ -111,7 +99,7 @@ export default function BalancesPanel({ trip }: { trip: Trip }) {
                   <button
                     type="button"
                     className="btn-menu btn-sm text-brand-primary"
-                    onClick={() => setSettling({ suggestion: t })}
+                    onClick={() => setSuggestion(t)}
                   >
                     Mark paid
                   </button>
@@ -121,12 +109,12 @@ export default function BalancesPanel({ trip }: { trip: Trip }) {
           </ul>
         )}
       </StateGate>
-      {settling && (
+      {suggestion && (
         <SettlementModal
           open
-          onOpenChange={(open) => !open && setSettling(null)}
+          onOpenChange={(open) => !open && setSuggestion(null)}
           trip={trip}
-          suggestion={settling.suggestion}
+          suggestion={suggestion}
         />
       )}
     </section>

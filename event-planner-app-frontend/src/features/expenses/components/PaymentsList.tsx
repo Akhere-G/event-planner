@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Trash2 } from "lucide-react";
+import { HandCoins, Trash2 } from "lucide-react";
 import { format, parseISO } from "date-fns";
 import { useSelector } from "react-redux";
 import { ConfirmModal, StateGate } from "../../../components";
@@ -9,12 +9,15 @@ import useDeleteSettlement from "../hooks/useDeleteSettlement";
 import { useGetSettlementsQuery } from "../services/expenseApiSlice";
 import type { Settlement } from "../types";
 import { canChangeSettlement, formatGbp } from "../utils";
+import { canUserEdit } from "../../users/utils";
+import SettlementModal from "./SettlementModal";
 
 export default function PaymentsList({ trip }: { trip: Trip }) {
   const userId = useSelector((state: RootState) => state.auth.userId);
   const { data, isLoading, isError, refetch } = useGetSettlementsQuery(trip.id);
   const { remove } = useDeleteSettlement(trip.id);
   const [deleting, setDeleting] = useState<Settlement | null>(null);
+  const [isRecording, setIsRecording] = useState(false);
   const payments = data?.data ?? [];
 
   const handleDelete = async () => {
@@ -22,9 +25,19 @@ export default function PaymentsList({ trip }: { trip: Trip }) {
   };
 
   return (
-    <section aria-label="Payments" className="flex flex-col gap-1">
-      <div className="section-head">
+    <section aria-label="Payments" className="card flex flex-col gap-1">
+      <div className="section-head justify-between">
         <h2>Payments</h2>
+        {canUserEdit(trip.role) && (
+          <button
+            type="button"
+            className="btn-secondary btn-sm"
+            onClick={() => setIsRecording(true)}
+          >
+            <HandCoins size={14} aria-hidden="true" />
+            Record payment
+          </button>
+        )}
       </div>
       <StateGate
         loadingStateProps={{
@@ -77,6 +90,9 @@ export default function PaymentsList({ trip }: { trip: Trip }) {
           })}
         </ul>
       </StateGate>
+      {isRecording && (
+        <SettlementModal open onOpenChange={setIsRecording} trip={trip} />
+      )}
       {deleting && (
         <ConfirmModal
           open

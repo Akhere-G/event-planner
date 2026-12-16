@@ -101,4 +101,23 @@ describe("PaymentsList", () => {
       );
     });
   });
+
+  it("offers an editor a way to record a payment", async () => {
+    stubApi([]);
+    renderList("editor", 9);
+
+    expect(
+      await screen.findByRole("button", { name: "Record payment" }),
+    ).toBeInTheDocument();
+  });
+
+  it("hides recording a payment from a viewer", async () => {
+    stubApi([]);
+    renderList("viewer", 9);
+
+    await screen.findByText("No payments recorded yet.");
+    expect(
+      screen.queryByRole("button", { name: "Record payment" }),
+    ).not.toBeInTheDocument();
+  });
 });

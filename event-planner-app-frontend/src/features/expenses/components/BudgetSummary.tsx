@@ -52,7 +52,7 @@ export default function BudgetSummary({
   };
 
   return (
-    <section aria-label="Budget" className="flex flex-col">
+    <section aria-label="Budget" className="card flex flex-col">
       <div className="flex items-baseline gap-2">
         <span className="text-3xl font-semibold tracking-tight tabular-nums">
           {formatGbp(spent)}

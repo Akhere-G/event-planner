@@ -1,6 +1,10 @@
 export default function BudgetSkeleton() {
   return (
-    <div aria-busy="true" aria-label="Loading budget" className="flex flex-col">
+    <div
+      aria-busy="true"
+      aria-label="Loading budget"
+      className="card flex flex-col"
+    >
       <span className="skeleton h-7.5 w-45" />
       <span className="skeleton mt-3 h-2 rounded-full" />
       <span className="skeleton mt-2 h-3 w-30" />
