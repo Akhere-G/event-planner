@@ -16,8 +16,8 @@ export const accommodationFeature: FeaturePage = {
   screenshots: [
     featureScreenshot(
       "accommodation-1",
-      "Accommodation tab listing two Lisbon hostels with address, dates, description and an add expense link",
-      "Each accommodation card holds the address, dates, notes and the cost the group is splitting.",
+      "Hotels tab listing two Lisbon hostels with address, check-in and check-out dates, description and an add expense link",
+      "Each hotel entry holds the address, dates, notes and the cost the group is splitting.",
     ),
   ],
   summary:
