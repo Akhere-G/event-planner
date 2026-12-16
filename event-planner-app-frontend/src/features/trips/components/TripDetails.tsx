@@ -13,7 +13,12 @@ import { BudgetPage } from "../../expenses/components";
 import { ProposalsHost, TaskProgressCards } from "../../aiTasks/components";
 
 type TabOption =
-  "activities" | "tips" | "accommodation" | "flights" | "packing" | "budget";
+  | "activities"
+  | "tips"
+  | "accommodation"
+  | "flights"
+  | "packing"
+  | "budget";
 
 const tabs: { name: string; tab: TabOption }[] = [
   { name: "Activities", tab: "activities" },
@@ -56,17 +61,25 @@ export default function TripDetails(trip: Trip) {
       <TaskProgressCards tripId={trip.id} />
       {canUserEdit(trip.role) && <ProposalsHost tripId={trip.id} />}
       <div>
-        <div className="tabs mb-4">
-          {tabs.map((tab) => (
-            <button
-              key={tab.name}
-              type="button"
-              onClick={() => setActiveTab(tab.tab)}
-              aria-pressed={activeTab === tab.tab}
-            >
-              {tab.name}
-            </button>
-          ))}
+        <div className="tabs mb-4  overflow-y-visible overflow-x-scroll border-none">
+          {tabs.map((tab, index) => {
+            const isActive = activeTab === tab.tab;
+            const isFirst = index === 0;
+            const isLast = index === tabs.length - 1;
+            return (
+              <button
+                key={tab.name}
+                type="button"
+                className={`w-18.75 bg-surface border-b-4! border-solid!  ${isActive ? "border-b-brand-secondary font-bold" : ""}
+                ${isFirst ? "rounded-l-md" : ""}
+                ${isLast ? "rounded-r-md" : ""}`}
+                onClick={() => setActiveTab(tab.tab)}
+                aria-pressed={isActive}
+              >
+                {tab.name}
+              </button>
+            );
+          })}
         </div>
 
         <div className="w-full">
