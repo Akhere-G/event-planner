@@ -55,7 +55,7 @@ export default function AccommodationPage({
   return (
     <section aria-label="Hotels" className="flex flex-col gap-2">
       {!isEmpty && !isError && (
-        <div className="section-head">
+        <div className="card section-head">
           <h2>Hotels</h2>
           {!isLoading && accommodations.length > 0 && (
             <span className="text-sm text-text-secondary tabular-nums">
@@ -74,37 +74,8 @@ export default function AccommodationPage({
           )}
         </div>
       )}
-      <StateGate
-        loadingStateProps={{
-          isLoading,
-          customSkeleton: <AccommodationTimelineSkeleton />,
-        }}
-        errorStateProps={{
-          isError,
-          message: "Couldn't load hotels",
-          description:
-            "Check your connection and try again. Nothing you've added has been lost.",
-          onRetry: refetch,
-        }}
-        emptyStateProps={{
-          isEmpty,
-          icon: BedDouble,
-          message: "No hotels yet",
-          description:
-            "Add a hotel and it appears here in check-in order, with its address on the map.",
-          actions: editable
-            ? [
-                {
-                  text: "Add hotel",
-                  icon: Plus,
-                  className: "btn-primary",
-                  onClick: openForm,
-                },
-              ]
-            : [],
-        }}
-      >
-        {showAddForm && (
+      {showAddForm && (
+        <div className="card">
           <AccommodationForm
             tripId={trip.id}
             cityBounds={cityBounds}
@@ -114,19 +85,54 @@ export default function AccommodationPage({
             tripStart={trip.startDate}
             tripEnd={trip.endDate}
           />
-        )}
-        {accommodations.length > 0 && (
-          <ol className="relative flex flex-col gap-3.5 pl-21 before:absolute before:left-16.5 before:top-2 before:bottom-2 before:w-0.5 before:bg-surface-border">
-            {accommodations.map((accommodation) => (
-              <AccommodationTimelineItem
-                key={accommodation.id}
-                trip={trip}
-                accommodation={accommodation}
-              />
-            ))}
-          </ol>
-        )}
-      </StateGate>
+        </div>
+      )}
+      {!(showAddForm && accommodations.length === 0) && (
+        <div className="card">
+          <StateGate
+            loadingStateProps={{
+              isLoading,
+              customSkeleton: <AccommodationTimelineSkeleton />,
+            }}
+            errorStateProps={{
+              isError,
+              message: "Couldn't load hotels",
+              description:
+                "Check your connection and try again. Nothing you've added has been lost.",
+              onRetry: refetch,
+            }}
+            emptyStateProps={{
+              isEmpty,
+              icon: BedDouble,
+              message: "No hotels yet",
+              description:
+                "Add a hotel and it appears here in check-in order, with its address on the map.",
+              actions: editable
+                ? [
+                    {
+                      text: "Add hotel",
+                      icon: Plus,
+                      className: "btn-primary",
+                      onClick: openForm,
+                    },
+                  ]
+                : [],
+            }}
+          >
+            {accommodations.length > 0 && (
+              <ol className="relative flex flex-col gap-3.5 pl-21 before:absolute before:left-16.5 before:top-2 before:bottom-2 before:w-0.5 before:bg-surface-border">
+                {accommodations.map((accommodation) => (
+                  <AccommodationTimelineItem
+                    key={accommodation.id}
+                    trip={trip}
+                    accommodation={accommodation}
+                  />
+                ))}
+              </ol>
+            )}
+          </StateGate>
+        </div>
+      )}
     </section>
   );
 }
