@@ -16,12 +16,12 @@ export const packingListsFeature: FeaturePage = {
   screenshots: [
     featureScreenshot(
       "packing-lists-1",
-      "Packing checklist with My Items and Group Gear tabs, a Smart generate button and items grouped by category",
+      "Packing checklist with My items and Group gear tabs, a Generate packing list button and items grouped by category",
       "Personal items and group gear in separate tabs, grouped by category with a packed count.",
     ),
   ],
   summary:
-    "Packing lists split into My Items, which only you see, and Group Gear, which the whole trip shares. Add items by category, tick them off as you pack, or let Smart generate suggest a list.",
+    "Packing lists split into My items, which only you see, and Group gear, which the whole trip shares. Add items by category, tick them off as you pack, or use Generate packing list to get suggestions.",
   steps: [
     {
       title: "Add items",
@@ -29,7 +29,7 @@ export const packingListsFeature: FeaturePage = {
     },
     {
       title: "Generate a starting list",
-      body: "Smart generate suggests packing items for the trip. They arrive as a proposal for you to approve.",
+      body: "Generate packing list suggests items for the trip. They arrive as a proposal for you to approve.",
     },
     {
       title: "Tick things off",
@@ -49,12 +49,12 @@ export const packingListsFeature: FeaturePage = {
     {
       question: "Can other people see my packing list?",
       answer:
-        "No. Items in My Items are only visible to you. Items in Group Gear are shared with the trip.",
+        "No. Items in My items are only visible to you. Items in Group gear are shared with the trip.",
     },
     {
       question: "Can TripTrack suggest what to pack?",
       answer:
-        "Yes. Smart generate creates suggestions as a proposal, and you choose which to add.",
+        "Yes. Generate packing list creates suggestions as a proposal, and you choose which to add.",
     },
   ],
   relatedFeatureSlugs: ["ai-proposals", "collaboration-roles", "trip-templates-export"],

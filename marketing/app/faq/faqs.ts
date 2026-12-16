@@ -191,7 +191,7 @@ export const faqGroups: FaqGroup[] = [
       {
         question: "Can other members see my packing list?",
         answer:
-          "Items in My Items are private to you. Items in Group Gear are shared with everyone on the trip.",
+          "Items in My items are private to you. Items in Group gear are shared with everyone on the trip.",
         featureSlugs: ["packing-lists"],
       },
       {
