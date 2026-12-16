@@ -8,7 +8,7 @@ import { Lightbulb, Sparkles } from "lucide-react";
 
 function TipsSkeleton({ destination }: { destination: string }) {
   return (
-    <div className="flex flex-col gap-2">
+    <div className="flex flex-col gap-2 py-4">
       <p
         role="status"
         className="flex items-center gap-2 text-sm text-text-secondary"
@@ -48,7 +48,7 @@ export default function TripInsights({ trip }: { trip: Trip }) {
   return (
     <section className="flex flex-col gap-2" aria-label="Tips">
       {!isError && (isFetching || insights.length > 0) && (
-        <div className="section-head">
+        <div className="card section-head">
           <h2>Tips for {trip.destination}</h2>
           {!isFetching && (
             <span className="text-sm text-text-secondary tabular-nums">
@@ -57,36 +57,38 @@ export default function TripInsights({ trip }: { trip: Trip }) {
           )}
         </div>
       )}
-      <StateGate
-        loadingStateProps={{
-          isLoading: isFetching,
-          customSkeleton: <TipsSkeleton destination={trip.destination} />,
-        }}
-        errorStateProps={{
-          isError,
-          message: "Couldn't load tips",
-          description:
-            "Something went wrong reaching the server. Try again in a moment.",
-          onRetry: refetch,
-        }}
-        emptyStateProps={{
-          isEmpty: insights.length === 0,
-          icon: Lightbulb,
-          message: "No tips this time",
-          description: `We couldn't write tips for ${trip.destination} just now. They're based on your destination and dates, so trying again usually works.`,
-          actions: [{ text: "Try again", onClick: refetch }],
-        }}
-      >
-        <ol className="divide-y divide-surface-border">
-          {insights.map((insight, index) => (
-            <TripInsightCard
-              key={insight.title}
-              insight={insight}
-              position={index + 1}
-            />
-          ))}
-        </ol>
-      </StateGate>
+      <div className="card py-0">
+        <StateGate
+          loadingStateProps={{
+            isLoading: isFetching,
+            customSkeleton: <TipsSkeleton destination={trip.destination} />,
+          }}
+          errorStateProps={{
+            isError,
+            message: "Couldn't load tips",
+            description:
+              "Something went wrong reaching the server. Try again in a moment.",
+            onRetry: refetch,
+          }}
+          emptyStateProps={{
+            isEmpty: insights.length === 0,
+            icon: Lightbulb,
+            message: "No tips this time",
+            description: `We couldn't write tips for ${trip.destination} just now. They're based on your destination and dates, so trying again usually works.`,
+            actions: [{ text: "Try again", onClick: refetch }],
+          }}
+        >
+          <ol className="divide-y divide-surface-border">
+            {insights.map((insight, index) => (
+              <TripInsightCard
+                key={insight.title}
+                insight={insight}
+                position={index + 1}
+              />
+            ))}
+          </ol>
+        </StateGate>
+      </div>
     </section>
   );
 }
