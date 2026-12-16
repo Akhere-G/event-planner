@@ -46,6 +46,7 @@ export default function TripActivities({ trip }: { trip: Trip }) {
       <div className="card p-0">
         <Accordion
           defaultIsOpen={false}
+          headerStyles="hover:no-underline"
           TitleComponent={() => (
             <h2 className="text-lg font-semibold text-text-primary">
               Wishlists

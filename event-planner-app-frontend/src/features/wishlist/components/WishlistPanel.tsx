@@ -6,6 +6,7 @@ import type { Wishlist } from "../types";
 import AddWishlistForm from "./AddWishlistForm";
 import WishlistCard from "./WishlistCard";
 import { getCityBounds } from "../../maps/utils";
+import { StateGate } from "../../../components";
 
 interface WishlistPanelProps {
   tripId: number;
@@ -22,7 +23,12 @@ export default function WishlistPanel({
   latitude,
   longitude,
 }: WishlistPanelProps) {
-  const { data: response, isLoading } = useGetWishlistsQuery(tripId);
+  const {
+    data: response,
+    isLoading,
+    isError,
+    refetch,
+  } = useGetWishlistsQuery(tripId);
   const wishlists = response?.data || [];
 
   const [showWishlistForm, setShowWishlistForm] = useState(false);
@@ -41,29 +47,20 @@ export default function WishlistPanel({
     }));
   };
 
-  if (isLoading) {
-    return (
-      <div className="p-4 text-center text-text-secondary">
-        Loading Wishlists...
-      </div>
-    );
-  }
-
   return (
-    <div className=" w-full flex flex-col min-h-[60vh] bg-surface">
-      <div
-        className={`flex items-center justify-between ${editable ? "border-b pb-3 mb-4 " : ""} border-surface-border`}
-      >
-        {editable && (
+    <div className="flex flex-col gap-2">
+      {editable && (
+        <div>
           <button
+            type="button"
             onClick={() => setShowWishlistForm(!showWishlistForm)}
-            className="btn-secondary px-3 py-1.5 flex items-center gap-1.5 text-xs"
+            className="btn-secondary btn-sm"
           >
             <ListPlus size={14} />
-            Add List
+            New list
           </button>
-        )}
-      </div>
+        </div>
+      )}
 
       {showWishlistForm && (
         <AddWishlistForm
@@ -72,15 +69,24 @@ export default function WishlistPanel({
         />
       )}
 
-      <div className="flex-1 overflow-y-auto space-y-3 pr-1">
-        {wishlists.length === 0 ? (
-          <div className="text-center py-8 text-text-secondary text-sm">
-            No lists created yet. Create a wishlist to start planning.
-          </div>
-        ) : (
-          wishlists.map((wishlist: Wishlist) => (
+      <StateGate
+        loadingStateProps={{ isLoading }}
+        errorStateProps={{
+          isError,
+          message: "Couldn't load your wishlists",
+          onRetry: refetch,
+        }}
+        emptyStateProps={{
+          isEmpty: wishlists.length === 0,
+          height: 50,
+          message: "No lists yet",
+          description:
+            "Make a list of places you might visit and vote on them.",
+        }}
+      >
+        <ul className="divide-y divide-surface-border">
+          {wishlists.map((wishlist: Wishlist) => (
             <WishlistCard
-              role={role}
               key={wishlist.id}
               wishlist={wishlist}
               tripId={tripId}
@@ -89,9 +95,9 @@ export default function WishlistPanel({
               onToggle={() => toggleWishlist(wishlist.id)}
               cityBounds={cityBounds}
             />
-          ))
-        )}
-      </div>
+          ))}
+        </ul>
+      </StateGate>
     </div>
   );
 }

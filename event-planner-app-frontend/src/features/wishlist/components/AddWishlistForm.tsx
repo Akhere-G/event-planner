@@ -28,7 +28,7 @@ export default function AddWishlistForm({
         trip_id: tripId,
       });
       setName("");
-      toast.success("Wishlist created!");
+      toast.success("List created.");
       onSuccess();
     } catch (err) {
       if (isFetchBaseQueryError(err)) {
@@ -37,24 +37,24 @@ export default function AddWishlistForm({
           action: "wishlist_created",
         });
       }
-      toast.error(isApiError(err) ? err.data.message : "Failed to create wishlist");
+      toast.error(
+        isApiError(err) ? err.data.message : "Could not create the list.",
+      );
     }
   };
 
   return (
-    <form
-      onSubmit={handleSubmit}
-      className="mb-4 p-3 bg-surface-muted rounded-xl flex gap-2"
-    >
+    <form onSubmit={handleSubmit} className="flex gap-2">
       <input
         type="text"
         placeholder="e.g., Cool Bars, Restaurants, sightseeing"
         value={name}
         onChange={(e) => setName(e.target.value)}
-        className="flex-1 px-3 py-1.5 rounded-lg border border-surface-border bg-surface text-xs focus:ring-1 focus:ring-brand-primary"
+        aria-label="List name"
+        className="flex-1 text-sm"
         autoFocus
       />
-      <button type="submit" className="btn-primary px-3 py-1.5 text-xs">
+      <button type="submit" className="btn-primary btn-sm">
         Save
       </button>
     </form>
