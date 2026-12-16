@@ -19,7 +19,7 @@ export default function SegmentedControl<T extends string>({
   onChange: (value: T) => void;
 }) {
   return (
-    <div className="segmented" role="group" aria-label={label}>
+    <div className="segmented rounded-md" role="group" aria-label={label}>
       {options.map((option) => (
         <button
           key={option.value}

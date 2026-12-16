@@ -102,12 +102,12 @@ export default function EventSearch({
           >
             <X size={16} />
           </button>
-          <div className="flex flex-col gap-1">
+          <div className="flex flex-col gap-1 ">
             <LocationInput
               onPlaceSelect={handlePlaceSelect}
               onPlaceQuery={handlePlaceQuery}
               cityBounds={cityBounds}
-              formClassNames="bg-surface shadow-md"
+              formClassNames="bg-surface shadow-md rounded-md!"
               name="search"
             />
             <div className="flex gap-2 overflow-x-scroll py-2 rounded-md">

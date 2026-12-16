@@ -87,7 +87,7 @@ export default function PackingPage({ trip }: { trip: Trip }) {
       type="button"
       onClick={handleGenerate}
       disabled={isGenerating}
-      className="btn-secondary btn-sm"
+      className="btn-secondary btn-sm rounded-md"
     >
       {isGenerating ? (
         <Loader2 size={14} className="animate-spin" aria-hidden="true" />
