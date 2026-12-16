@@ -100,7 +100,9 @@ export default function FitToDay() {
                   className="inline-block w-2.5 h-2.5 rounded-full"
                   style={{ backgroundColor: getDayColor(day.day - 1) }}
                 />
-                <span className="whitespace-nowrap">Day {day.day}</span>
+                <span className="whitespace-nowrap text-text-primary">
+                  Day {day.day}
+                </span>
               </button>
             ))}
             {daysWithEvents.length > 0 && (

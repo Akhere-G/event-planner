@@ -11,7 +11,7 @@ export interface ChangeOpSummary {
 
 const ENTITY_LABELS: Record<ChangeEntity, string> = {
   event: "Event",
-  accommodation: "Accommodation",
+  accommodation: "Hotel",
   packing_item: "Packing item",
   wishlist: "Wishlist",
   wishlist_item: "Wishlist item",

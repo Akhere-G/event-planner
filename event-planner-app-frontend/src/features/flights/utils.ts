@@ -110,10 +110,6 @@ export const formatGbp = (amount: number) =>
     maximumFractionDigits: 0,
   }).format(amount);
 
-/** Every saved flight is a single nonstop leg; luggage notes follow when listed. */
-export const directFlightSummary = (luggage: string[]) =>
-  ["Direct flight", ...luggage].join(" · ");
-
 const stopsLabel = (stops: number) => {
   if (stops === 0) return "Direct flight";
   return stops === 1 ? "1 stop" : `${stops} stops`;
@@ -147,7 +143,10 @@ export const journeyKey = (journey: FlightJourney) =>
     .map((leg) => `${leg.airline}${leg.flightNumber}@${leg.departAt}`)
     .join("|");
 
-export const layoverMinutes = (arriving: FlightOffer, departing: FlightOffer) =>
+export const layoverMinutes = (
+  arriving: Pick<FlightOffer, "arriveAt">,
+  departing: Pick<FlightOffer, "departAt">,
+) =>
   differenceInMinutes(
     new Date(departing.departAt),
     new Date(arriving.arriveAt),
@@ -163,3 +162,62 @@ export const isLegSaved = (flights: Flight[], leg: FlightOffer) =>
 
 export const isJourneySaved = (flights: Flight[], journey: FlightJourney) =>
   journey.legs.every((leg) => isLegSaved(flights, leg));
+
+/** Longest wait between two saved flights that still reads as one connection. */
+const MAX_LAYOVER_MINUTES = 12 * 60;
+
+const continuesJourney = (journey: Flight[], next: Flight) => {
+  const previous = journey[journey.length - 1];
+  const wait = layoverMinutes(previous, next);
+  return (
+    previous.arrivalAirport === next.departureAirport &&
+    next.arrivalAirport !== journey[0].departureAirport &&
+    wait >= 0 &&
+    wait <= MAX_LAYOVER_MINUTES
+  );
+};
+
+/**
+ * Saved flights are stored as single legs. Legs that land where the next one
+ * departs, within a layover's wait, are shown together as one journey.
+ */
+export const groupFlightsIntoJourneys = (flights: Flight[]) => {
+  const sorted = [...flights].sort(
+    (a, b) => new Date(a.departAt).getTime() - new Date(b.departAt).getTime(),
+  );
+  const journeys: Flight[][] = [];
+  for (const flight of sorted) {
+    const current = journeys[journeys.length - 1];
+    if (current && continuesJourney(current, flight)) {
+      current.push(flight);
+    } else {
+      journeys.push([flight]);
+    }
+  }
+  return journeys;
+};
+
+export const savedJourneyDetailsText = (journey: Flight[]) =>
+  journey.map(flightDetailsText).join("\n\n");
+
+export const savedJourneyDurationMinutes = (journey: Flight[]) =>
+  differenceInMinutes(
+    new Date(journey[journey.length - 1].arriveAt),
+    new Date(journey[0].departAt),
+  );
+
+/** Each leg's own notes, once each, in flight order. */
+export const savedJourneyNotes = (journey: Flight[]) => {
+  const notes: string[] = [];
+  for (const flight of journey) {
+    if (flight.notes && !notes.includes(flight.notes)) notes.push(flight.notes);
+  }
+  return notes;
+};
+
+export const savedJourneyDateLabel = (journey: Flight[]) =>
+  formatInTimeZone(
+    journey[0].departAt,
+    journey[0].departureTimezone,
+    "EEE d MMM",
+  );

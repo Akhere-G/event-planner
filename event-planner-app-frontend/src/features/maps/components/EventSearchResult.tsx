@@ -175,7 +175,7 @@ export default function EventSearchResultCard() {
             <ConfirmModal
               open={isAccommodationOpen}
               onOpenChange={setIsAccommodationOpen}
-              title="Add Accommodation from Search"
+              title="Add hotel"
               hideButtons
             >
               <div className="p-4">

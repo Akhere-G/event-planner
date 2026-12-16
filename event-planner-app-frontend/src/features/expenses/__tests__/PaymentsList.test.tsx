@@ -51,9 +51,9 @@ describe("PaymentsList", () => {
     stubApi([payment(1, 5)]);
     renderList("viewer", 9);
 
-    expect(await screen.findByText(/sam\s+kit/)).toBeInTheDocument();
+    expect(await screen.findByText("sam paid kit")).toBeInTheDocument();
     expect(screen.getByText("£12.50")).toBeInTheDocument();
-    expect(screen.getByText("2 Aug 2026")).toBeInTheDocument();
+    expect(screen.getByText("2 Aug")).toBeInTheDocument();
   });
 
   it("says so when no payment has been recorded", async () => {
@@ -100,5 +100,24 @@ describe("PaymentsList", () => {
         "/itineraries/1/expenses/settlements/1",
       );
     });
+  });
+
+  it("offers an editor a way to record a payment", async () => {
+    stubApi([]);
+    renderList("editor", 9);
+
+    expect(
+      await screen.findByRole("button", { name: "Record payment" }),
+    ).toBeInTheDocument();
+  });
+
+  it("hides recording a payment from a viewer", async () => {
+    stubApi([]);
+    renderList("viewer", 9);
+
+    await screen.findByText("No payments recorded yet.");
+    expect(
+      screen.queryByRole("button", { name: "Record payment" }),
+    ).not.toBeInTheDocument();
   });
 });

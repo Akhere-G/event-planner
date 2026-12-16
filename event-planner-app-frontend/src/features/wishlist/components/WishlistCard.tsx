@@ -1,32 +1,24 @@
 import { useState } from "react";
-import {
-  ChevronDown,
-  ChevronUp,
-  MoreVertical,
-  Plus,
-  Trash,
-} from "lucide-react";
+import { Edit, MoreVertical, Plus, Trash } from "lucide-react";
+import { toast } from "sonner";
 import AddItemForm from "./AddItemForm";
 import WishlistItemCard from "./WishlistItemCard";
-import type { Wishlist, WishlistItem, WishlistItemVote } from "../types";
+import RenameWishlistModal from "./RenameWishlistModal";
+import type { Wishlist } from "../types";
 import type { CityBounds } from "../../maps/types";
-import { ConfirmModal, EditableText } from "../../../components";
-import { canUserEdit } from "../../users/utils";
+import { Accordion, ConfirmModal } from "../../../components";
 import {
   useDeleteWishlistMutation,
   useUpdateWishlistMutation,
 } from "../services/wishlistApiSlice";
 import { isApiError } from "../../api/utils";
-import { toast } from "sonner";
 import {
   DropdownMenu,
   DropdownMenuContent,
   DropdownMenuItem,
   DropdownMenuTrigger,
 } from "../../../components/ui/dropdown-menu";
-
-const sumVotes = (votes: WishlistItemVote[]) =>
-  votes.reduce((prev, curr) => prev + (curr.isThumbsUp ? 1 : -1), 0);
+import { activityCountLabel, sortByVotes } from "../utils";
 
 interface WishlistCardProps {
   wishlist: Wishlist;
@@ -35,7 +27,6 @@ interface WishlistCardProps {
   isExpanded: boolean;
   onToggle: () => void;
   cityBounds: CityBounds;
-  role: string;
 }
 
 export default function WishlistCard({
@@ -45,109 +36,133 @@ export default function WishlistCard({
   isExpanded,
   onToggle,
   cityBounds,
-  role,
 }: WishlistCardProps) {
-  const [name, setName] = useState(wishlist.name);
   const [isAddingItem, setIsAddingItem] = useState(false);
-  const [updateWishlist] = useUpdateWishlistMutation();
-  const [selectedItem, setSelectedItem] = useState<null | WishlistItem>(null);
+  const [isRenaming, setIsRenaming] = useState(false);
   const [isDeleteModalOpen, setIsDeleteModalOpen] = useState(false);
+  const [updateWishlist] = useUpdateWishlistMutation();
   const [deleteWishlist, { isLoading: isDeleteLoading }] =
     useDeleteWishlistMutation();
-  const updateWishlistName = async (name: string) => {
-    const oldName = wishlist.name;
-    try {
-      setName(name);
 
+  const renameWishlist = async (name: string) => {
+    try {
       await updateWishlist({ name, tripId, wishlistId: wishlist.id }).unwrap();
+      toast.success("List renamed.");
     } catch (err) {
       toast.error(
-        isApiError(err) ? err.data.message : "Could not update wishlist name.",
+        isApiError(err) ? err.data.message : "Could not rename the list.",
       );
-
-      setName(oldName);
+      throw err;
     }
   };
 
   const confirmDelete = async () => {
     try {
       await deleteWishlist({ tripId, wishlistId: wishlist.id }).unwrap();
+      toast.success("List deleted.");
     } catch (err) {
-      toast.error(isApiError(err) ? err.data.message : "Could not delete wishlist");
+      toast.error(
+        isApiError(err) ? err.data.message : "Could not delete the list.",
+      );
     }
   };
 
-  const items = [...wishlist.items];
-  items.sort((a, b) => sumVotes(b.votes) - sumVotes(a.votes));
+  const items = sortByVotes(wishlist.items);
+
   return (
-    <div className="relative border border-surface-border rounded-xl bg-surface">
-      <div
-        className={`w-full p-2 bg-surface-muted/50 rounded-xl flex items-center justify-between ${isExpanded ? "rounded-b-none!" : ""}`}
-      >
-        <div className="flex items-center gap-2 ">
-          <button className="p-1" onClick={onToggle}>
-            {isExpanded ? <ChevronUp size={16} /> : <ChevronDown size={16} />}
-          </button>
-          <EditableText
-            value={name}
-            canEdit={canUserEdit(role)}
-            setValue={updateWishlistName}
-          />
-        </div>
-
-        {editable && (
-          <DropdownMenu>
-            <DropdownMenuTrigger className="p-2">
-              <MoreVertical size={16} />
-            </DropdownMenuTrigger>
-            <DropdownMenuContent align="end">
-              <DropdownMenuItem
-                disabled={isDeleteLoading}
-                onClick={() => setIsDeleteModalOpen(true)}
-                className="flex items-center gap-2 text-error"
-              >
-                <Trash size={16} /> Delete
-              </DropdownMenuItem>
-            </DropdownMenuContent>
-          </DropdownMenu>
+    <li>
+      <Accordion
+        open={isExpanded}
+        onOpenChange={onToggle}
+        headerStyles="px-2 py-3 hover:no-underline"
+        TitleComponent={() => (
+          <div className="flex flex-wrap items-center gap-x-3 gap-y-1 min-w-0">
+            <span className="text-base font-semibold text-text-primary">
+              {wishlist.name}
+            </span>
+            <span className="text-sm font-normal text-text-secondary tabular-nums">
+              {activityCountLabel(items.length)}
+            </span>
+          </div>
         )}
-      </div>
-
-      {isExpanded && (
-        <div className="p-3 space-y-2 border-t border-surface-border">
-          {editable && !isAddingItem && (
-            <button
-              onClick={() => setIsAddingItem(true)}
-              className="w-full border border-dashed border-surface-border py-1.5 rounded-lg text-xs font-semibold text-brand-primary flex items-center justify-center gap-1.5 hover:bg-brand-primary/5 transition-colors"
-            >
-              <Plus size={14} /> Add activity
-            </button>
-          )}
-
-          {isAddingItem && (
-            <AddItemForm
-              tripId={tripId}
-              wishlistId={wishlist.id}
-              cityBounds={cityBounds}
-              onSuccess={() => setIsAddingItem(false)}
-              onCancel={() => {
-                setIsAddingItem(false);
-                setSelectedItem(null);
-              }}
-              selectedItem={selectedItem}
-            />
-          )}
-
-          {!wishlist.items || wishlist.items.length === 0 ? (
-            <div className="text-center py-4 text-xs text-text-secondary">
-              No activities added yet.
-            </div>
+        ActionsComponent={() =>
+          editable ? (
+            <DropdownMenu>
+              <DropdownMenuTrigger
+                aria-label={`${wishlist.name} options`}
+                className="btn-menu p-2 text-text-secondary"
+              >
+                <MoreVertical size={16} />
+              </DropdownMenuTrigger>
+              <DropdownMenuContent align="end">
+                <DropdownMenuItem
+                  onClick={() => setIsRenaming(true)}
+                  className="flex items-center gap-2"
+                >
+                  <Edit size={16} /> Rename
+                </DropdownMenuItem>
+                <DropdownMenuItem
+                  disabled={isDeleteLoading}
+                  onClick={() => setIsDeleteModalOpen(true)}
+                  className="flex items-center gap-2 text-error"
+                >
+                  <Trash size={16} /> Delete
+                </DropdownMenuItem>
+              </DropdownMenuContent>
+            </DropdownMenu>
           ) : (
-            items.map((item) => (
-              <WishlistItemCard key={item.id} item={item} editable={editable} />
-            ))
-          )}
-        </div>
+            <></>
+          )
+        }
+        ContentComponent={() => (
+          <div className="px-2">
+            {items.length === 0 ? (
+              <p className="py-2 text-text-secondary">
+                No activities added yet.
+              </p>
+            ) : (
+              <ul className="divide-y divide-surface-border">
+                {items.map((item) => (
+                  <WishlistItemCard
+                    key={item.id}
+                    item={item}
+                    editable={editable}
+                  />
+                ))}
+              </ul>
+            )}
+            {editable &&
+              (isAddingItem ? (
+                <div className="pt-3">
+                  <AddItemForm
+                    tripId={tripId}
+                    wishlistId={wishlist.id}
+                    cityBounds={cityBounds}
+                    onSuccess={() => setIsAddingItem(false)}
+                    onCancel={() => setIsAddingItem(false)}
+                    selectedItem={null}
+                  />
+                </div>
+              ) : (
+                <button
+                  type="button"
+                  onClick={() => setIsAddingItem(true)}
+                  className="btn-menu btn-sm mt-1 text-text-secondary"
+                >
+                  <Plus size={14} /> Add activity
+                </button>
+              ))}
+          </div>
+        )}
+      />
+
+      {isRenaming && (
+        <RenameWishlistModal
+          name={wishlist.name}
+          open={isRenaming}
+          onOpenChange={setIsRenaming}
+          onRename={renameWishlist}
+        />
       )}
 
       {isDeleteModalOpen && (
@@ -155,9 +170,9 @@ export default function WishlistCard({
           open={isDeleteModalOpen}
           onOpenChange={setIsDeleteModalOpen}
           confirmAction={confirmDelete}
-          title={`Delete wishlist ${wishlist.name}?`}
+          title={`Delete ${wishlist.name}?`}
         />
       )}
-    </div>
+    </li>
   );
 }

@@ -18,17 +18,19 @@ export default function DeleteAccommodationModal({
     <ConfirmModal
       open={open}
       onOpenChange={onOpenChange}
-      title="Delete Accommodation"
-      confirmText="Delete Accomodation."
+      title="Delete hotel"
+      confirmText="Delete hotel"
       confirmAction={onConfirm}
     >
       <div className="py-4">
-        <p className="text-text-main mb-2">
+        <p className="text-text-primary mb-2">
           Are you sure you want to delete this accommodation?
         </p>
         {accommodation && (
           <div className="bg-surface-muted p-3 rounded-md">
-            <p className="font-semibold text-text-main">{accommodation.name}</p>
+            <p className="font-semibold text-text-primary">
+              {accommodation.name}
+            </p>
             <p className="text-sm text-text-secondary">
               {accommodation.address}
             </p>

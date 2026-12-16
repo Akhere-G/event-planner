@@ -88,7 +88,7 @@ export default function AccommodationForm({
           ...basePayload,
           accommodationId: selectedAccommodation.id,
         }).unwrap();
-        toast.success("Accommodation updated!");
+        toast.success("Hotel updated.");
       } else {
         await createAccommodation(basePayload).unwrap();
         posthog?.capture("accommodation_created", {
@@ -98,7 +98,7 @@ export default function AccommodationForm({
           ),
           trip_id: tripId,
         });
-        toast.success("Accommodation added!");
+        toast.success("Hotel added.");
       }
 
       onSuccess();
@@ -117,7 +117,7 @@ export default function AccommodationForm({
           });
         });
       } else {
-        toast.error("Failed to save accommodation");
+        toast.error("Could not save the hotel.");
       }
       console.error(err);
     }
@@ -127,7 +127,7 @@ export default function AccommodationForm({
     <form onSubmit={handleSubmit(onSubmit)} className="space-y-3">
       <div className="flex justify-between items-center mb-2">
         <span className="text-sm font-bold text-text-main">
-          {isEditing ? "Update Accommodation" : "New Accommodation"}
+          {isEditing ? "Edit hotel" : "New hotel"}
         </span>
         <button
           type="button"
@@ -202,7 +202,7 @@ export default function AccommodationForm({
           Cancel
         </button>
         <button type="submit" className="flex-1 btn-primary">
-          {isEditing ? "Update" : "Add Accommodation"}
+          {isEditing ? "Update" : "Add hotel"}
         </button>
       </div>
     </form>

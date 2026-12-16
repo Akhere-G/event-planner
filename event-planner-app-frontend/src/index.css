@@ -464,6 +464,46 @@
     @apply inline-flex items-center gap-2 rounded-lg border border-brand-primary/30 bg-brand-primary/10 px-3 py-1.5 text-sm font-semibold text-brand-primary;
   }
 
+  .segmented {
+    @apply inline-flex gap-0.5 rounded-lg bg-surface-muted p-0.5;
+  }
+
+  .segmented > button {
+    @apply flex items-center gap-1.5 rounded-md px-3 py-1.5 text-sm font-medium text-text-secondary hover:brightness-100 hover:text-text-primary;
+  }
+
+  .segmented > button[aria-pressed="true"] {
+    @apply bg-surface text-text-primary shadow-sm;
+  }
+
+  .tabs {
+    @apply flex overflow-x-auto border-b border-surface-border;
+  }
+
+  .tabs > button {
+    @apply -mb-px shrink-0 rounded-none border-b-2 border-transparent px-3 py-2 text-sm font-medium whitespace-nowrap text-text-secondary hover:brightness-100 hover:text-text-primary;
+  }
+
+  .tabs > button[aria-pressed="true"] {
+    @apply border-brand-primary text-text-primary;
+  }
+
+  .btn-sm {
+    @apply inline-flex items-center gap-1.5 px-3 py-1.5 text-sm font-medium;
+  }
+
+  .skeleton {
+    @apply rounded-md bg-surface-muted animate-pulse motion-reduce:animate-none;
+  }
+
+  .section-head {
+    @apply flex items-center gap-3;
+  }
+
+  .section-head > h2 {
+    @apply text-base font-semibold;
+  }
+
   .btn-menu {
     @apply hover:bg-surface-muted disabled:hover:bg-inherit rounded-md
   }

@@ -52,22 +52,21 @@ export default function BudgetSummary({
   };
 
   return (
-    <div className="card flex flex-col gap-4">
-      <div className="flex items-start justify-between gap-2">
-        <div>
-          <h3 className="text-lg font-semibold text-text-primary">Budget</h3>
-          <p className="text-sm text-text-secondary">
-            {formatGbp(spent)} spent
-            {budget ? ` of ${formatGbp(budget)}` : ""}
-          </p>
-        </div>
+    <section aria-label="Budget" className="card flex flex-col">
+      <div className="flex items-baseline gap-2">
+        <span className="text-3xl font-semibold tracking-tight tabular-nums">
+          {formatGbp(spent)}
+        </span>
+        <span className="text-[15px] text-text-secondary tabular-nums">
+          {budget ? `spent of ${formatGbp(budget)}` : "spent · no budget set"}
+        </span>
         {isAdmin(trip.role) && !isEditing && (
           <button
             type="button"
-            className="btn-secondary flex items-center gap-2 px-3 py-1.5 rounded-xl text-sm"
+            className="btn-menu btn-sm ml-auto text-text-secondary"
             onClick={() => setIsEditing(true)}
           >
-            <Pencil size={14} />
+            <Pencil size={14} aria-hidden="true" />
             {budget ? "Edit budget" : "Set budget"}
           </button>
         )}
@@ -75,7 +74,7 @@ export default function BudgetSummary({
 
       {isEditing && (
         <form
-          className="flex items-end gap-2"
+          className="mt-3 flex items-end gap-2"
           onSubmit={handleSubmit(onSubmit)}
         >
           <FormInput
@@ -89,14 +88,14 @@ export default function BudgetSummary({
           />
           <button
             type="submit"
-            className="btn-primary h-11 px-4 rounded-xl"
+            className="btn-primary h-11 px-4"
             disabled={isLoading}
           >
             {isLoading ? "Saving..." : "Save"}
           </button>
           <button
             type="button"
-            className="btn-secondary h-11 px-4 rounded-xl"
+            className="btn-secondary h-11 px-4"
             onClick={() => setIsEditing(false)}
             disabled={isLoading}
           >
@@ -106,14 +105,14 @@ export default function BudgetSummary({
       )}
 
       {budget ? (
-        <div className="flex flex-col gap-1">
+        <>
           <div
             role="progressbar"
             aria-label="Budget used"
             aria-valuenow={progress.percent}
             aria-valuemin={0}
             aria-valuemax={100}
-            className="w-full bg-surface-muted rounded-full h-3 overflow-hidden border border-surface-border"
+            className="mt-2.5 h-2 w-full overflow-hidden rounded-full bg-surface-muted"
           >
             <div
               className={`${progress.isOver ? "bg-error" : "bg-brand-primary"} h-full rounded-full transition-all duration-500`}
@@ -121,37 +120,31 @@ export default function BudgetSummary({
             />
           </div>
           <p
-            className={`text-xs ${progress.isOver ? "text-error" : "text-text-secondary"}`}
+            className={`mt-1.5 text-[13px] tabular-nums ${progress.isOver ? "text-error" : "text-text-secondary"}`}
           >
             {progress.isOver
               ? `${formatGbp(Math.abs(progress.remaining ?? 0))} over budget`
-              : `${formatGbp(progress.remaining ?? 0)} left`}
+              : `${formatGbp(progress.remaining ?? 0)} left · ${progress.percent}% used`}
           </p>
-        </div>
-      ) : (
-        <p className="text-sm text-text-secondary">
-          No budget set for this trip.
-        </p>
-      )}
+        </>
+      ) : null}
 
       {categories.length > 0 && (
-        <ul className="flex flex-col gap-2 border-t border-surface-border pt-3">
+        <dl className="mt-4 grid grid-cols-[96px_minmax(0,1fr)_auto] items-center gap-x-3 gap-y-2 text-[13px]">
           {categories.map(({ category, amount }) => (
-            <li key={category} className="flex flex-col gap-1">
-              <div className="flex justify-between text-sm">
-                <span className="capitalize text-text-primary">{category}</span>
-                <span className="text-text-secondary">{formatGbp(amount)}</span>
-              </div>
-              <div className="w-full bg-surface-muted rounded-full h-1.5 overflow-hidden">
-                <div
-                  className="bg-brand-secondary h-full rounded-full"
+            <div key={category} className="contents">
+              <dt className="capitalize text-text-secondary">{category}</dt>
+              <span className="h-1.5 overflow-hidden rounded-full bg-surface-muted">
+                <span
+                  className="block h-full rounded-full bg-text-secondary/60"
                   style={{ width: `${spent ? (amount / spent) * 100 : 0}%` }}
                 />
-              </div>
-            </li>
+              </span>
+              <dd className="text-right tabular-nums">{formatGbp(amount)}</dd>
+            </div>
           ))}
-        </ul>
+        </dl>
       )}
-    </div>
+    </section>
   );
 }

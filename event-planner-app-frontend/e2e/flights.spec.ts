@@ -226,7 +226,7 @@ test.describe("Flights", () => {
 
     await page.goto("/trips/1");
     await page.getByRole("button", { name: "Flights" }).click();
-    await page.getByRole("button", { name: "Search for a flight" }).click();
+    await page.getByRole("button", { name: "Search flights" }).click();
 
     const form = page.getByRole("form", { name: "Search flights" });
     await expect(form.getByLabel("Arriving at")).toHaveValue("Paris, FR");
@@ -274,7 +274,7 @@ test.describe("Flights", () => {
 
     await page.goto("/trips/1");
     await page.getByRole("button", { name: "Flights" }).click();
-    await page.getByRole("button", { name: "Search for a flight" }).click();
+    await page.getByRole("button", { name: "Search flights" }).click();
 
     const form = page.getByRole("form", { name: "Search flights" });
     await form.getByLabel("Departing from").fill("lon");
@@ -314,7 +314,7 @@ test.describe("Flights", () => {
 
     await page.goto("/trips/1");
     await page.getByRole("button", { name: "Flights" }).click();
-    await page.getByRole("button", { name: "Search for a flight" }).click();
+    await page.getByRole("button", { name: "Search flights" }).click();
     await page.getByRole("button", { name: "By flight number" }).click();
 
     const form = page.getByRole("form", { name: "Search by flight number" });
@@ -346,7 +346,7 @@ test.describe("Flights", () => {
 
     await page.goto("/trips/1");
     await page.getByRole("button", { name: "Flights" }).click();
-    await page.getByRole("button", { name: "Search for a flight" }).click();
+    await page.getByRole("button", { name: "Search flights" }).click();
     await page.getByRole("button", { name: "By flight number" }).click();
 
     const form = page.getByRole("form", { name: "Search by flight number" });

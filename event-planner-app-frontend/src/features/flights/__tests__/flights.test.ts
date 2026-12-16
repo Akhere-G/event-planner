@@ -5,12 +5,13 @@ import {
   flightSearchSchema,
 } from "../schemas/flightSchema";
 import {
-  directFlightSummary,
   flightCardId,
   flightDetailsText,
   flightExpensePrefill,
   formatGbp,
   getFlightsForDay,
+  groupFlightsIntoJourneys,
+  savedJourneyDetailsText,
   connectorLabel,
   isJourneySaved,
   journeyFlightCodes,
@@ -126,13 +127,6 @@ describe("flight display helpers", () => {
   it("formats prices in whole pounds", () => {
     expect(formatGbp(57)).toBe("£57");
     expect(formatGbp(1234)).toBe("£1,234");
-  });
-
-  it("summarises a direct flight with its luggage notes", () => {
-    expect(directFlightSummary([])).toBe("Direct flight");
-    expect(directFlightSummary(["1 cabin bag included"])).toBe(
-      "Direct flight · 1 cabin bag included",
-    );
   });
 });
 
@@ -292,5 +286,89 @@ describe("flightDetailsText", () => {
 describe("flightCardId", () => {
   it("is unique per saved flight even when the flight number repeats", () => {
     expect(flightCardId(1)).not.toBe(flightCardId(2));
+  });
+});
+
+describe("groupFlightsIntoJourneys", () => {
+  const leg = (
+    id: number,
+    from: string,
+    to: string,
+    departAt: string,
+    arriveAt: string,
+  ): Flight => ({
+    ...flight,
+    id,
+    departureAirport: from,
+    arrivalAirport: to,
+    departAt,
+    arriveAt,
+  });
+
+  const toHeathrow = leg(
+    1,
+    "EDI",
+    "LHR",
+    "2026-08-01T05:10:00Z",
+    "2026-08-01T06:35:00Z",
+  );
+  const toLisbon = leg(
+    2,
+    "LHR",
+    "LIS",
+    "2026-08-01T08:10:00Z",
+    "2026-08-01T10:45:00Z",
+  );
+  const backToHeathrow = leg(
+    3,
+    "LIS",
+    "LHR",
+    "2026-08-04T18:25:00Z",
+    "2026-08-04T21:05:00Z",
+  );
+
+  const ids = (journeys: Flight[][]) =>
+    journeys.map((journey) => journey.map((saved) => saved.id));
+
+  it("joins a leg that departs where the last one landed", () => {
+    expect(
+      ids(groupFlightsIntoJourneys([backToHeathrow, toLisbon, toHeathrow])),
+    ).toEqual([[1, 2], [3]]);
+  });
+
+  it("keeps legs apart when the wait is longer than a layover", () => {
+    const nextDay = leg(
+      2,
+      "LHR",
+      "LIS",
+      "2026-08-02T08:10:00Z",
+      "2026-08-02T10:45:00Z",
+    );
+
+    expect(ids(groupFlightsIntoJourneys([toHeathrow, nextDay]))).toEqual([
+      [1],
+      [2],
+    ]);
+  });
+
+  it("does not treat a return to the start as a connection", () => {
+    const sameDayReturn = leg(
+      2,
+      "LHR",
+      "EDI",
+      "2026-08-01T09:00:00Z",
+      "2026-08-01T10:25:00Z",
+    );
+
+    expect(ids(groupFlightsIntoJourneys([toHeathrow, sameDayReturn]))).toEqual([
+      [1],
+      [2],
+    ]);
+  });
+
+  it("copies every leg of a journey", () => {
+    expect(savedJourneyDetailsText([toHeathrow, toLisbon])).toMatch(
+      /^BA117 EDI → LHR\n[\s\S]*\n\nBA117 LHR → LIS\n/,
+    );
   });
 });

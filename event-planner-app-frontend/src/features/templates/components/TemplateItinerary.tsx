@@ -56,9 +56,9 @@ export default function TemplateItinerary({
       ))}
 
       {accommodations.length > 0 && (
-        <section aria-label="Stays">
+        <section aria-label="Hotels">
           <h3 className="title mb-2 flex items-center gap-2">
-            <BedDouble size={18} aria-hidden /> Where to accommodation
+            <BedDouble size={18} aria-hidden /> Hotels
           </h3>
           <ul className="flex flex-col gap-2">
             {accommodations.map((accommodation, index) => (

@@ -15,26 +15,13 @@ import type { Trip } from "../features/trips/types";
 import { useBreakpoint } from "../hooks/useBreakpoint";
 import { setDays, syncDays } from "../features/maps/service/mapSlice";
 import useTripEvents from "../features/events/hooks/useTripEvents";
-import { getDaysWithFilter } from "../features/events/utils";
-import { format, isAfter, isBefore, isSameDay, startOfToday } from "date-fns";
+import {
+  getDaysWithFilter,
+  getDefaultOpenDate,
+} from "../features/events/utils";
 import { usePostHog } from "@posthog/react";
 import { useGetUsersQuery } from "../features/users/usersApiSlice";
 
-function getDefaultOpenDate(startDate: string, endDate: string) {
-  const today = startOfToday();
-  const tripStart = new Date(startDate);
-  const tripEnd = new Date(endDate);
-
-  if (
-    isSameDay(today, tripStart) ||
-    isSameDay(today, tripEnd) ||
-    (isAfter(today, tripStart) && isBefore(today, tripEnd))
-  ) {
-    return format(today, "yyyy-MM-dd");
-  }
-
-  return format(tripStart, "yyyy-MM-dd");
-}
 export default function TripPage() {
   const params = useParams();
   const tripId = Number(params.tripId);

@@ -14,12 +14,14 @@ export default function Accordion({
   defaultIsOpen = false,
   TitleComponent,
   ContentComponent,
+  ActionsComponent,
   headerStyles,
   contentStyles,
   onOpenChange,
 }: {
   TitleComponent: () => React.JSX.Element;
   ContentComponent: () => React.JSX.Element;
+  ActionsComponent?: () => React.JSX.Element;
   open?: boolean;
   defaultIsOpen?: boolean;
   headerStyles?: string;
@@ -50,11 +52,15 @@ export default function Accordion({
       }}
     >
       <AccordionItem value="item-1">
-        <AccordionTrigger
-          className={`flex cursor-pointer items-center gap-1 p-4 ${headerStyles}`}
-        >
-          <div className="flex flex-1">{TitleComponent()}</div>
-        </AccordionTrigger>
+        {/* Actions sit beside the trigger, not inside it: a button can't hold buttons. */}
+        <div className="flex items-center">
+          <AccordionTrigger
+            className={`flex cursor-pointer items-center gap-1 p-4 ${headerStyles}`}
+          >
+            <div className="flex flex-1">{TitleComponent()}</div>
+          </AccordionTrigger>
+          {ActionsComponent?.()}
+        </div>
         <AccordionContent>
           <div className={`pb-4 text-sm ${contentStyles}`}>
             {ContentComponent()}

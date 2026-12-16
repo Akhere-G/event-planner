@@ -23,7 +23,7 @@ type TabOption =
 const tabs: { name: string; tab: TabOption }[] = [
   { name: "Activities", tab: "activities" },
   { name: "Tips", tab: "tips" },
-  { name: "Accommodation", tab: "accommodation" },
+  { name: "Hotels", tab: "accommodation" },
   { name: "Flights", tab: "flights" },
   { name: "Budget", tab: "budget" },
   { name: "Packing", tab: "packing" },
@@ -46,44 +46,35 @@ export default function TripDetails(trip: Trip) {
 
   return (
     <div className="flex flex-col gap-6">
-      <div className="">
-        <TripSummary
-          isSummary={true}
-          trip={trip}
-          showActions={isAdmin(trip.role)}
-        />
-      </div>
-      {canUserEdit(trip.role) && (
-        <div className="flex justify-end">
-          <EditTripDrawer trip={trip} />
-        </div>
-      )}
+      <TripSummary
+        isSummary={true}
+        trip={trip}
+        showActions={isAdmin(trip.role)}
+        actions={
+          canUserEdit(trip.role) && (
+            <div>
+              <EditTripDrawer trip={trip} />
+            </div>
+          )
+        }
+      />
       <TaskProgressCards tripId={trip.id} />
       {canUserEdit(trip.role) && <ProposalsHost tripId={trip.id} />}
       <div>
-        <div className="ml-auto w-full mb-4 flex items-center overflow-x-scroll">
-          {tabs.map((tab, i) => {
-            let classNames =
-              "btn-secondary px-4 py-2 border-2 border-surface-border border-l-0 rounded-none active:scale-100 ";
-
-            if (activeTab === tab.tab) {
-              classNames +=
-                " brightness-110 bg-brand-primary/10 border-brand-primary/50 text-text-primary font-bold";
-            }
-            if (i === 0) {
-              classNames += " rounded-l-xl border-l-2";
-            }
-
-            if (i === tabs.length - 1) {
-              classNames += " rounded-r-xl!";
-            }
+        <div className="tabs mb-4  overflow-y-visible overflow-x-scroll border-none">
+          {tabs.map((tab, index) => {
+            const isActive = activeTab === tab.tab;
+            const isFirst = index === 0;
+            const isLast = index === tabs.length - 1;
             return (
               <button
                 key={tab.name}
                 type="button"
+                className={`w-18.75 bg-surface border-b-4! border-solid!  ${isActive ? "border-b-brand-secondary font-bold" : ""}
+                ${isFirst ? "rounded-l-md" : ""}
+                ${isLast ? "rounded-r-md" : ""}`}
                 onClick={() => setActiveTab(tab.tab)}
-                className={classNames}
-                aria-pressed={activeTab === tab.tab}
+                aria-pressed={isActive}
               >
                 {tab.name}
               </button>

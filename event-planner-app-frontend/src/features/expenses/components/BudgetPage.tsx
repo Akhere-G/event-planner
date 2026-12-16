@@ -1,55 +1,84 @@
 import { useState } from "react";
-import { Plus } from "lucide-react";
-import { StateGate } from "../../../components";
+import { Plus, Receipt } from "lucide-react";
+import { EmptyState, StateGate } from "../../../components";
 import type { Trip } from "../../trips/types";
 import { canUserEdit } from "../../users/utils";
 import { useGetExpensesQuery } from "../services/expenseApiSlice";
 import BalancesPanel from "./BalancesPanel";
+import BudgetSkeleton from "./BudgetSkeleton";
 import BudgetSummary from "./BudgetSummary";
 import ExpenseList from "./ExpenseList";
 import ExpenseModal from "./ExpenseModal";
+import PaymentsList from "./PaymentsList";
 
 export default function BudgetPage({ trip }: { trip: Trip }) {
-  const { data, isLoading, isError } = useGetExpensesQuery(trip.id);
+  const { data, isLoading, isError, refetch } = useGetExpensesQuery(trip.id);
   const [isAdding, setIsAdding] = useState(false);
   const expenses = data?.data ?? [];
+  const canEdit = canUserEdit(trip.role);
+  const openForm = () => setIsAdding(true);
 
   return (
-    <StateGate loadingStateProps={{ isLoading }} errorStateProps={{ isError }}>
-      <div className="flex flex-col xl:flex-row items-stretch justify-stretch gap-4 gap-y-6">
-        <div className="flex-1 flex flex-col gap-4 ">
-          <BudgetSummary trip={trip} expenses={expenses} />
-          <BalancesPanel trip={trip} />
-        </div>
+    <StateGate
+      loadingStateProps={{ isLoading, customSkeleton: <BudgetSkeleton /> }}
+      containerClasses="card"
+      errorStateProps={{
+        isError,
+        message: "Couldn't load the budget",
+        description:
+          "Check your connection and try again. No expenses have been lost.",
+        onRetry: refetch,
+      }}
+    >
+      <div className="flex flex-col gap-4 pb-4">
+        <BudgetSummary trip={trip} expenses={expenses} />
 
-        <div className="grid grid-cols-1 gap-y-6 flex-1">
-          <div className="card lg:col-span-2 flex flex-col gap-2">
-            <div className="flex items-center justify-between gap-2">
-              <h3 className="text-lg font-semibold text-text-primary">
-                Expenses
-              </h3>
-              {canUserEdit(trip.role) && (
-                <button
-                  type="button"
-                  className="btn-primary flex items-center gap-2 px-3 py-1.5 rounded-xl text-sm"
-                  onClick={() => setIsAdding(true)}
-                >
-                  <Plus size={16} />
-                  Add expense
-                </button>
-              )}
-            </div>
-            <StateGate
-              emptyStateProps={{
-                isEmpty: expenses.length === 0,
-                message:
-                  "No expenses yet. Add the first one to start tracking.",
-              }}
-            >
-              <ExpenseList trip={trip} expenses={expenses} />
-            </StateGate>
+        {expenses.length === 0 ? (
+          <div className="card">
+            <EmptyState
+              icon={Receipt}
+              message="No expenses yet"
+              description="Add what the group spends, who paid and how to split it. Balances and suggested payments work themselves out."
+              actions={
+                canEdit
+                  ? [
+                      {
+                        text: "Add expense",
+                        icon: Plus,
+                        className: "btn-primary",
+                        onClick: openForm,
+                      },
+                    ]
+                  : []
+              }
+            />
           </div>
-        </div>
+        ) : (
+          <>
+            <BalancesPanel trip={trip} />
+            <section aria-label="Expenses" className="card flex flex-col gap-1">
+              <div className="section-head">
+                <h2>Expenses</h2>
+                <span className="text-sm text-text-secondary tabular-nums">
+                  {expenses.length}
+                </span>
+                {canEdit && (
+                  <button
+                    type="button"
+                    className="btn-primary btn-sm ml-auto"
+                    onClick={openForm}
+                  >
+                    <Plus size={14} aria-hidden="true" />
+                    Add expense
+                  </button>
+                )}
+              </div>
+              <ExpenseList trip={trip} expenses={expenses} />
+            </section>
+            <PaymentsList trip={trip} />
+          </>
+        )}
+
         {isAdding && (
           <ExpenseModal open onOpenChange={setIsAdding} trip={trip} />
         )}

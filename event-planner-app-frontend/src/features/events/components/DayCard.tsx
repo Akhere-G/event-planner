@@ -3,12 +3,7 @@ import { Accordion, ConfirmModal } from "../../../components";
 import { formatDateRelative } from "../../../utils/dateFormattors";
 import EventList from "./EventList";
 import AddEventForm from "./AddEventForm";
-import {
-  LoaderCircle,
-  Map,
-  MoreVertical,
-  Plane,
-} from "lucide-react";
+import { LoaderCircle, Map, MoreVertical, Plane } from "lucide-react";
 import { useCreateAiTaskMutation } from "../../aiTasks/services/aiTaskApiSlice";
 import { useTripAiTasks } from "../../aiTasks/hooks";
 import { activeTaskForDay, TASK_ICONS } from "../../aiTasks/utils";
@@ -48,6 +43,11 @@ import { usePostHog } from "@posthog/react";
 import { isApiError } from "../../api/utils";
 import { DayViewers, setViewingDay } from "../../realtime";
 
+function eventCountLabel(count: number) {
+  if (count === 0) return "No events";
+  return count === 1 ? "1 event" : `${count} events`;
+}
+
 export default function DayCard({
   day,
   canEdit,
@@ -84,7 +84,6 @@ export default function DayCard({
     dispatch(toggleDayOpen(day.date));
     setViewingDay(isOpen ? null : day.date);
   };
-
 
   const queueTask = async <T extends AiTaskType>(
     type: T,
@@ -152,76 +151,84 @@ export default function DayCard({
     <div className="relative">
       <Accordion
         open={isOpen}
+        headerStyles="px-2 py-3 hover:no-underline"
         TitleComponent={() => (
-          <div className="flex justify-between gap-2 items-center w-full relative">
-            <div className="flex flex-col items-start">
-              <span className="text-[0.65rem] font-bold uppercase tracking-widest text-brand-primary/80 ">
-                Day {day.day}
-              </span>
-
-              <h3 className="text-xl font-semibold tracking-tight text-text-primary">
-                {formatDateRelative(day.date)}
-              </h3>
-              <DayViewers date={day.date} />
-              {runningLabel && (
-                <span
-                  role="status"
-                  className="mt-1 flex items-center gap-1 rounded-full bg-brand-primary/10 px-2 py-0.5 text-xs font-semibold text-brand-primary"
-                >
-                  <LoaderCircle className="animate-spin" size={12} />
-                  {runningLabel}
-                </span>
-              )}
-            </div>
-
-            <DropdownMenu>
-              <DropdownMenuTrigger
-                onClick={(e) => e.stopPropagation()}
-                className="btn p-2 -mr-4 -mt-8 text-sm"
+          <div className="flex flex-wrap items-center gap-x-3 gap-y-1 min-w-0">
+            <span
+              className={`rounded-full px-2.5 py-0.5 text-sm font-semibold ${
+                isOpen
+                  ? "bg-brand-primary text-text-inverse"
+                  : "bg-surface-muted text-text-primary"
+              }`}
+            >
+              Day {day.day}
+            </span>
+            <span className="text-base font-semibold text-text-primary">
+              {formatDateRelative(day.date)}
+            </span>
+            <span className="text-sm font-normal text-text-secondary tabular-nums">
+              {eventCountLabel(day.events.length)}
+            </span>
+            <DayViewers date={day.date} />
+            {runningLabel && (
+              <span
+                role="status"
+                className="flex items-center gap-1 rounded-full bg-brand-primary/10 px-2 py-0.5 text-xs font-semibold text-brand-primary"
               >
-                <MoreVertical size={16} />
-              </DropdownMenuTrigger>
-              <DropdownMenuContent align="end">
-                <DropdownMenuItem
-                  onClick={viewAllRoutes}
-                  disabled={!day.events.length}
-                  className="flex gap-2 items-center"
-                >
-                  <Map className="text-brand-primary" size={18} />
-                  View all routes
-                </DropdownMenuItem>
-                {canEdit && (
-                  <>
-                    <DropdownMenuItem
-                      onClick={(e) => {
-                        setIsFillMenuOpen(true);
-                        e.stopPropagation();
-                      }}
-                      disabled={!!activeFill}
-                      className="flex gap-2 items-center"
-                    >
-                      <TASK_ICONS.fill_day className="text-brand-primary" size={18} />
-                      Fill in day
-                    </DropdownMenuItem>
-                    <DropdownMenuItem
-                      onClick={(e) => {
-                        setIsOptimiseOpen(true);
-                        e.stopPropagation();
-                      }}
-                      disabled={!!activeOptimise}
-                      className="flex gap-2 items-center"
-                    >
-                      <TASK_ICONS.optimise_day className="text-brand-primary" size={18} />
-                      Optimise day
-                    </DropdownMenuItem>
-                  </>
-                )}
-              </DropdownMenuContent>
-            </DropdownMenu>
+                <LoaderCircle className="animate-spin" size={12} />
+                {runningLabel}
+              </span>
+            )}
           </div>
         )}
+        ActionsComponent={() => (
+          <DropdownMenu>
+            <DropdownMenuTrigger
+              aria-label={`Day ${day.day} options`}
+              className="btn-menu p-2 text-text-secondary"
+            >
+              <MoreVertical size={16} />
+            </DropdownMenuTrigger>
+            <DropdownMenuContent align="end">
+              <DropdownMenuItem
+                onClick={viewAllRoutes}
+                disabled={!day.events.length}
+                className="flex gap-2 items-center"
+              >
+                <Map className="text-brand-primary" size={18} />
+                View all routes
+              </DropdownMenuItem>
+              {canEdit && (
+                <>
+                  <DropdownMenuItem
+                    onClick={() => setIsFillMenuOpen(true)}
+                    disabled={!!activeFill}
+                    className="flex gap-2 items-center"
+                  >
+                    <TASK_ICONS.fill_day
+                      className="text-brand-primary"
+                      size={18}
+                    />
+                    Fill in day
+                  </DropdownMenuItem>
+                  <DropdownMenuItem
+                    onClick={() => setIsOptimiseOpen(true)}
+                    disabled={!!activeOptimise}
+                    className="flex gap-2 items-center"
+                  >
+                    <TASK_ICONS.optimise_day
+                      className="text-brand-primary"
+                      size={18}
+                    />
+                    Optimise day
+                  </DropdownMenuItem>
+                </>
+              )}
+            </DropdownMenuContent>
+          </DropdownMenu>
+        )}
         ContentComponent={() => (
-          <div className="px-4 ">
+          <div className="px-2">
             {dayFlights.length > 0 && (
               <ul className="flex flex-col gap-2 pb-3" aria-label="Flights">
                 {dayFlights.map((flight) => {
@@ -229,7 +236,7 @@ export default function DayCard({
                   return (
                     <li
                       key={flight.id}
-                      className="flex items-center gap-2 rounded-md bg-surface-muted px-3 py-2 text-sm text-text-main"
+                      className="flex items-center gap-2 rounded-md bg-surface-muted px-3 py-2 text-sm text-text-primary"
                     >
                       <Plane
                         size={14}
@@ -273,10 +280,8 @@ export default function DayCard({
             <AutofillDayForm
               defaults={autofillDefaultsFromPreferences(preferencesData?.data)}
               onSubmit={(autoFillData) =>
-                queueTask(
-                  "fill_day",
-                  { ...autoFillData, date: day.date },
-                  () => setIsFillMenuOpen(false),
+                queueTask("fill_day", { ...autoFillData, date: day.date }, () =>
+                  setIsFillMenuOpen(false),
                 )
               }
             />
