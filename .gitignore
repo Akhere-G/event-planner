@@ -36,7 +36,5 @@ dist-ssr
 *.sln
 *.sw?
 ca.pem
-CLAUDE.md
-AGENTS.md
-_plans
-_specs
+marketing/CLAUDE.md
+marketing/AGENTS.md
