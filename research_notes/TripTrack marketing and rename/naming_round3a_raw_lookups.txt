@@ -1,0 +1,1069 @@
+# Round 3a raw domain lookups (coined brandables), 23-Dec-2026
+# .co.uk: Nominet WHOIS (whois -h whois.nic.uk NAME.co.uk), FREE = "No match for"; .com: whois NAME.com (Verisign), FREE = "No match for domain"
+# Format: name | status | Nominet line / registrar | timestamp or registration date
+
+## .co.uk batch 1 (265 coined candidates)
+adnua.co.uk | FREE | No match for "adnua.co.uk". | WHOIS lookup made at 19:53:27 23-Dec-2026
+adnuo.co.uk | FREE | No match for "adnuo.co.uk". | WHOIS lookup made at 19:53:28 23-Dec-2026
+agrea.co.uk | TAKEN | Namecheap, Inc. [Tag = NAMECHEAP-INC] | Registered on: 30-Oct-2026
+agrely.co.uk | FREE | No match for "agrely.co.uk". | WHOIS lookup made at 19:53:31 23-Dec-2026
+agrio.co.uk | FREE | No match for "agrio.co.uk". | WHOIS lookup made at 19:53:32 23-Dec-2026
+aiya.co.uk | TAKEN | Enix Ltd [Tag = MADASAFISH] | Registered on: 29-Mar-2000
+aiyo.co.uk | TAKEN | Garth Piesse [Tag = COHERENT-NZ] | Registered on: 01-Apr-2025
+akora.co.uk | TAKEN | Mr George Marshall t/a Brandwise [Tag = BRANDWISE] | Registered on: 17-Jun-2023
+akordo.co.uk | FREE | No match for "akordo.co.uk". | WHOIS lookup made at 19:53:38 23-Dec-2026
+allaye.co.uk | FREE | No match for "allaye.co.uk". | WHOIS lookup made at 19:53:39 23-Dec-2026
+alvio.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 25-Nov-2018
+alvo.co.uk | TAKEN | Cloudflare, Inc. [Tag = CLOUDFLARE] | Registered on: 22-Oct-1999
+amelo.co.uk | TAKEN | Namecheap, Inc. [Tag = NAMECHEAP-INC] | Registered on: 28-Sep-2015
+annuo.co.uk | FREE | No match for "annuo.co.uk". | WHOIS lookup made at 19:53:45 23-Dec-2026
+anuo.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 20-Apr-2024
+approva.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 29-Mar-2024
+aprova.co.uk | FREE | No match for "aprova.co.uk". | WHOIS lookup made at 19:53:50 23-Dec-2026
+aprovi.co.uk | FREE | No match for "aprovi.co.uk". | WHOIS lookup made at 19:53:51 23-Dec-2026
+aprovo.co.uk | FREE | No match for "aprovo.co.uk". | WHOIS lookup made at 19:53:52 23-Dec-2026
+asenti.co.uk | TAKEN | Cloud Next Ltd [Tag = CLOUDNEXT] | Registered on: 31-Aug-2005
+assenta.co.uk | TAKEN | Claranet Limited t/a Claranet [Tag = CLARANET] | Registered on: 16-Jan-2002
+avivo.co.uk | TAKEN | Stenning Limited t/a Client Domain Management [Tag = DOF] | Registered on: 23-Apr-2020
+avora.co.uk | TAKEN | Mr A Hackett [Tag = DOMAINSERVE] | Registered on: 01-Feb-2025
+aybo.co.uk | TAKEN | Dynadot, LLC t/a Dynadot [Tag = DYNADOT] | Registered on: 08-Nov-2026
+ayeall.co.uk | FREE | No match for "ayeall.co.uk". | WHOIS lookup made at 19:54:02 23-Dec-2026
+ayeba.co.uk | FREE | No match for "ayeba.co.uk". | WHOIS lookup made at 19:54:04 23-Dec-2026
+ayelot.co.uk | FREE | No match for "ayelot.co.uk". | WHOIS lookup made at 19:54:06 23-Dec-2026
+ayemi.co.uk | FREE | No match for "ayemi.co.uk". | WHOIS lookup made at 19:54:07 23-Dec-2026
+ayemo.co.uk | FREE | No match for "ayemo.co.uk". | WHOIS lookup made at 19:54:09 23-Dec-2026
+ayenna.co.uk | FREE | No match for "ayenna.co.uk". | WHOIS lookup made at 19:54:10 23-Dec-2026
+ayeri.co.uk | FREE | No match for "ayeri.co.uk". | WHOIS lookup made at 19:54:12 23-Dec-2026
+ayesa.co.uk | TAKEN | Dynadot, LLC t/a Dynadot [Tag = DYNADOT] | Registered on: 03-Jun-2026
+ayeso.co.uk | FREE | No match for "ayeso.co.uk". | WHOIS lookup made at 19:54:15 23-Dec-2026
+ayeto.co.uk | FREE | No match for "ayeto.co.uk". | WHOIS lookup made at 19:54:16 23-Dec-2026
+ayetu.co.uk | FREE | No match for "ayetu.co.uk". | WHOIS lookup made at 19:54:18 23-Dec-2026
+ayeuna.co.uk | FREE | No match for "ayeuna.co.uk". | WHOIS lookup made at 19:54:20 23-Dec-2026
+ayewe.co.uk | FREE | No match for "ayewe.co.uk". | WHOIS lookup made at 19:54:21 23-Dec-2026
+aymi.co.uk | TAKEN | Chris Conwell t/a Zycon Domains [Tag = ZYCON] | Registered on: 30-Jun-2026
+aymo.co.uk | TAKEN | Porkbun LLC [Tag = PORKBUN] | Registered on: 12-Dec-2009
+ayoli.co.uk | FREE | No match for "ayoli.co.uk". | WHOIS lookup made at 19:54:26 23-Dec-2026
+ayoma.co.uk | FREE | No match for "ayoma.co.uk". | WHOIS lookup made at 19:54:27 23-Dec-2026
+ayona.co.uk | FREE | No match for "ayona.co.uk". | WHOIS lookup made at 19:54:29 23-Dec-2026
+ayuna.co.uk | TAKEN | Namecheap, Inc. [Tag = NAMECHEAP-INC] | Registered on: 06-Nov-2025
+ayvia.co.uk | TAKEN | Ionos SE [Tag = 1AND1] | Registered on: 23-Sep-2021
+ayzo.co.uk | FREE | No match for "ayzo.co.uk". | WHOIS lookup made at 19:54:33 23-Dec-2026
+bavio.co.uk | FREE | No match for "bavio.co.uk". | WHOIS lookup made at 19:54:35 23-Dec-2026
+bimo.co.uk | TAKEN | 123-Reg Limited t/a 123-reg [Tag = 123-REG] | Registered on: 20-Oct-1997
+birli.co.uk | FREE | No match for "birli.co.uk". | WHOIS lookup made at 19:54:38 23-Dec-2026
+birlo.co.uk | TAKEN | Cloudflare, Inc. [Tag = CLOUDFLARE] | Registered on: 28-Mar-2026
+bovi.co.uk | TAKEN | Team Blue Internet Services UK Limited t/a Team Blue Internet Services Limited t/a LCN [Tag = LCN] | Registered on: 01-Oct-2007
+cordi.co.uk | FREE | No match for "cordi.co.uk". | WHOIS lookup made at 19:54:42 23-Dec-2026
+cosia.co.uk | TAKEN | Ionos SE [Tag = 1AND1] | Registered on: 24-May-2008
+cosio.co.uk | TAKEN | Ionos SE [Tag = 1AND1] | Registered on: 02-Jan-2019
+dakordo.co.uk | FREE | No match for "dakordo.co.uk". | WHOIS lookup made at 19:54:46 23-Dec-2026
+dova.co.uk | TAKEN | Garth Piesse [Tag = COHERENT-NZ] | Registered on: 04-Feb-2016
+dovela.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 14-Jun-2018
+dovi.co.uk | TAKEN | Garth Piesse [Tag = COHERENT-NZ] | Registered on: 20-Jan-2025
+eloa.co.uk | TAKEN | Gandi [Tag = GANDI] | Registered on: 30-May-2018
+elova.co.uk | FREE | No match for "elova.co.uk". | WHOIS lookup made at 19:54:53 23-Dec-2026
+elovo.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 18-Jun-2021
+evetta.co.uk | FREE | No match for "evetta.co.uk". | WHOIS lookup made at 19:54:56 23-Dec-2026
+eviva.co.uk | TAKEN | Fasthosts Internet Ltd [Tag = LIVEDOMAINS] | Registered on: 16-Aug-2004
+evviva.co.uk | TAKEN | Zen Internet Limited [Tag = ZENSYS] | Registered on: 27-Apr-2007
+haana.co.uk | TAKEN | Namecheap, Inc. [Tag = NAMECHEAP-INC] | Registered on: 27-May-2025
+haanu.co.uk | FREE | No match for "haanu.co.uk". | WHOIS lookup made at 19:55:02 23-Dec-2026
+haera.co.uk | TAKEN | Namecheap, Inc. [Tag = NAMECHEAP-INC] | Registered on: 06-Apr-2026
+haiyo.co.uk | FREE | No match for "haiyo.co.uk". | WHOIS lookup made at 19:55:05 23-Dec-2026
+hoopo.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 12-Jan-2013
+hoora.co.uk | TAKEN | Ascio Technologies Corp. Denmark &ndash; filial af Ascio Technologies Corp. Canada [Tag = ASCIO] | Registered on: 16-Apr-2025
+hooro.co.uk | FREE | No match for "hooro.co.uk". | WHOIS lookup made at 19:55:09 23-Dec-2026
+huddo.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 18-Jul-2016
+hurra.co.uk | TAKEN | Hosting Concepts B.V. [Tag = REGISTRAR-EU] | Registered on: 07-Aug-2018
+hurro.co.uk | FREE | No match for "hurro.co.uk". | WHOIS lookup made at 19:55:13 23-Dec-2026
+huvo.co.uk | TAKEN | Fasthosts Internet Ltd [Tag = LIVEDOMAINS] | Registered on: 23-Sep-2024
+itala.co.uk | TAKEN | Register.com Inc t/a Network Solutions [Tag = NSI-US] | Registered on: 29-Dec-2018
+itaya.co.uk | TAKEN | 123-Reg Limited t/a 123-reg [Tag = 123-REG] | Registered on: 17-Mar-2021
+javo.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 24-Oct-2001
+jayo.co.uk | TAKEN | Mark Adams t/a 3DWeb.co.uk [Tag = 3DWEB] | Registered on: 25-Jul-2013
+jivo.co.uk | TAKEN | Stenning Limited t/a Client Domain Management [Tag = DOF] | Registered on: 25-Aug-2019
+junoa.co.uk | FREE | No match for "junoa.co.uk". | WHOIS lookup made at 19:55:24 23-Dec-2026
+junti.co.uk | FREE | No match for "junti.co.uk". | WHOIS lookup made at 19:55:26 23-Dec-2026
+juntly.co.uk | FREE | No match for "juntly.co.uk". | WHOIS lookup made at 19:55:27 23-Dec-2026
+juntu.co.uk | FREE | No match for "juntu.co.uk". | WHOIS lookup made at 19:55:29 23-Dec-2026
+junzo.co.uk | FREE | No match for "junzo.co.uk". | WHOIS lookup made at 19:55:30 23-Dec-2026
+juva.co.uk | TAKEN | Garth Piesse [Tag = COHERENT-NZ] | Registered on: 28-Mar-2022
+kavi.co.uk | TAKEN | Greg Findley [Tag = MANTRA] | Registered on: 18-Dec-2024
+kemo.co.uk | TAKEN | Fasthosts Internet Ltd [Tag = LIVEDOMAINS] | Registered on: before Aug-1996
+kivaro.co.uk | TAKEN | Cloudflare, Inc. [Tag = CLOUDFLARE] | Registered on: 01-Apr-2026
+kivo.co.uk | TAKEN | Islam Hegazy [Tag = HEGAZY] | Registered on: 21-May-2023
+kiya.co.uk | TAKEN | Easily Limited t/a easily.co.uk [Tag = WEBCONSULTANCY] | Registered on: 19-Mar-2004
+kiyo.co.uk | TAKEN | Mark Adams t/a 3DWeb.co.uk [Tag = 3DWEB] | Registered on: 18-May-2011
+korda.co.uk | TAKEN | Ionos SE [Tag = 1AND1] | Registered on: 12-Aug-2004
+kordi.co.uk | TAKEN | 123-Reg Limited t/a 123-reg [Tag = 123-REG] | Registered on: 17-Feb-2004
+kordia.co.uk | TAKEN | Tucows Inc t/a Tucows [Tag = TUCOWS-CA] | Registered on: 10-Mar-2014
+kordo.co.uk | TAKEN | OVH [Tag = OVH-FR] | Registered on: 22-Jul-2021
+kosi.co.uk | TAKEN | 123-Reg Limited t/a 123-reg [Tag = 123-REG] | Registered on: 26-Oct-1999
+kosio.co.uk | FREE | No match for "kosio.co.uk". | WHOIS lookup made at 19:55:50 23-Dec-2026
+kotai.co.uk | TAKEN | OVH [Tag = OVH-FR] | Registered on: 01-Jun-2012
+kumba.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 16-Jan-2021
+kumbo.co.uk | FREE | No match for "kumbo.co.uk". | WHOIS lookup made at 19:55:54 23-Dec-2026
+kumora.co.uk | TAKEN | Team Blue Internet Services UK Limited t/a Team Blue Internet Services Limited t/a names.co.uk [Tag = NAMESCO] | Registered on: 30-Jan-2017
+lovio.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 03-Jun-2025
+luma.co.uk | TAKEN | GoDaddy Corporate Domains LLC [Tag = BRANDSIGHT] | Registered on: 15-Aug-2005
+lumo.co.uk | TAKEN | CSC Corporate Domains, Inc [Tag = CSC-CORP-DOMAINS] | Registered on: 24-May-2013
+lumora.co.uk | TAKEN | Domain Services &amp; Management Ltd t/a DOMAIN SERVICES & MANAGEMENT LTD [Tag = DSMLTD] | Registered on: 13-Jan-2025
+luvo.co.uk | TAKEN | Namecheap, Inc. [Tag = NAMECHEAP-INC] | Registered on: 09-Apr-2011
+mavu.co.uk | FREE | No match for "mavu.co.uk". | WHOIS lookup made at 19:56:05 23-Dec-2026
+mokki.co.uk | TAKEN | Team Blue Internet Services UK Limited t/a Team Blue Internet Services Limited t/a names.co.uk [Tag = NAMESCO] | Registered on: 07-Feb-2013
+mokko.co.uk | FREE | No match for "mokko.co.uk". | WHOIS lookup made at 19:56:07 23-Dec-2026
+moko.co.uk | TAKEN | Fasthosts Internet Ltd [Tag = LIVEDOMAINS] | Registered on: 20-Jan-2010
+moova.co.uk | TAKEN | Garth Piesse [Tag = COHERENT-NZ] | Registered on: 18-Apr-2025
+movaro.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 25-Apr-2022
+muvo.co.uk | TAKEN | 123-Reg Limited t/a 123-reg [Tag = 123-REG] | Registered on: 24-Oct-2010
+naiko.co.uk | TAKEN | CSC Corporate Domains, Inc [Tag = CSC-CORP-DOMAINS] | Registered on: 17-Feb-2003
+naiva.co.uk | FREE | No match for "naiva.co.uk". | WHOIS lookup made at 19:56:16 23-Dec-2026
+naiya.co.uk | TAKEN | Garth Piesse [Tag = COHERENT-NZ] | Registered on: 18-Jun-2025
+naiyo.co.uk | FREE | No match for "naiyo.co.uk". | WHOIS lookup made at 19:56:19 23-Dec-2026
+nodall.co.uk | FREE | No match for "nodall.co.uk". | WHOIS lookup made at 19:56:20 23-Dec-2026
+nodalo.co.uk | FREE | No match for "nodalo.co.uk". | WHOIS lookup made at 19:56:21 23-Dec-2026
+nodaya.co.uk | FREE | No match for "nodaya.co.uk". | WHOIS lookup made at 19:56:23 23-Dec-2026
+nodea.co.uk | TAKEN | Namecheap, Inc. [Tag = NAMECHEAP-INC] | Registered on: 19-Dec-2025
+nodeo.co.uk | TAKEN | Sam Charles [Tag = CHARLES] | Registered on: 12-Oct-2026
+nodiva.co.uk | FREE | No match for "nodiva.co.uk". | WHOIS lookup made at 19:56:27 23-Dec-2026
+nodlo.co.uk | FREE | No match for "nodlo.co.uk". | WHOIS lookup made at 19:56:29 23-Dec-2026
+nodmo.co.uk | TAKEN | Cloudflare, Inc. [Tag = CLOUDFLARE] | Registered on: 15-Dec-2026
+nodsay.co.uk | TAKEN | Combell NV [Tag = COMBELL] | Registered on: 17-Dec-2026
+nodu.co.uk | TAKEN | Namecheap, Inc. [Tag = NAMECHEAP-INC] | Registered on: 25-Apr-2025
+noduna.co.uk | FREE | No match for "noduna.co.uk". | WHOIS lookup made at 19:56:36 23-Dec-2026
+nutavo.co.uk | FREE | No match for "nutavo.co.uk". | WHOIS lookup made at 19:56:37 23-Dec-2026
+nutio.co.uk | TAKEN | Fasthosts Internet Ltd [Tag = LIVEDOMAINS] | Registered on: 18-Dec-2026
+nutiva.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 22-May-2015
+nuto.co.uk | TAKEN | TwentyTwentyMedia Limited t/a GBNames [Tag = GBNAMES] | Registered on: 31-May-2020
+nutus.co.uk | FREE | No match for "nutus.co.uk". | WHOIS lookup made at 19:56:43 23-Dec-2026
+nuvi.co.uk | TAKEN | Jonathan Gregory t/a isurveyor.com [Tag = ISURVEYOR] | Registered on: 18-Aug-2017
+nuvo.co.uk | TAKEN | 123-Reg Limited t/a 123-reg [Tag = 123-REG] | Registered on: 31-Dec-2020
+nuya.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 22-Sep-2017
+nuye.co.uk | FREE | No match for "nuye.co.uk". | WHOIS lookup made at 19:56:48 23-Dec-2026
+nuyo.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 20-May-2025
+odelo.co.uk | FREE | No match for "odelo.co.uk". | WHOIS lookup made at 19:56:51 23-Dec-2026
+okali.co.uk | FREE | No match for "okali.co.uk". | WHOIS lookup made at 19:56:52 23-Dec-2026
+okavo.co.uk | FREE | No match for "okavo.co.uk". | WHOIS lookup made at 19:56:54 23-Dec-2026
+okayo.co.uk | TAKEN | Dynadot, LLC t/a Dynadot [Tag = DYNADOT] | Registered on: 27-Oct-2025
+okee.co.uk | TAKEN | Team Blue Internet Services UK Limited t/a Team Blue Internet Services Limited t/a names.co.uk [Tag = NAMESCO] | Registered on: 23-Nov-2014
+okeli.co.uk | FREE | No match for "okeli.co.uk". | WHOIS lookup made at 19:56:58 23-Dec-2026
+okeo.co.uk | TAKEN | Stenning Limited t/a Client Domain Management [Tag = DOF] | Registered on: 10-Aug-2024
+okido.co.uk | TAKEN | 123-Reg Limited t/a 123-reg [Tag = 123-REG] | Registered on: 29-Mar-2006
+okio.co.uk | TAKEN | Register.com Inc t/a Network Solutions [Tag = NSI-US] | Registered on: 30-Jan-2019
+okora.co.uk | FREE | No match for "okora.co.uk". | WHOIS lookup made at 19:57:04 23-Dec-2026
+omnio.co.uk | TAKEN | InterNetx GmbH [Tag = INTERNETX-DE] | Registered on: 15-Nov-2002
+ovalo.co.uk | TAKEN | Namecheap, Inc. [Tag = NAMECHEAP-INC] | Registered on: 13-Aug-2025
+ovaya.co.uk | FREE | No match for "ovaya.co.uk". | WHOIS lookup made at 19:57:08 23-Dec-2026
+ovira.co.uk | TAKEN | Dreamscape Networks International Pte Ltd [Tag = DREAMSCAPE] | Registered on: 03-Feb-2021
+palia.co.uk | TAKEN | Atom.com Domains LLC [Tag = ATOMDOMAINS] | Registered on: 30-Nov-2026
+palio.co.uk | TAKEN | UK-2 Limited t/a UK2 [Tag = UK2NET] | Registered on: 31-Jan-2001
+paloa.co.uk | FREE | No match for "paloa.co.uk". | WHOIS lookup made at 19:57:14 23-Dec-2026
+paloo.co.uk | FREE | No match for "paloo.co.uk". | WHOIS lookup made at 19:57:15 23-Dec-2026
+pavio.co.uk | FREE | No match for "pavio.co.uk". | WHOIS lookup made at 19:57:17 23-Dec-2026
+pemo.co.uk | TAKEN | Garth Piesse [Tag = COHERENT-NZ] | Registered on: 28-Jun-2016
+placeta.co.uk | FREE | No match for "placeta.co.uk". | WHOIS lookup made at 19:57:20 23-Dec-2026
+placio.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 04-May-2026
+plauda.co.uk | FREE | No match for "plauda.co.uk". | WHOIS lookup made at 19:57:22 23-Dec-2026
+plaudi.co.uk | FREE | No match for "plaudi.co.uk". | WHOIS lookup made at 19:57:24 23-Dec-2026
+plaudo.co.uk | FREE | No match for "plaudo.co.uk". | WHOIS lookup made at 19:57:25 23-Dec-2026
+plura.co.uk | TAKEN | Gandi [Tag = GANDI] | Registered on: 30-Mar-2018
+pluro.co.uk | TAKEN | Squarespace Domains LLC t/a SQUARESPACE DOMAINS [Tag = SQUARESPACE] | Registered on: 01-Aug-2020
+pomio.co.uk | FREE | No match for "pomio.co.uk". | WHOIS lookup made at 19:57:30 23-Dec-2026
+ralli.co.uk | TAKEN | 20i Ltd [Tag = STACK] | Registered on: 18-Jan-2007
+rallo.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 10-Dec-2026
+rova.co.uk | TAKEN | Hosting Concepts B.V. [Tag = REGISTRAR-EU] | Registered on: 07-Apr-2026
+sayaye.co.uk | FREE | No match for "sayaye.co.uk". | WHOIS lookup made at 19:57:35 23-Dec-2026
+saynod.co.uk | FREE | No match for "saynod.co.uk". | WHOIS lookup made at 19:57:37 23-Dec-2026
+sembla.co.uk | FREE | No match for "sembla.co.uk". | WHOIS lookup made at 19:57:38 23-Dec-2026
+semblo.co.uk | FREE | No match for "semblo.co.uk". | WHOIS lookup made at 19:57:39 23-Dec-2026
+senti.co.uk | TAKEN | 123-Reg Limited t/a 123-reg [Tag = 123-REG] | Registered on: 25-May-2005
+sentio.co.uk | TAKEN | Spicerhaart Group Services Limited [Tag = SPICERHAART] | Registered on: 19-Jul-2000
+sento.co.uk | TAKEN | Garth Piesse [Tag = COHERENT-NZ] | Registered on: 16-Apr-2021
+simly.co.uk | TAKEN | Gandi [Tag = GANDI] | Registered on: 16-May-2017
+simola.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 20-Dec-2023
+simoo.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 07-Jun-2025
+sivi.co.uk | TAKEN | Backorder Ltd [Tag = DROPPED-UK] | Registered on: 10-Sep-2026
+sivo.co.uk | TAKEN | Islam Hegazy [Tag = HEGAZY] | Registered on: 01-Sep-2021
+somora.co.uk | TAKEN | IEInternet.com Limited t/a IE Internet [Tag = IEINTERNET] | Registered on: 19-Aug-2008
+spolo.co.uk | TAKEN | Domain Science Ltd t/a autoBackorder [Tag = AUTOBACKORDER] | Registered on: 21-Jul-2026
+tahio.co.uk | FREE | No match for "tahio.co.uk". | WHOIS lookup made at 19:57:55 23-Dec-2026
+tandi.co.uk | TAKEN | Garth Piesse [Tag = COHERENT-NZ] | Registered on: 23-May-2023
+tavi.co.uk | TAKEN | Andrews &amp; Arnold Ltd [Tag = AAISP] | Registered on: 30-Dec-1996
+tavora.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 05-Mar-2025
+teyo.co.uk | TAKEN | James Tuplin [Tag = TUPLIN] | Registered on: 30-Jun-2026
+thumba.co.uk | TAKEN | Namecheap, Inc. t/a Spaceship [Tag = SPACESHIP] | Registered on: 03-Dec-2025
+thumbo.co.uk | FREE | No match for "thumbo.co.uk". | WHOIS lookup made at 19:58:03 23-Dec-2026
+tillo.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 06-Apr-2020
+tilsa.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 25-Feb-2021
+togi.co.uk | TAKEN | Premkumar Veerabadran t/a sitekart [Tag = PREMKUMARV] | Registered on: 13-Sep-2023
+togly.co.uk | FREE | No match for "togly.co.uk". | WHOIS lookup made at 19:58:09 23-Dec-2026
+tovi.co.uk | TAKEN | 123-Reg Limited t/a 123-reg [Tag = 123-REG] | Registered on: 07-Jul-2020
+tovo.co.uk | TAKEN | DomainSpot LLC [Tag = DOMAINSPOT] | Registered on: 26-Aug-2006
+tuggo.co.uk | FREE | No match for "tuggo.co.uk". | WHOIS lookup made at 19:58:13 23-Dec-2026
+tuto.co.uk | TAKEN | OVH [Tag = OVH-FR] | Registered on: 04-Mar-2009
+tuttu.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 02-Sep-2026
+tuvalo.co.uk | FREE | No match for "tuvalo.co.uk". | WHOIS lookup made at 19:58:17 23-Dec-2026
+tuvo.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 19-Oct-2026
+ulava.co.uk | FREE | No match for "ulava.co.uk". | WHOIS lookup made at 19:58:20 23-Dec-2026
+unalo.co.uk | FREE | No match for "unalo.co.uk". | WHOIS lookup made at 19:58:22 23-Dec-2026
+unaly.co.uk | FREE | No match for "unaly.co.uk". | WHOIS lookup made at 19:58:23 23-Dec-2026
+unami.co.uk | TAKEN | Ionos SE [Tag = 1AND1] | Registered on: 16-Apr-2004
+unamo.co.uk | FREE | No match for "unamo.co.uk". | WHOIS lookup made at 19:58:26 23-Dec-2026
+unaro.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 15-Apr-2020
+unasi.co.uk | FREE | No match for "unasi.co.uk". | WHOIS lookup made at 19:58:29 23-Dec-2026
+unavota.co.uk | FREE | No match for "unavota.co.uk". | WHOIS lookup made at 19:58:30 23-Dec-2026
+unaya.co.uk | FREE | No match for "unaya.co.uk". | WHOIS lookup made at 19:58:32 23-Dec-2026
+unaye.co.uk | FREE | No match for "unaye.co.uk". | WHOIS lookup made at 19:58:33 23-Dec-2026
+unely.co.uk | FREE | No match for "unely.co.uk". | WHOIS lookup made at 19:58:35 23-Dec-2026
+unisi.co.uk | TAKEN | Heart Internet Limited t/a Heart Internet [Tag = EXTEND] | Registered on: 10-Nov-2026
+univo.co.uk | TAKEN | Namecheap, Inc. t/a Spaceship [Tag = SPACESHIP] | Registered on: 19-Jan-2026
+unizo.co.uk | TAKEN | Namecheap, Inc. [Tag = NAMECHEAP-INC] | Registered on: 21-Jan-2026
+unoma.co.uk | FREE | No match for "unoma.co.uk". | WHOIS lookup made at 19:58:40 23-Dec-2026
+unvota.co.uk | FREE | No match for "unvota.co.uk". | WHOIS lookup made at 19:58:41 23-Dec-2026
+vamio.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 06-Jul-2026
+vamoo.co.uk | FREE | No match for "vamoo.co.uk". | WHOIS lookup made at 19:58:44 23-Dec-2026
+vaya.co.uk | TAKEN | Mr DJ Wood t/a Domain Names Ltd [Tag = UNFORGETTABLE] | Registered on: 14-Mar-2022
+velora.co.uk | TAKEN | Stenning Limited t/a Client Domain Management [Tag = DOF] | Registered on: 06-Apr-2025
+verda.co.uk | TAKEN | Ionos SE [Tag = 1AND1] | Registered on: 11-Jul-2006
+verdio.co.uk | TAKEN | Register.com Inc t/a Network Solutions [Tag = NSI-US] | Registered on: 12-Dec-2026
+votana.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 23-Jan-2019
+votaya.co.uk | FREE | No match for "votaya.co.uk". | WHOIS lookup made at 19:58:53 23-Dec-2026
+voteo.co.uk | TAKEN | Namecheap, Inc. [Tag = NAMECHEAP-INC] | Registered on: 30-Jan-2026
+votiva.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 03-Mar-2019
+votly.co.uk | FREE | No match for "votly.co.uk". | WHOIS lookup made at 19:58:57 23-Dec-2026
+votoo.co.uk | FREE | No match for "votoo.co.uk". | WHOIS lookup made at 19:58:58 23-Dec-2026
+votra.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 25-Sep-2020
+vovo.co.uk | TAKEN | Tool Domains EOOD t/a Salestrar.com [Tag = SALESTRAR] | Registered on: 31-Aug-2024
+weaye.co.uk | FREE | No match for "weaye.co.uk". | WHOIS lookup made at 19:59:03 23-Dec-2026
+wesi.co.uk | TAKEN | Garth Piesse [Tag = COHERENT-NZ] | Registered on: 01-Feb-2025
+wooza.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 24-Sep-2025
+yavora.co.uk | FREE | No match for "yavora.co.uk". | WHOIS lookup made at 19:59:07 23-Dec-2026
+yayli.co.uk | FREE | No match for "yayli.co.uk". | WHOIS lookup made at 19:59:08 23-Dec-2026
+yebba.co.uk | FREE | No match for "yebba.co.uk". | WHOIS lookup made at 19:59:10 23-Dec-2026
+yeboo.co.uk | FREE | No match for "yeboo.co.uk". | WHOIS lookup made at 19:59:11 23-Dec-2026
+yeseo.co.uk | TAKEN | Namecheap, Inc. [Tag = NAMECHEAP-INC] | Registered on: 16-Feb-2022
+yesi.co.uk | TAKEN | Garth Piesse [Tag = COHERENT-NZ] | Registered on: 25-Sep-2026
+yesli.co.uk | FREE | No match for "yesli.co.uk". | WHOIS lookup made at 19:59:16 23-Dec-2026
+yesoo.co.uk | TAKEN | Namecheap, Inc. [Tag = NAMECHEAP-INC] | Registered on: 23-Apr-2026
+yessa.co.uk | FREE | No match for "yessa.co.uk". | WHOIS lookup made at 19:59:19 23-Dec-2026
+yesso.co.uk | TAKEN | Abion AB [Tag = ABION] | Registered on: 03-Mar-2026
+yesuna.co.uk | FREE | No match for "yesuna.co.uk". | WHOIS lookup made at 19:59:22 23-Dec-2026
+yeza.co.uk | TAKEN | Namecheap, Inc. t/a Spaceship [Tag = SPACESHIP] | Registered on: 01-Dec-2025
+yezo.co.uk | FREE | No match for "yezo.co.uk". | WHOIS lookup made at 19:59:24 23-Dec-2026
+yippo.co.uk | TAKEN | 123-Reg Limited t/a 123-reg [Tag = 123-REG] | Registered on: 02-Apr-2004
+yovi.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 29-Sep-2025
+yovo.co.uk | TAKEN | Namecheap, Inc. t/a Spaceship [Tag = SPACESHIP] | Registered on: 14-Mar-2024
+yuli.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 04-Jan-2024
+yulo.co.uk | TAKEN | Mark Adams t/a 3DWeb.co.uk [Tag = 3DWEB] | Registered on: 23-Feb-2024
+allsay.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 03-Oct-2001
+yumo.co.uk | TAKEN | Tool Domains EOOD t/a Salestrar.com [Tag = SALESTRAR] | Registered on: 19-Mar-2024
+allsayaye.co.uk | FREE | No match for "allsayaye.co.uk". | WHOIS lookup made at 19:59:34 23-Dec-2026
+yuvo.co.uk | TAKEN | 123-Reg Limited t/a 123-reg [Tag = 123-REG] | Registered on: 16-Jul-2020
+zavio.co.uk | TAKEN | Garth Piesse [Tag = COHERENT-NZ] | Registered on: 13-Sep-2026
+alrighto.co.uk | FREE | No match for "alrighto.co.uk". | WHOIS lookup made at 19:59:36 23-Dec-2026
+ayefive.co.uk | FREE | No match for "ayefive.co.uk". | WHOIS lookup made at 19:59:37 23-Dec-2026
+zemo.co.uk | TAKEN | Cloudflare, Inc. [Tag = CLOUDFLARE] | Registered on: 26-May-2005
+ayella.co.uk | FREE | No match for "ayella.co.uk". | WHOIS lookup made at 19:59:39 23-Dec-2026
+zippa.co.uk | TAKEN | Gandi [Tag = GANDI] | Registered on: 31-Aug-1999
+ayelot.co.uk | FREE | No match for "ayelot.co.uk". | WHOIS lookup made at 19:59:40 23-Dec-2026
+zoli.co.uk | TAKEN | Garth Piesse [Tag = COHERENT-NZ] | Registered on: 08-Nov-2024
+ayenod.co.uk | FREE | No match for "ayenod.co.uk". | WHOIS lookup made at 19:59:41 23-Dec-2026
+zolo.co.uk | TAKEN | UK-2 Limited t/a UK2 [Tag = UK2NET] | Registered on: 10-Nov-1999
+ayeparty.co.uk | FREE | No match for "ayeparty.co.uk". | WHOIS lookup made at 19:59:43 23-Dec-2026
+zova.co.uk | TAKEN | Greg Findley t/a Mantra Design [Tag = MANTRADESIGN] | Registered on: 22-Apr-2026
+ayequid.co.uk | FREE | No match for "ayequid.co.uk". | WHOIS lookup made at 19:59:44 23-Dec-2026
+zovi.co.uk | TAKEN | Namecheap, Inc. t/a Spaceship [Tag = SPACESHIP] | Registered on: 01-Nov-2025
+ayesay.co.uk | FREE | No match for "ayesay.co.uk". | WHOIS lookup made at 19:59:45 23-Dec-2026
+zuli.co.uk | TAKEN | Namecheap, Inc. [Tag = NAMECHEAP-INC] | Registered on: 26-Oct-2026
+ayeteamo.co.uk | FREE | No match for "ayeteamo.co.uk". | WHOIS lookup made at 19:59:47 23-Dec-2026
+zulo.co.uk | TAKEN | Hans Lempka [Tag = ALPHADOMAINS] | Registered on: 25-Jan-2026
+zuvi.co.uk | TAKEN | Premkumar Veerabadran t/a sitekart [Tag = PREMKUMARV] | Registered on: 25-Nov-2026
+ayetoast.co.uk | FREE | No match for "ayetoast.co.uk". | WHOIS lookup made at 19:59:48 23-Dec-2026
+bunchnod.co.uk | FREE | No match for "bunchnod.co.uk". | WHOIS lookup made at 19:59:50 23-Dec-2026
+zuvo.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 17-Apr-2012
+caravanlot.co.uk | FREE | No match for "caravanlot.co.uk". | WHOIS lookup made at 19:59:51 23-Dec-2026
+cheersaye.co.uk | FREE | No match for "cheersaye.co.uk". | WHOIS lookup made at 19:59:53 23-Dec-2026
+cheerslot.co.uk | FREE | No match for "cheerslot.co.uk". | WHOIS lookup made at 19:59:54 23-Dec-2026
+cheersnod.co.uk | FREE | No match for "cheersnod.co.uk". | WHOIS lookup made at 19:59:55 23-Dec-2026
+chipinlot.co.uk | FREE | No match for "chipinlot.co.uk". | WHOIS lookup made at 19:59:57 23-Dec-2026
+chipsy.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 24-Jan-2017
+chipzy.co.uk | FREE | No match for "chipzy.co.uk". | WHOIS lookup made at 19:59:59 23-Dec-2026
+chorusa.co.uk | FREE | No match for "chorusa.co.uk". | WHOIS lookup made at 20:00:01 23-Dec-2026
+choruso.co.uk | FREE | No match for "choruso.co.uk". | WHOIS lookup made at 20:00:02 23-Dec-2026
+compassly.co.uk | FREE | No match for "compassly.co.uk". | WHOIS lookup made at 20:00:04 23-Dec-2026
+convoylot.co.uk | FREE | No match for "convoylot.co.uk". | WHOIS lookup made at 20:00:05 23-Dec-2026
+corusly.co.uk | FREE | No match for "corusly.co.uk". | WHOIS lookup made at 20:00:07 23-Dec-2026
+divvio.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 09-Oct-2025
+divvylot.co.uk | FREE | No match for "divvylot.co.uk". | WHOIS lookup made at 20:00:10 23-Dec-2026
+fiverly.co.uk | FREE | No match for "fiverly.co.uk". | WHOIS lookup made at 20:00:11 23-Dec-2026
+gerrin.co.uk | TAKEN | Ionos SE [Tag = 1AND1] | Registered on: 15-Nov-2026
+getinthere.co.uk | TAKEN | Easy Internet Solutions Ltd t/a NetNerd [Tag = EASY-INTERNET] | Registered on: 05-Aug-2023
+goallgo.co.uk | FREE | No match for "goallgo.co.uk". | WHOIS lookup made at 20:00:15 23-Dec-2026
+goan.co.uk | TAKEN | XNS Registrar B.V. [Tag = XNSREG] | Registered on: 27-Nov-2017
+gowan.co.uk | TAKEN | Ionos SE [Tag = 1AND1] | Registered on: 21-Dec-1999
+groupquid.co.uk | FREE | No match for "groupquid.co.uk". | WHOIS lookup made at 20:00:27 23-Dec-2026
+harbourly.co.uk | TAKEN | Ionos SE [Tag = 1AND1] | Registered on: 10-Jul-2025
+hearsay.co.uk | TAKEN | Mark Adams t/a 3DWeb.co.uk [Tag = 3DWEB] | Registered on: 04-Jul-2011
+hearya.co.uk | FREE | No match for "hearya.co.uk". | WHOIS lookup made at 20:00:31 23-Dec-2026
+hearye.co.uk | TAKEN | Porkbun LLC [Tag = PORKBUN] | Registered on: 28-Mar-2026
+heckyes.co.uk | FREE | No match for "heckyes.co.uk". | WHOIS lookup made at 20:00:34 23-Dec-2026
+hellyes.co.uk | TAKEN | Garth Piesse [Tag = COHERENT-NZ] | Registered on: 19-Aug-2015
+herewego.co.uk | TAKEN | Mark Adams t/a 3DWeb.co.uk [Tag = 3DWEB] | Registered on: 26-Feb-2008
+huddlelot.co.uk | FREE | No match for "huddlelot.co.uk". | WHOIS lookup made at 20:00:38 23-Dec-2026
+huddlenest.co.uk | FREE | No match for "huddlenest.co.uk". | WHOIS lookup made at 20:00:39 23-Dec-2026
+hudlo.co.uk | FREE | No match for "hudlo.co.uk". | WHOIS lookup made at 20:00:41 23-Dec-2026
+jarlot.co.uk | FREE | No match for "jarlot.co.uk". | WHOIS lookup made at 20:00:42 23-Dec-2026
+kitelot.co.uk | FREE | No match for "kitelot.co.uk". | WHOIS lookup made at 20:00:44 23-Dec-2026
+kittybunch.co.uk | FREE | No match for "kittybunch.co.uk". | WHOIS lookup made at 20:00:45 23-Dec-2026
+kittylot.co.uk | FREE | No match for "kittylot.co.uk". | WHOIS lookup made at 20:00:46 23-Dec-2026
+kittynod.co.uk | FREE | No match for "kittynod.co.uk". | WHOIS lookup made at 20:00:48 23-Dec-2026
+kittyparty.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 19-Jun-2025
+kittyround.co.uk | FREE | No match for "kittyround.co.uk". | WHOIS lookup made at 20:00:50 23-Dec-2026
+lotnod.co.uk | FREE | No match for "lotnod.co.uk". | WHOIS lookup made at 20:00:52 23-Dec-2026
+mobnod.co.uk | FREE | No match for "mobnod.co.uk". | WHOIS lookup made at 20:00:53 23-Dec-2026
+murmurnest.co.uk | FREE | No match for "murmurnest.co.uk". | WHOIS lookup made at 20:00:55 23-Dec-2026
+nodaye.co.uk | FREE | No match for "nodaye.co.uk". | WHOIS lookup made at 20:00:56 23-Dec-2026
+nodbunch.co.uk | FREE | No match for "nodbunch.co.uk". | WHOIS lookup made at 20:00:58 23-Dec-2026
+nodcheers.co.uk | FREE | No match for "nodcheers.co.uk". | WHOIS lookup made at 20:01:00 23-Dec-2026
+noddingly.co.uk | FREE | No match for "noddingly.co.uk". | WHOIS lookup made at 20:01:01 23-Dec-2026
+nodlah.co.uk | FREE | No match for "nodlah.co.uk". | WHOIS lookup made at 20:01:02 23-Dec-2026
+nodlot.co.uk | FREE | No match for "nodlot.co.uk". | WHOIS lookup made at 20:01:04 23-Dec-2026
+nodmob.co.uk | FREE | No match for "nodmob.co.uk". | WHOIS lookup made at 20:01:05 23-Dec-2026
+
+## [round3a-coined agent] .com batch 1: the 103 names from the coined 265-name batch with a free .co.uk (lines below are prefixed by name only; another agent appears to be appending to this same file concurrently)
+nodnest.co.uk | FREE | No match for "nodnest.co.uk". | WHOIS lookup made at 20:01:07 23-Dec-2026
+nodnodnod.co.uk | FREE | No match for "nodnodnod.co.uk". | WHOIS lookup made at 20:01:08 23-Dec-2026
+nodparty.co.uk | FREE | No match for "nodparty.co.uk". | WHOIS lookup made at 20:01:10 23-Dec-2026
+nodquid.co.uk | FREE | No match for "nodquid.co.uk". | WHOIS lookup made at 20:01:11 23-Dec-2026
+nodsquare.co.uk | FREE | No match for "nodsquare.co.uk". | WHOIS lookup made at 20:01:12 23-Dec-2026
+nodtoast.co.uk | FREE | No match for "nodtoast.co.uk". | WHOIS lookup made at 20:01:14 23-Dec-2026
+nodyes.co.uk | FREE | No match for "nodyes.co.uk". | WHOIS lookup made at 20:01:15 23-Dec-2026
+offweall.co.uk | FREE | No match for "offweall.co.uk". | WHOIS lookup made at 20:01:16 23-Dec-2026
+okaye.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 13-Oct-2022
+okayo.co.uk | TAKEN | Dynadot, LLC t/a Dynadot [Tag = DYNADOT] | Registered on: 27-Oct-2025
+okeyo.co.uk | FREE | No match for "okeyo.co.uk". | WHOIS lookup made at 20:01:21 23-Dec-2026
+okido.co.uk | TAKEN | 123-Reg Limited t/a 123-reg [Tag = 123-REG] | Registered on: 29-Mar-2006
+onweall.co.uk | FREE | No match for "onweall.co.uk". | WHOIS lookup made at 20:01:24 23-Dec-2026
+onwego.co.uk | TAKEN | Edomains LLC [Tag = EDOMAINS] | Registered on: 31-Mar-2026
+oyezo.co.uk | FREE | No match for "oyezo.co.uk". | WHOIS lookup made at 20:01:26 23-Dec-2026
+oyezz.co.uk | FREE | No match for "oyezz.co.uk". | WHOIS lookup made at 20:01:28 23-Dec-2026
+pactbunch.co.uk | FREE | No match for "pactbunch.co.uk". | WHOIS lookup made at 20:01:29 23-Dec-2026
+pactlot.co.uk | FREE | No match for "pactlot.co.uk". | WHOIS lookup made at 20:01:31 23-Dec-2026
+pactparty.co.uk | FREE | No match for "pactparty.co.uk". | WHOIS lookup made at 20:01:32 23-Dec-2026
+pactum.co.uk | TAKEN | ANY-Web Limited [Tag = WEBHOUND] | Registered on: 23-Feb-2017
+paktum.co.uk | TAKEN | Key-Systems GmbH [Tag = KEY-SYSTEMS-DE] | Registered on: 24-Jul-2025
+potlot.co.uk | FREE | No match for "potlot.co.uk". | WHOIS lookup made at 20:01:36 23-Dec-2026
+potnod.co.uk | FREE | No match for "potnod.co.uk". | WHOIS lookup made at 20:01:38 23-Dec-2026
+potround.co.uk | FREE | No match for "potround.co.uk". | WHOIS lookup made at 20:01:39 23-Dec-2026
+quidlot.co.uk | FREE | No match for "quidlot.co.uk". | WHOIS lookup made at 20:01:40 23-Dec-2026
+quidly.co.uk | TAKEN | Cloudflare, Inc. [Tag = CLOUDFLARE] | Registered on: 24-Aug-2026
+quidsin.co.uk | TAKEN | 20i Ltd [Tag = STACK] | Registered on: 28-Mar-2024
+rallylot.co.uk | FREE | No match for "rallylot.co.uk". | WHOIS lookup made at 20:01:44 23-Dec-2026
+rallynest.co.uk | FREE | No match for "rallynest.co.uk". | WHOIS lookup made at 20:01:46 23-Dec-2026
+rightio.co.uk | TAKEN | InterNetx GmbH [Tag = INTERNETX-DE] | Registered on: 01-Jul-2013
+righty.co.uk | FREE | No match for "righty.co.uk". | WHOIS lookup made at 20:01:49 23-Dec-2026
+rondelo.co.uk | FREE | No match for "rondelo.co.uk". | WHOIS lookup made at 20:01:50 23-Dec-2026
+rondo.co.uk | TAKEN | Mr A Hackett [Tag = DOMAINSERVE] | Registered on: 22-Oct-2021
+roundaye.co.uk | FREE | No match for "roundaye.co.uk". | WHOIS lookup made at 20:01:53 23-Dec-2026
+roundnod.co.uk | FREE | No match for "roundnod.co.uk". | WHOIS lookup made at 20:01:54 23-Dec-2026
+roundrobin.co.uk | TAKEN | Websitebrokers Limited t/a websitebrokers limited [Tag = WEBSITEBROKERS] | Registered on: 11-Jul-1998
+sayaye.co.uk | FREE | No match for "sayaye.co.uk". | WHOIS lookup made at 20:01:57 23-Dec-2026
+saysaye.co.uk | FREE | No match for "saysaye.co.uk". | WHOIS lookup made at 20:01:59 23-Dec-2026
+saysno.co.uk | FREE | No match for "saysno.co.uk". | WHOIS lookup made at 20:02:01 23-Dec-2026
+saywhen.co.uk | TAKEN | Mark Adams t/a 3DWeb.co.uk [Tag = 3DWEB] | Registered on: 12-Jan-2014
+squarely.co.uk | TAKEN | UK-2 Limited t/a UK2 [Tag = UK2NET] | Registered on: 07-Nov-2016
+tablot.co.uk | FREE | No match for "tablot.co.uk". | WHOIS lookup made at 20:02:05 23-Dec-2026
+tabround.co.uk | FREE | No match for "tabround.co.uk". | WHOIS lookup made at 20:02:06 23-Dec-2026
+tallypot.co.uk | FREE | No match for "tallypot.co.uk". | WHOIS lookup made at 20:02:08 23-Dec-2026
+tallyround.co.uk | FREE | No match for "tallyround.co.uk". | WHOIS lookup made at 20:02:09 23-Dec-2026
+tenner.co.uk | TAKEN | David Thornton [Tag = DAVIDTHORNTON] | Registered on: 28-Oct-2003
+tennerly.co.uk | FREE | No match for "tennerly.co.uk". | WHOIS lookup made at 20:02:12 23-Dec-2026
+toastaye.co.uk | FREE | No match for "toastaye.co.uk". | WHOIS lookup made at 20:02:13 23-Dec-2026
+toastlot.co.uk | FREE | No match for "toastlot.co.uk". | WHOIS lookup made at 20:02:15 23-Dec-2026
+toastnod.co.uk | FREE | No match for "toastnod.co.uk". | WHOIS lookup made at 20:02:16 23-Dec-2026
+werewego.co.uk | FREE | No match for "werewego.co.uk". | WHOIS lookup made at 20:02:17 23-Dec-2026
+whippie.co.uk | FREE | No match for "whippie.co.uk". | WHOIS lookup made at 20:02:19 23-Dec-2026
+whiproundly.co.uk | FREE | No match for "whiproundly.co.uk". | WHOIS lookup made at 20:02:20 23-Dec-2026
+yasaye.co.uk | FREE | No match for "yasaye.co.uk". | WHOIS lookup made at 20:02:22 23-Dec-2026
+yasss.co.uk | FREE | No match for "yasss.co.uk". | WHOIS lookup made at 20:02:23 23-Dec-2026
+yeahbunch.co.uk | FREE | No match for "yeahbunch.co.uk". | WHOIS lookup made at 20:02:25 23-Dec-2026
+yepaye.co.uk | FREE | No match for "yepaye.co.uk". | WHOIS lookup made at 20:02:27 23-Dec-2026
+yeplot.co.uk | FREE | No match for "yeplot.co.uk". | WHOIS lookup made at 20:02:28 23-Dec-2026
+yepsy.co.uk | FREE | No match for "yepsy.co.uk". | WHOIS lookup made at 20:02:30 23-Dec-2026
+yesbunch.co.uk | FREE | No match for "yesbunch.co.uk". | WHOIS lookup made at 20:02:31 23-Dec-2026
+yeslot.co.uk | FREE | No match for "yeslot.co.uk". | WHOIS lookup made at 20:02:33 23-Dec-2026
+yesnest.co.uk | FREE | No match for "yesnest.co.uk". | WHOIS lookup made at 20:02:34 23-Dec-2026
+yesnod.co.uk | FREE | No match for "yesnod.co.uk". | WHOIS lookup made at 20:02:35 23-Dec-2026
+yesparty.co.uk | FREE | No match for "yesparty.co.uk". | WHOIS lookup made at 20:02:37 23-Dec-2026
+yestoast.co.uk | FREE | No match for "yestoast.co.uk". | WHOIS lookup made at 20:02:38 23-Dec-2026
+yupaye.co.uk | FREE | No match for "yupaye.co.uk". | WHOIS lookup made at 20:02:39 23-Dec-2026
+yuplot.co.uk | FREE | No match for "yuplot.co.uk". | WHOIS lookup made at 20:02:41 23-Dec-2026
+yupo.co.uk | TAKEN | Fasthosts Internet Ltd [Tag = LIVEDOMAINS] | Registered on: 25-Dec-2024
+yupsy.co.uk | FREE | No match for "yupsy.co.uk". | WHOIS lookup made at 20:02:44 23-Dec-2026
+agreeo.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 28-Feb-2020
+allsaid.co.uk | TAKEN | Cloudflare, Inc. [Tag = CLOUDFLARE] | Registered on: 02-Jul-2026
+ayegood.co.uk | TAKEN | Ionos SE [Tag = 1AND1] | Registered on: 03-Dec-2023
+ayelark.co.uk | FREE | No match for "ayelark.co.uk". | WHOIS lookup made at 20:02:57 23-Dec-2026
+ayeplease.co.uk | FREE | No match for "ayeplease.co.uk". | WHOIS lookup made at 20:02:59 23-Dec-2026
+ayevote.co.uk | FREE | No match for "ayevote.co.uk". | WHOIS lookup made at 20:03:00 23-Dec-2026
+ayeye.co.uk | TAKEN | 123-Reg Limited t/a 123-reg [Tag = 123-REG] | Registered on: 01-Dec-2024
+ayezee.co.uk | FREE | No match for "ayezee.co.uk". | WHOIS lookup made at 20:03:03 23-Dec-2026
+cheersmate.co.uk | TAKEN | Easyspace Ltd [Tag = EASYSPACE] | Registered on: 07-Jun-1999
+clinkd.co.uk | FREE | No match for "clinkd.co.uk". | WHOIS lookup made at 20:03:05 23-Dec-2026
+clinkers.co.uk | FREE | No match for "clinkers.co.uk". | WHOIS lookup made at 20:03:07 23-Dec-2026
+clinkly.co.uk | FREE | No match for "clinkly.co.uk". | WHOIS lookup made at 20:03:08 23-Dec-2026
+clinko.co.uk | FREE | No match for "clinko.co.uk". | WHOIS lookup made at 20:03:10 23-Dec-2026
+clinkpot.co.uk | FREE | No match for "clinkpot.co.uk". | WHOIS lookup made at 20:03:11 23-Dec-2026
+concurly.co.uk | FREE | No match for "concurly.co.uk". | WHOIS lookup made at 20:03:12 23-Dec-2026
+groupaye.co.uk | FREE | No match for "groupaye.co.uk". | WHOIS lookup made at 20:03:14 23-Dec-2026
+adnua.com | TAKEN | Registrar: HOSTINGER operations, UAB | Creation Date: 2025-06-20T06:50:12Z
+adnuo.com | TAKEN | Registrar: Squarespace Domains II LLC | Creation Date: 2002-04-08T22:40:45Z
+agrely.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2026-03-28T14:07:49Z
+agrio.com | TAKEN | Registrar: eName Technology Co., Ltd. | Creation Date: 2013-03-13T18:21:15Z
+akordo.com | TAKEN | Registrar: Unstoppable Domains Inc. | Creation Date: 2016-02-25T19:10:05Z
+allaye.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2026-08-12T16:53:30Z
+annuo.com | TAKEN | Registrar: Spaceship, Inc. | Creation Date: 2003-05-31T18:40:56Z
+aprova.com | TAKEN | Registrar: Gabia, Inc. | Creation Date: 2009-03-04T19:00:29Z
+aprovi.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2021-12-16T19:02:13Z
+aprovo.com | TAKEN | Registrar: TurnCommerce, Inc. DBA NameBright.com | Creation Date: 2022-12-30T19:26:19Z
+ayeall.com | TAKEN | Registrar: Wild West Domains, LLC | Creation Date: 2025-12-29T23:56:00Z
+ayeba.com | TAKEN | Registrar: TurnCommerce, Inc. DBA NameBright.com | Creation Date: 2018-11-07T19:38:08Z
+ayelot.com | TAKEN | Registrar: INWX GmbH | Creation Date: 2026-03-06T07:14:21Z
+ayemi.com | TAKEN | Registrar: TurnCommerce, Inc. DBA NameBright.com | Creation Date: 2016-08-09T18:21:11Z
+ayemo.com | TAKEN | Registrar: DropCatch.com 1478 LLC | Creation Date: 2026-11-26T12:39:24Z
+ayenna.com | TAKEN | Registrar: Annulet LLC | Creation Date: 2016-04-14T18:20:08Z
+ayeri.com | TAKEN | Registrar: OpusDNS GmbH | Creation Date: 2010-03-15T18:18:45Z
+ayeso.com | TAKEN | Registrar: NameCheap, Inc. | Creation Date: 2016-04-09T11:14:12Z
+ayeto.com | TAKEN | Registrar: TurnCommerce, Inc. DBA NameBright.com | Creation Date: 2018-12-01T19:30:17Z
+ayetu.com | TAKEN | Registrar: TurnCommerce, Inc. DBA NameBright.com | Creation Date: 2014-10-09T18:16:24Z
+ayeuna.com | TAKEN | Registrar: CV. Rumahweb Indonesia | Creation Date: 2026-02-07T12:04:57Z
+ayewe.com | TAKEN | Registrar: Ligne Web Services SAS dba LWS | Creation Date: 2013-05-07T15:11:11Z
+ayoli.com | TAKEN | Registrar: NameCheap, Inc. | Creation Date: 2015-09-22T18:48:47Z
+ayoma.com | TAKEN | Registrar: Spaceship, Inc. | Creation Date: 1999-08-09T13:33:44Z
+ayona.com | TAKEN | Registrar: Regional Network Information Center, JSC dba RU-CENTER | Creation Date: 2001-02-02T17:40:56Z
+ayzo.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2011-06-19T19:23:18Z
+bavio.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2018-12-03T19:05:44Z
+birli.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2005-10-20T10:23:03Z
+cordi.com | TAKEN | Registrar: DNC Holdings, Inc. | Creation Date: 1997-10-13T04:00:00Z
+dakordo.com | TAKEN | Registrar: COREhub, S.R.L. | Creation Date: 2026-08-31T13:13:34Z
+elova.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2016-02-17T19:31:54Z
+evetta.com | TAKEN | Registrar: DropCatch.com 1453 LLC | Creation Date: 2026-08-26T18:37:07Z
+haanu.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2017-09-07T18:00:36Z
+haiyo.com | TAKEN | Registrar: Alibaba Cloud Computing (Beijing) Co., Ltd. | Creation Date: 2005-06-13T20:27:12Z
+hooro.com | TAKEN | Registrar: TurnCommerce, Inc. DBA NameBright.com | Creation Date: 2013-02-19T19:31:15Z
+hurro.com | TAKEN | Registrar: Dynadot Inc | Creation Date: 2007-02-18T18:07:48Z
+junoa.com | TAKEN | Registrar: NameCheap, Inc. | Creation Date: 2010-09-23T18:29:56Z
+junti.com | TAKEN | Registrar: Alibaba Cloud Computing Ltd. d/b/a HiChina (www.net.cn) | Creation Date: 2007-11-23T14:53:13Z
+juntly.com | TAKEN | Registrar: Atom.com Domains LLC | Creation Date: 2025-05-03T14:17:12Z
+juntu.com | TAKEN | Registrar: Alibaba Cloud Computing (Beijing) Co., Ltd. | Creation Date: 2008-10-03T18:40:21Z
+junzo.com | TAKEN | Registrar: GMO Internet Group, Inc. d/b/a Onamae.com | Creation Date: 2003-07-01T18:29:46Z
+kosio.com | TAKEN | Registrar: Gabia, Inc. | Creation Date: 2000-05-31T18:39:13Z
+kumbo.com | TAKEN | Registrar: GoDaddy Online Services Cayman Islands Ltd. | Creation Date: 2004-06-19T18:30:21Z
+mavu.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2002-07-27T23:26:23Z
+mokko.com | TAKEN | Registrar: Megazone Corp., dba HOSTING.KR | Creation Date: 1999-12-16T18:18:39Z
+naiva.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2011-09-05T18:31:09Z
+naiyo.com | TAKEN | Registrar: Gandi SAS | Creation Date: 1999-12-10T00:39:03Z
+nodall.com | TAKEN | Registrar: Spaceship, Inc. | Creation Date: 2025-08-19T23:09:22Z
+nodalo.com | TAKEN | Registrar: Dynadot Inc | Creation Date: 2024-12-07T20:23:08Z
+nodaya.com | TAKEN | Registrar: TurnCommerce, Inc. DBA NameBright.com | Creation Date: 2016-11-03T18:32:59Z
+nodiva.com | TAKEN | Registrar: Alpine Domains Inc. | Creation Date: 2011-01-23T20:03:05Z
+nodlo.com | TAKEN | Registrar: NameCheap, Inc. | Creation Date: 2015-04-18T01:18:26Z
+noduna.com | TAKEN | Registrar: OVH sas | Creation Date: 2026-06-02T10:33:26Z
+nutavo.com | TAKEN | Registrar: Dynadot Inc | Creation Date: 2020-06-07T23:48:52Z
+nutus.com | TAKEN | Registrar: DNC Holdings, Inc. | Creation Date: 2000-05-14T07:19:01Z
+nuye.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2000-04-19T18:30:09Z
+odelo.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2000-01-20T19:49:08Z
+okali.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2016-03-05T19:05:06Z
+okavo.com | TAKEN | Registrar: NameSilo, LLC | Creation Date: 2004-01-07T03:18:10Z
+okeli.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2024-10-16T18:28:09Z
+okora.com | TAKEN | Registrar: OpusDNS GmbH | Creation Date: 2009-08-14T18:40:26Z
+ovaya.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2006-03-17T01:47:20Z
+paloa.com | TAKEN | Registrar: Squarespace Domains II LLC | Creation Date: 2000-07-04T09:11:54Z
+paloo.com | TAKEN | Registrar: Squarespace Domains II LLC | Creation Date: 2003-11-22T15:42:29Z
+pavio.com | TAKEN | Registrar: Shenzhen HuLianXianFeng Technology Co.,LTD | Creation Date: 2000-02-07T18:44:53Z
+placeta.com | TAKEN | Registrar: TurnCommerce, Inc. DBA NameBright.com | Creation Date: 2020-05-23T18:53:38Z
+plauda.com | TAKEN | Registrar: Cronon GmbH | Creation Date: 2025-01-29T14:29:33Z
+plaudi.com | TAKEN | Registrar: Hetzner Online GmbH | Creation Date: 2001-09-17T11:41:16Z
+plaudo.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2005-05-08T04:00:51Z
+pomio.com | TAKEN | Registrar: Dynadot Inc | Creation Date: 2012-05-26T18:51:38Z
+sayaye.com | TAKEN | Registrar: TurnCommerce, Inc. DBA NameBright.com | Creation Date: 2014-03-17T18:12:47Z
+saynod.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2026-10-08T09:14:50Z
+sembla.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 1999-11-10T19:57:54Z
+semblo.com | TAKEN | Registrar: OVH sas | Creation Date: 2025-10-06T17:43:20Z
+tahio.com | TAKEN | Registrar: Sav.com, LLC | Creation Date: 2012-08-20T20:46:18Z
+thumbo.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2000-03-01T22:40:54Z
+togly.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2019-10-20T18:57:09Z
+tuggo.com | TAKEN | Registrar: TurnCommerce, Inc. DBA NameBright.com | Creation Date: 2002-04-29T17:20:38Z
+tuvalo.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2014-07-28T17:22:47Z
+ulava.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2009-07-22T03:42:09Z
+unalo.com | TAKEN | Registrar: TurnCommerce, Inc. DBA NameBright.com | Creation Date: 2018-07-14T18:48:04Z
+unaly.com | TAKEN | Registrar: OVH sas | Creation Date: 2011-07-21T14:58:14Z
+unamo.com | TAKEN | Registrar: TurnCommerce, Inc. DBA NameBright.com | Creation Date: 2014-04-09T18:40:39Z
+unasi.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2006-08-27T18:48:51Z
+unavota.com | FREE | No match for domain "UNAVOTA.COM". | lookup 20:05:19 UTC 23-Dec-2026
+unaya.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2010-02-22T19:13:35Z
+unaye.com | FREE | No match for domain "UNAYE.COM". | lookup 20:05:22 UTC 23-Dec-2026
+unely.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2018-12-17T21:01:00Z
+unoma.com | TAKEN | Registrar: Tecnocratica Centro de Datos, S.L. | Creation Date: 2001-03-13T23:02:31Z
+unvota.com | FREE | No match for domain "UNVOTA.COM". | lookup 20:05:25 UTC 23-Dec-2026
+vamoo.com | TAKEN | Registrar: Alpine Domains Inc. | Creation Date: 2007-01-24T20:57:11Z
+votaya.com | TAKEN | Registrar: GKG.Net, Inc. | Creation Date: 2006-01-24T04:35:15Z
+votly.com | TAKEN | Registrar: Cloudflare, Inc. | Creation Date: 2011-04-07T18:32:08Z
+votoo.com | TAKEN | Registrar: Xin Net Technology Corporation | Creation Date: 2002-09-30T02:06:35Z
+weaye.com | TAKEN | Registrar: Chengdu West Dimension Digital Technology Co., Ltd. | Creation Date: 2019-03-29T09:37:14Z
+yavora.com | TAKEN | Registrar: PDR Ltd. d/b/a PublicDomainRegistry.com | Creation Date: 2019-08-27T12:13:09Z
+yayli.com | TAKEN | Registrar: TurnCommerce, Inc. DBA NameBright.com | Creation Date: 2015-10-04T18:30:54Z
+yebba.com | TAKEN | Registrar: RegistryGate GmbH | Creation Date: 2002-01-30T19:34:04Z
+yeboo.com | TAKEN | Registrar: Domeneshop AS dba domainnameshop.com | Creation Date: 2008-10-28T18:44:22Z
+yesli.com | TAKEN | Registrar: Name SRS AB | Creation Date: 2005-11-25T20:43:01Z
+yessa.com | TAKEN | Registrar: Alibaba Cloud Computing Ltd. d/b/a HiChina (www.net.cn) | Creation Date: 1999-02-19T05:00:00Z
+yesuna.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2019-10-04T16:25:12Z
+yezo.com | TAKEN | Registrar: Amazon Registrar, Inc. | Creation Date: 2000-04-06T13:36:44Z
+
+## [round3a-coined agent] batch 2: 156 longer (6-7 letter) coined candidates, .co.uk and .com looked up in parallel
+accorda.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 1998-09-12T04:00:00Z
+accorda.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 06-Feb-2026
+acordio.com | TAKEN | Registrar: Acens Technologies, S.L.U. | Creation Date: 2003-07-14T07:21:29Z
+acordio.co.uk | FREE | No match for "acordio.co.uk". | WHOIS lookup made at 20:06:45 23-Dec-2026
+agrello.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2010-11-18T02:36:34Z
+agrello.co.uk | FREE | No match for "agrello.co.uk". | WHOIS lookup made at 20:06:46 23-Dec-2026
+agremio.com | TAKEN | Registrar: NameCheap, Inc. | Creation Date: 2026-05-05T20:37:18Z
+agremio.co.uk | FREE | No match for "agremio.co.uk". | WHOIS lookup made at 20:06:48 23-Dec-2026
+agremo.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2017-02-21T01:02:00Z
+agremo.co.uk | FREE | No match for "agremo.co.uk". | WHOIS lookup made at 20:06:49 23-Dec-2026
+agreya.com | TAKEN | Registrar: DomainPeople, Inc. | Creation Date: 2005-02-20T22:26:06Z
+alavio.com | TAKEN | Registrar: Squarespace Domains LLC | Creation Date: 2014-02-09T07:20:01Z
+agreya.co.uk | FREE | No match for "agreya.co.uk". | WHOIS lookup made at 20:06:50 23-Dec-2026
+allunio.com | TAKEN | Registrar: XServer, Inc. | Creation Date: 2025-04-17T09:54:23Z
+alavio.co.uk | TAKEN | Name.com LLC t/a Name.com, Inc. [Tag = NAME-COM] | Registered on: 27-Nov-2024
+alunda.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2026-03-14T18:00:15Z
+allunio.co.uk | FREE | No match for "allunio.co.uk". | WHOIS lookup made at 20:06:53 23-Dec-2026
+alunio.com | TAKEN | Registrar: Cronon GmbH | Creation Date: 2020-04-14T13:25:25Z
+alunda.co.uk | FREE | No match for "alunda.co.uk". | WHOIS lookup made at 20:06:55 23-Dec-2026
+annuko.com | TAKEN | Registrar: IONOS SE | Creation Date: 2018-09-02T19:17:16Z
+alunio.co.uk | FREE | No match for "alunio.co.uk". | WHOIS lookup made at 20:06:56 23-Dec-2026
+annuly.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2026-07-06T00:16:03Z
+annuko.co.uk | TAKEN | Fasthosts Internet Ltd [Tag = LIVEDOMAINS] | Registered on: 02-Sep-2018
+annuva.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2015-07-24T17:40:44Z
+annuly.co.uk | FREE | No match for "annuly.co.uk". | WHOIS lookup made at 20:06:59 23-Dec-2026
+annuvo.com | TAKEN | Registrar: Unstoppable Domains Inc. | Creation Date: 2023-12-01T13:24:54Z
+annuva.co.uk | FREE | No match for "annuva.co.uk". | WHOIS lookup made at 20:07:00 23-Dec-2026
+anuvia.com | TAKEN | Registrar: Wild West Domains, LLC | Creation Date: 2007-12-05T20:16:41Z
+annuvo.co.uk | FREE | No match for "annuvo.co.uk". | WHOIS lookup made at 20:07:01 23-Dec-2026
+assentio.com | TAKEN | Registrar: Network Solutions, LLC | Creation Date: 2014-02-17T17:42:27Z
+ayalo.com | TAKEN | Registrar: Dynadot Inc | Creation Date: 2012-11-13T17:50:53Z
+anuvia.co.uk | FREE | No match for "anuvia.co.uk". | WHOIS lookup made at 20:07:03 23-Dec-2026
+ayamo.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2011-01-24T19:51:08Z
+assentio.co.uk | TAKEN | Ionos SE [Tag = 1AND1] | Registered on: 26-Jan-2021
+ayelia.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2024-09-18T19:49:35Z
+ayalo.co.uk | FREE | No match for "ayalo.co.uk". | WHOIS lookup made at 20:07:05 23-Dec-2026
+ayelli.com | TAKEN | Registrar: NameCheap, Inc. | Creation Date: 2014-04-14T14:37:57Z
+ayamo.co.uk | FREE | No match for "ayamo.co.uk". | WHOIS lookup made at 20:07:07 23-Dec-2026
+ayeloo.com | FREE | No match for domain "AYELOO.COM". | lookup 20:07:07 UTC 23-Dec-2026
+ayelia.co.uk | FREE | No match for "ayelia.co.uk". | WHOIS lookup made at 20:07:08 23-Dec-2026
+ayemazi.com | FREE | No match for domain "AYEMAZI.COM". | lookup 20:07:09 UTC 23-Dec-2026
+ayelli.co.uk | FREE | No match for "ayelli.co.uk". | WHOIS lookup made at 20:07:09 23-Dec-2026
+ayembo.com | FREE | No match for domain "AYEMBO.COM". | lookup 20:07:10 UTC 23-Dec-2026
+ayeloo.co.uk | FREE | No match for "ayeloo.co.uk". | WHOIS lookup made at 20:07:11 23-Dec-2026
+ayemoo.com | FREE | No match for domain "AYEMOO.COM". | lookup 20:07:11 UTC 23-Dec-2026
+ayendo.com | TAKEN | Registrar: Squarespace Domains II LLC | Creation Date: 2017-10-26T19:41:13Z
+ayemazi.co.uk | FREE | No match for "ayemazi.co.uk". | WHOIS lookup made at 20:07:12 23-Dec-2026
+ayenzo.com | FREE | No match for domain "AYENZO.COM". | lookup 20:07:13 UTC 23-Dec-2026
+ayembo.co.uk | FREE | No match for "ayembo.co.uk". | WHOIS lookup made at 20:07:14 23-Dec-2026
+ayeroo.com | FREE | No match for domain "AYEROO.COM". | lookup 20:07:15 UTC 23-Dec-2026
+ayemoo.co.uk | FREE | No match for "ayemoo.co.uk". | WHOIS lookup made at 20:07:15 23-Dec-2026
+ayessa.com | TAKEN | Registrar: FrontStreetDomains.com LLC | Creation Date: 2025-11-07T19:14:39Z
+ayendo.co.uk | FREE | No match for "ayendo.co.uk". | WHOIS lookup made at 20:07:16 23-Dec-2026
+ayevia.com | TAKEN | Registrar: Squarespace Domains LLC | Creation Date: 2025-07-24T07:10:43Z
+ayenzo.co.uk | FREE | No match for "ayenzo.co.uk". | WHOIS lookup made at 20:07:18 23-Dec-2026
+ayevio.com | FREE | No match for domain "AYEVIO.COM". | lookup 20:07:18 UTC 23-Dec-2026
+ayeroo.co.uk | FREE | No match for "ayeroo.co.uk". | WHOIS lookup made at 20:07:19 23-Dec-2026
+ayezo.com | TAKEN | Registrar: NameSilo, LLC | Creation Date: 2026-03-28T18:18:59Z
+ayessa.co.uk | FREE | No match for "ayessa.co.uk". | WHOIS lookup made at 20:07:20 23-Dec-2026
+ayonda.com | TAKEN | Registrar: Spaceship, Inc. | Creation Date: 2025-09-24T21:21:51Z
+ayevia.co.uk | FREE | No match for "ayevia.co.uk". | WHOIS lookup made at 20:07:22 23-Dec-2026
+bimala.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2005-02-08T13:41:14Z
+ayevio.co.uk | FREE | No match for "ayevio.co.uk". | WHOIS lookup made at 20:07:23 23-Dec-2026
+concoro.com | TAKEN | Registrar: Spaceship, Inc. | Creation Date: 2011-09-22T00:19:59Z
+cordalo.com | TAKEN | Registrar: Dynadot Inc | Creation Date: 2025-08-23T10:11:28Z
+ayezo.co.uk | FREE | No match for "ayezo.co.uk". | WHOIS lookup made at 20:07:25 23-Dec-2026
+dovala.com | TAKEN | Registrar: Alpine Domains Inc. | Creation Date: 2011-09-07T18:35:03Z
+ayonda.co.uk | FREE | No match for "ayonda.co.uk". | WHOIS lookup made at 20:07:26 23-Dec-2026
+evvia.com | TAKEN | Registrar: Name.com, Inc. | Creation Date: 1999-09-04T03:43:31Z
+bimala.co.uk | TAKEN | Porkbun LLC [Tag = PORKBUN] | Registered on: 16-Mar-2026
+evvivo.com | TAKEN | Registrar: Tucows Domains Inc. | Creation Date: 2013-01-08T13:14:14Z
+concoro.co.uk | FREE | No match for "concoro.co.uk". | WHOIS lookup made at 20:07:29 23-Dec-2026
+gydavo.com | FREE | No match for domain "GYDAVO.COM". | lookup 20:07:29 UTC 23-Dec-2026
+cordalo.co.uk | FREE | No match for "cordalo.co.uk". | WHOIS lookup made at 20:07:30 23-Dec-2026
+haeramo.com | FREE | No match for domain "HAERAMO.COM". | lookup 20:07:30 UTC 23-Dec-2026
+dovala.co.uk | FREE | No match for "dovala.co.uk". | WHOIS lookup made at 20:07:31 23-Dec-2026
+hurralo.com | FREE | No match for domain "HURRALO.COM". | lookup 20:07:32 UTC 23-Dec-2026
+evvia.co.uk | TAKEN | Squarespace Domains LLC t/a SQUARESPACE DOMAINS [Tag = SQUARESPACE] | Registered on: 05-Sep-2020
+hurrava.com | TAKEN | Registrar: Cloudflare, Inc. | Creation Date: 2026-12-10T23:22:59Z
+evvivo.co.uk | FREE | No match for "evvivo.co.uk". | WHOIS lookup made at 20:07:34 23-Dec-2026
+hurrayo.com | TAKEN | Registrar: Gransy, s.r.o. | Creation Date: 2026-10-17T10:40:02Z
+huvala.com | TAKEN | Registrar: Dynadot Inc | Creation Date: 2026-10-15T15:45:34Z
+gydavo.co.uk | FREE | No match for "gydavo.co.uk". | WHOIS lookup made at 20:07:36 23-Dec-2026
+jivalo.com | TAKEN | Registrar: Atom.com Domains LLC | Creation Date: 2025-04-30T16:44:53Z
+haeramo.co.uk | FREE | No match for "haeramo.co.uk". | WHOIS lookup made at 20:07:37 23-Dec-2026
+juntalo.com | TAKEN | Registrar: NameCheap, Inc. | Creation Date: 2025-10-17T07:01:12Z
+hurralo.co.uk | FREE | No match for "hurralo.co.uk". | WHOIS lookup made at 20:07:39 23-Dec-2026
+juntavo.com | TAKEN | Registrar: Name.com, Inc. | Creation Date: 2026-10-29T04:37:26Z
+hurrava.co.uk | FREE | No match for "hurrava.co.uk". | WHOIS lookup made at 20:07:40 23-Dec-2026
+juntaya.com | TAKEN | Registrar: Tucows Domains Inc. | Creation Date: 2025-11-18T13:50:56Z
+hurrayo.co.uk | FREE | No match for "hurrayo.co.uk". | WHOIS lookup made at 20:07:42 23-Dec-2026
+junteo.com | TAKEN | Registrar: Dynadot Inc | Creation Date: 2023-10-17T21:55:19Z
+huvala.co.uk | FREE | No match for "huvala.co.uk". | WHOIS lookup made at 20:07:43 23-Dec-2026
+juntera.com | TAKEN | Registrar: GMO Internet Group, Inc. d/b/a Onamae.com | Creation Date: 2006-08-29T07:58:23Z
+jivalo.co.uk | FREE | No match for "jivalo.co.uk". | WHOIS lookup made at 20:07:44 23-Dec-2026
+juntoa.com | TAKEN | Registrar: TurnCommerce, Inc. DBA NameBright.com | Creation Date: 2025-10-31T18:24:59Z
+kivalo.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2010-09-29T18:54:34Z
+juntalo.co.uk | FREE | No match for "juntalo.co.uk". | WHOIS lookup made at 20:07:46 23-Dec-2026
+kordami.com | TAKEN | Registrar: Amazon Registrar, Inc. | Creation Date: 2015-05-24T21:31:01Z
+juntavo.co.uk | FREE | No match for "juntavo.co.uk". | WHOIS lookup made at 20:07:47 23-Dec-2026
+kordavo.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2026-06-11T11:59:20Z
+juntaya.co.uk | FREE | No match for "juntaya.co.uk". | WHOIS lookup made at 20:07:48 23-Dec-2026
+kordela.com | TAKEN | Registrar: TurnCommerce, Inc. DBA NameBright.com | Creation Date: 2014-06-06T18:44:55Z
+junteo.co.uk | FREE | No match for "junteo.co.uk". | WHOIS lookup made at 20:07:50 23-Dec-2026
+lovela.com | TAKEN | Registrar: MarkMonitor Inc. | Creation Date: 1999-12-05T03:12:49Z
+juntera.co.uk | FREE | No match for "juntera.co.uk". | WHOIS lookup made at 20:07:51 23-Dec-2026
+lumavo.com | TAKEN | Registrar: NameSilo, LLC | Creation Date: 2009-04-15T04:24:16Z
+juntoa.co.uk | FREE | No match for "juntoa.co.uk". | WHOIS lookup made at 20:07:53 23-Dec-2026
+luvela.com | TAKEN | Registrar: Dynadot9 LLC | Creation Date: 2016-05-30T18:01:02Z
+kivalo.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 14-Aug-2014
+mavula.com | TAKEN | Registrar: Gname.com Pte. Ltd. | Creation Date: 2025-11-23T19:09:02Z
+muvela.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2025-06-16T06:08:32Z
+kordami.co.uk | FREE | No match for "kordami.co.uk". | WHOIS lookup made at 20:07:56 23-Dec-2026
+nodaroo.com | TAKEN | Registrar: Spaceship, Inc. | Creation Date: 2026-11-09T17:50:46Z
+kordavo.co.uk | FREE | No match for "kordavo.co.uk". | WHOIS lookup made at 20:07:57 23-Dec-2026
+nodavo.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2022-01-07T07:42:15Z
+kordela.co.uk | FREE | No match for "kordela.co.uk". | WHOIS lookup made at 20:07:58 23-Dec-2026
+nodayo.com | FREE | No match for domain "NODAYO.COM". | lookup 20:07:59 UTC 23-Dec-2026
+lovela.co.uk | FREE | No match for "lovela.co.uk". | WHOIS lookup made at 20:08:00 23-Dec-2026
+nodelia.com | TAKEN | Registrar: OVH sas | Creation Date: 2015-12-28T16:26:12Z
+lumavo.co.uk | TAKEN | Porkbun LLC [Tag = PORKBUN] | Registered on: 01-Jan-2026
+nodelo.com | TAKEN | Registrar: TurnCommerce, Inc. DBA NameBright.com | Creation Date: 2014-11-08T19:09:49Z
+luvela.co.uk | FREE | No match for "luvela.co.uk". | WHOIS lookup made at 20:08:03 23-Dec-2026
+nodessa.com | TAKEN | Registrar: Alibaba Cloud Computing Ltd. d/b/a HiChina (www.net.cn) | Creation Date: 2025-12-24T09:38:56Z
+mavula.co.uk | FREE | No match for "mavula.co.uk". | WHOIS lookup made at 20:08:04 23-Dec-2026
+nodeva.com | TAKEN | Registrar: Spaceship, Inc. | Creation Date: 2006-10-14T21:42:20Z
+muvela.co.uk | FREE | No match for "muvela.co.uk". | WHOIS lookup made at 20:08:05 23-Dec-2026
+nodilla.com | FREE | No match for domain "NODILLA.COM". | lookup 20:08:05 UTC 23-Dec-2026
+nodilo.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2017-12-21T05:24:17Z
+nodaroo.co.uk | FREE | No match for "nodaroo.co.uk". | WHOIS lookup made at 20:08:07 23-Dec-2026
+nodimo.com | TAKEN | Registrar: Gname 150 Inc | Creation Date: 2026-07-30T18:05:17Z
+nodavo.co.uk | FREE | No match for "nodavo.co.uk". | WHOIS lookup made at 20:08:08 23-Dec-2026
+nodova.com | TAKEN | Registrar: Gname.com Pte. Ltd. | Creation Date: 2024-11-18T19:25:53Z
+nodayo.co.uk | FREE | No match for "nodayo.co.uk". | WHOIS lookup made at 20:08:10 23-Dec-2026
+nodumo.com | TAKEN | Registrar: Annulet LLC | Creation Date: 2015-06-02T14:22:43Z
+nodelia.co.uk | FREE | No match for "nodelia.co.uk". | WHOIS lookup made at 20:08:11 23-Dec-2026
+nodvia.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2025-08-18T18:36:33Z
+nodelo.co.uk | FREE | No match for "nodelo.co.uk". | WHOIS lookup made at 20:08:13 23-Dec-2026
+nodzo.com | TAKEN | Registrar: Spaceship, Inc. | Creation Date: 2025-07-04T20:19:28Z
+nodessa.co.uk | FREE | No match for "nodessa.co.uk". | WHOIS lookup made at 20:08:14 23-Dec-2026
+nodzy.com | TAKEN | Registrar: Realtime Register B.V. | Creation Date: 2014-05-09T03:12:30Z
+nodeva.co.uk | FREE | No match for "nodeva.co.uk". | WHOIS lookup made at 20:08:15 23-Dec-2026
+nutavi.com | TAKEN | Registrar: Cloudflare, Inc. | Creation Date: 2026-06-20T08:05:57Z
+nodilla.co.uk | FREE | No match for "nodilla.co.uk". | WHOIS lookup made at 20:08:17 23-Dec-2026
+nutavia.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2019-09-18T19:36:02Z
+nodilo.co.uk | FREE | No match for "nodilo.co.uk". | WHOIS lookup made at 20:08:18 23-Dec-2026
+nuvelo.com | TAKEN | Registrar: TurnCommerce, Inc. DBA NameBright.com | Creation Date: 2002-07-23T17:54:54Z
+odeloa.com | FREE | No match for domain "ODELOA.COM". | lookup 20:08:20 UTC 23-Dec-2026
+nodimo.co.uk | FREE | No match for "nodimo.co.uk". | WHOIS lookup made at 20:08:20 23-Dec-2026
+okadoo.com | TAKEN | Registrar: Squarespace Domains II LLC | Creation Date: 2023-12-25T09:45:46Z
+nodova.co.uk | FREE | No match for "nodova.co.uk". | WHOIS lookup made at 20:08:21 23-Dec-2026
+okamio.com | TAKEN | Registrar: Alibaba Cloud Computing Ltd. d/b/a HiChina (www.net.cn) | Creation Date: 2026-06-19T12:52:55Z
+nodumo.co.uk | FREE | No match for "nodumo.co.uk". | WHOIS lookup made at 20:08:22 23-Dec-2026
+okavia.com | TAKEN | Registrar: TurnCommerce, Inc. DBA NameBright.com | Creation Date: 2019-11-16T19:49:26Z
+nodvia.co.uk | FREE | No match for "nodvia.co.uk". | WHOIS lookup made at 20:08:24 23-Dec-2026
+okayla.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2006-02-15T03:04:12Z
+nodzo.co.uk | FREE | No match for "nodzo.co.uk". | WHOIS lookup made at 20:08:25 23-Dec-2026
+okeloa.com | FREE | No match for domain "OKELOA.COM". | lookup 20:08:26 UTC 23-Dec-2026
+nodzy.co.uk | FREE | No match for "nodzy.co.uk". | WHOIS lookup made at 20:08:27 23-Dec-2026
+pavelo.com | TAKEN | Registrar: Alpine Domains Inc. | Creation Date: 2010-05-13T18:19:28Z
+nutavi.co.uk | FREE | No match for "nutavi.co.uk". | WHOIS lookup made at 20:08:28 23-Dec-2026
+pemalo.com | TAKEN | Registrar: Infomaniak Network SA | Creation Date: 2021-06-22T08:33:28Z
+nutavia.co.uk | FREE | No match for "nutavia.co.uk". | WHOIS lookup made at 20:08:30 23-Dec-2026
+placedo.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2016-11-22T19:04:59Z
+placeo.com | TAKEN | Registrar: Gransy, s.r.o. | Creation Date: 2001-07-10T07:03:00Z
+nuvelo.co.uk | TAKEN | Cloudflare, Inc. [Tag = CLOUDFLARE] | Registered on: 24-Sep-2023
+plaudeo.com | TAKEN | Registrar: 123-Reg Limited | Creation Date: 2021-01-15T14:01:21Z
+odeloa.co.uk | FREE | No match for "odeloa.co.uk". | WHOIS lookup made at 20:08:33 23-Dec-2026
+plaudia.com | TAKEN | Registrar: Porkbun LLC | Creation Date: 2023-07-25T21:29:49Z
+okadoo.co.uk | FREE | No match for "okadoo.co.uk". | WHOIS lookup made at 20:08:34 23-Dec-2026
+plaudio.com | TAKEN | Registrar: Key-Systems GmbH | Creation Date: 2002-09-18T13:53:49Z
+okamio.co.uk | FREE | No match for "okamio.co.uk". | WHOIS lookup made at 20:08:35 23-Dec-2026
+pomela.com | TAKEN | Registrar: Sea Wasp, LLC | Creation Date: 1998-12-26T05:00:00Z
+okavia.co.uk | FREE | No match for "okavia.co.uk". | WHOIS lookup made at 20:08:37 23-Dec-2026
+rovala.com | TAKEN | Registrar: TurnCommerce, Inc. DBA NameBright.com | Creation Date: 2012-04-08T18:40:18Z
+okayla.co.uk | TAKEN | Realtime Register BV t/a Axidomains [Tag = AXIDOMAINS] | Registered on: 14-Aug-2026
+sayalo.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2021-11-17T19:22:09Z
+okeloa.co.uk | FREE | No match for "okeloa.co.uk". | WHOIS lookup made at 20:08:40 23-Dec-2026
+sayamo.com | TAKEN | Registrar: Web Commerce Communications Limited dba WebNic.cc | Creation Date: 2023-04-27T11:45:51Z
+pavelo.co.uk | FREE | No match for "pavelo.co.uk". | WHOIS lookup made at 20:08:41 23-Dec-2026
+sayavo.com | TAKEN | Registrar: Cloudflare, Inc. | Creation Date: 2025-12-30T01:48:59Z
+pemalo.co.uk | FREE | No match for "pemalo.co.uk". | WHOIS lookup made at 20:08:43 23-Dec-2026
+sayella.com | TAKEN | Registrar: Tucows Domains Inc. | Creation Date: 2026-06-15T19:52:50Z
+placedo.co.uk | TAKEN | Dynadot, LLC t/a Dynadot [Tag = DYNADOT] | Registered on: 30-Apr-2023
+sembalo.com | TAKEN | Registrar: RegistryGate GmbH | Creation Date: 2026-08-18T12:56:24Z
+semblio.com | TAKEN | Registrar: Cloudflare, Inc. | Creation Date: 2021-11-05T15:19:08Z
+placeo.co.uk | TAKEN | Kinetic Internet Limited [Tag = KNET] | Registered on: 06-Jul-2006
+sentavo.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2017-07-06T10:09:21Z
+plaudeo.co.uk | TAKEN | 123-Reg Limited t/a 123-reg [Tag = 123-REG] | Registered on: 15-Jan-2021
+sentiva.com | TAKEN | Registrar: 101domain GRS Limited | Creation Date: 2004-07-16T18:13:12Z
+plaudia.co.uk | FREE | No match for "plaudia.co.uk". | WHOIS lookup made at 20:08:48 23-Dec-2026
+simolia.com | TAKEN | Registrar: BF Internet Limited | Creation Date: 2026-11-14T12:48:07Z
+plaudio.co.uk | FREE | No match for "plaudio.co.uk". | WHOIS lookup made at 20:08:49 23-Dec-2026
+simuna.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2006-03-28T16:33:28Z
+pomela.co.uk | FREE | No match for "pomela.co.uk". | WHOIS lookup made at 20:08:51 23-Dec-2026
+simuvo.com | TAKEN | Registrar: Atom.com Domains LLC | Creation Date: 2022-08-19T21:12:29Z
+rovala.co.uk | FREE | No match for "rovala.co.uk". | WHOIS lookup made at 20:08:52 23-Dec-2026
+taithy.com | TAKEN | Registrar: Gname.com Pte. Ltd. | Creation Date: 2020-04-29T02:44:12Z
+sayalo.co.uk | FREE | No match for "sayalo.co.uk". | WHOIS lookup made at 20:08:53 23-Dec-2026
+tavelo.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2005-06-07T17:44:03Z
+sayamo.co.uk | FREE | No match for "sayamo.co.uk". | WHOIS lookup made at 20:08:55 23-Dec-2026
+teyola.com | TAKEN | Registrar: Cloudflare, Inc. | Creation Date: 2026-07-15T17:42:07Z
+sayavo.co.uk | FREE | No match for "sayavo.co.uk". | WHOIS lookup made at 20:08:56 23-Dec-2026
+togalo.com | TAKEN | Registrar: Unstoppable Domains Inc. | Creation Date: 2025-12-11T19:24:12Z
+togamo.com | TAKEN | Registrar: NameCheap, Inc. | Creation Date: 2025-09-20T18:57:13Z
+sayella.co.uk | FREE | No match for "sayella.co.uk". | WHOIS lookup made at 20:08:58 23-Dec-2026
+toganda.com | TAKEN | Registrar: RegistryGate GmbH | Creation Date: 2018-07-14T08:24:46Z
+sembalo.co.uk | FREE | No match for "sembalo.co.uk". | WHOIS lookup made at 20:08:59 23-Dec-2026
+togavia.com | FREE | No match for domain "TOGAVIA.COM". | lookup 20:09:00 UTC 23-Dec-2026
+semblio.co.uk | FREE | No match for "semblio.co.uk". | WHOIS lookup made at 20:09:00 23-Dec-2026
+togella.com | FREE | No match for domain "TOGELLA.COM". | lookup 20:09:01 UTC 23-Dec-2026
+sentavo.co.uk | FREE | No match for "sentavo.co.uk". | WHOIS lookup made at 20:09:02 23-Dec-2026
+togevo.com | TAKEN | Registrar: Tucows Domains Inc. | Creation Date: 2025-11-06T00:21:25Z
+sentiva.co.uk | FREE | No match for "sentiva.co.uk". | WHOIS lookup made at 20:09:03 23-Dec-2026
+unalee.com | TAKEN | Registrar: TurnCommerce, Inc. DBA NameBright.com | Creation Date: 2013-03-20T18:04:56Z
+simolia.co.uk | FREE | No match for "simolia.co.uk". | WHOIS lookup made at 20:09:04 23-Dec-2026
+unalia.com | TAKEN | Registrar: TurnCommerce, Inc. DBA NameBright.com | Creation Date: 2004-08-05T15:47:04Z
+simuna.co.uk | FREE | No match for "simuna.co.uk". | WHOIS lookup made at 20:09:06 23-Dec-2026
+unamazi.com | FREE | No match for domain "UNAMAZI.COM". | lookup 20:09:06 UTC 23-Dec-2026
+simuvo.co.uk | FREE | No match for "simuvo.co.uk". | WHOIS lookup made at 20:09:07 23-Dec-2026
+unamia.com | TAKEN | Registrar: Atom.com Domains LLC | Creation Date: 2022-11-19T07:39:33Z
+taithy.co.uk | FREE | No match for "taithy.co.uk". | WHOIS lookup made at 20:09:09 23-Dec-2026
+unanda.com | TAKEN | Registrar: InterNetX GmbH | Creation Date: 2026-11-16T08:24:44Z
+unaroo.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2025-04-23T06:09:34Z
+tavelo.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 02-Feb-2020
+unaveo.com | TAKEN | Registrar: COREhub, S.R.L. | Creation Date: 2026-11-02T20:07:26Z
+teyola.co.uk | FREE | No match for "teyola.co.uk". | WHOIS lookup made at 20:09:11 23-Dec-2026
+unavio.com | TAKEN | Registrar: Mesh Digital Limited | Creation Date: 2017-07-28T17:47:08Z
+togalo.co.uk | FREE | No match for "togalo.co.uk". | WHOIS lookup made at 20:09:13 23-Dec-2026
+unelia.com | TAKEN | Registrar: Dinahosting s.l. | Creation Date: 2025-05-23T12:48:04Z
+togamo.co.uk | FREE | No match for "togamo.co.uk". | WHOIS lookup made at 20:09:14 23-Dec-2026
+univa.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2001-11-25T20:35:25Z
+toganda.co.uk | FREE | No match for "toganda.co.uk". | WHOIS lookup made at 20:09:15 23-Dec-2026
+unomia.com | TAKEN | Registrar: Instra Corporation Pty Ltd. | Creation Date: 2015-05-27T08:57:25Z
+togavia.co.uk | FREE | No match for "togavia.co.uk". | WHOIS lookup made at 20:09:17 23-Dec-2026
+unova.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 1997-07-10T04:00:00Z
+togella.co.uk | FREE | No match for "togella.co.uk". | WHOIS lookup made at 20:09:18 23-Dec-2026
+unvio.com | TAKEN | Registrar: Dynadot Inc | Creation Date: 2014-10-14T09:14:29Z
+togevo.co.uk | TAKEN | 20i Ltd [Tag = STACK] | Registered on: 06-Nov-2025
+vivalo.com | TAKEN | Registrar: Sea Wasp, LLC | Creation Date: 2009-10-09T18:45:13Z
+vivamo.com | TAKEN | Registrar: IONOS SE | Creation Date: 2007-01-28T21:12:11Z
+unalee.co.uk | FREE | No match for "unalee.co.uk". | WHOIS lookup made at 20:09:21 23-Dec-2026
+vivaya.com | TAKEN | Registrar: Domain.com - Network Solutions, LLC | Creation Date: 2002-01-07T16:39:32Z
+unalia.co.uk | FREE | No match for "unalia.co.uk". | WHOIS lookup made at 20:09:22 23-Dec-2026
+votalo.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2003-02-10T18:51:03Z
+unamazi.co.uk | FREE | No match for "unamazi.co.uk". | WHOIS lookup made at 20:09:23 23-Dec-2026
+votamo.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2014-11-17T19:16:09Z
+unamia.co.uk | FREE | No match for "unamia.co.uk". | WHOIS lookup made at 20:09:25 23-Dec-2026
+votando.com | TAKEN | Registrar: Annulet LLC | Creation Date: 2004-01-31T19:14:03Z
+unanda.co.uk | FREE | No match for "unanda.co.uk". | WHOIS lookup made at 20:09:26 23-Dec-2026
+votaroo.com | TAKEN | Registrar: Squarespace Domains LLC | Creation Date: 2026-09-29T03:47:01Z
+unaroo.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 20-Nov-2025
+votavia.com | TAKEN | Registrar: Enartia Single Member S.A. | Creation Date: 2025-03-28T14:33:03Z
+unaveo.co.uk | FREE | No match for "unaveo.co.uk". | WHOIS lookup made at 20:09:29 23-Dec-2026
+votella.com | TAKEN | Registrar: Alpine Domains Inc. | Creation Date: 2012-07-05T18:15:01Z
+unavio.co.uk | FREE | No match for "unavio.co.uk". | WHOIS lookup made at 20:09:30 23-Dec-2026
+votelo.com | TAKEN | Registrar: Hosting Concepts B.V. d/b/a Registrar.eu | Creation Date: 2004-07-27T21:54:06Z
+unelia.co.uk | FREE | No match for "unelia.co.uk". | WHOIS lookup made at 20:09:39 23-Dec-2026
+votessa.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2022-09-30T08:34:20Z
+univa.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 10-Jun-2016
+votiko.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2015-04-07T07:43:13Z
+unomia.co.uk | TAKEN | One.com A/S [Tag = TJNF-DK] | Registered on: 22-Sep-2025
+vovela.com | TAKEN | Registrar: Amazon Registrar, Inc. | Creation Date: 2010-06-16T18:09:35Z
+unova.co.uk | TAKEN | Fasthosts Internet Ltd [Tag = LIVEDOMAINS] | Registered on: 10-Jan-2017
+yesalo.com | TAKEN | Registrar: TuringSign Inc. d/b/a Cosmotown | Creation Date: 2024-08-08T01:34:34Z
+unvio.co.uk | FREE | No match for "unvio.co.uk". | WHOIS lookup made at 20:09:45 23-Dec-2026
+yesamo.com | TAKEN | Registrar: Netpia.com, Inc. | Creation Date: 2000-10-23T01:26:58Z
+vivalo.co.uk | FREE | No match for "vivalo.co.uk". | WHOIS lookup made at 20:09:46 23-Dec-2026
+yesaroo.com | TAKEN | Registrar: Network Solutions, LLC | Creation Date: 2009-06-25T23:07:37Z
+vivamo.co.uk | TAKEN | 123-Reg Limited t/a 123-reg [Tag = 123-REG] | Registered on: 04-Jul-2026
+yesella.com | TAKEN | Registrar: Spaceship, Inc. | Creation Date: 2024-09-25T22:21:44Z
+yesimo.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2012-04-23T20:10:28Z
+vivaya.co.uk | FREE | No match for "vivaya.co.uk". | WHOIS lookup made at 20:09:49 23-Dec-2026
+yesmio.com | TAKEN | Registrar: Netregistry Wholesale Pty Ltd | Creation Date: 2006-11-23T19:12:27Z
+votalo.co.uk | FREE | No match for "votalo.co.uk". | WHOIS lookup made at 20:09:51 23-Dec-2026
+yesolo.com | TAKEN | Registrar: TurnCommerce, Inc. DBA NameBright.com | Creation Date: 2000-08-27T16:43:10Z
+votamo.co.uk | FREE | No match for "votamo.co.uk". | WHOIS lookup made at 20:09:52 23-Dec-2026
+yessaro.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2026-07-21T11:25:38Z
+votando.co.uk | FREE | No match for "votando.co.uk". | WHOIS lookup made at 20:09:53 23-Dec-2026
+yessoo.com | TAKEN | Registrar: Gname.com Pte. Ltd. | Creation Date: 2018-10-04T04:50:00Z
+votaroo.co.uk | FREE | No match for "votaroo.co.uk". | WHOIS lookup made at 20:09:55 23-Dec-2026
+yesvia.com | TAKEN | Registrar: TurnCommerce, Inc. DBA NameBright.com | Creation Date: 2017-09-19T18:44:07Z
+votavia.co.uk | FREE | No match for "votavia.co.uk". | WHOIS lookup made at 20:09:56 23-Dec-2026
+yezzo.com | TAKEN | Registrar: TurnCommerce, Inc. DBA NameBright.com | Creation Date: 2001-12-22T09:29:30Z
+votella.co.uk | FREE | No match for "votella.co.uk". | WHOIS lookup made at 20:09:58 23-Dec-2026
+yumela.com | TAKEN | Registrar: Web Commerce Communications Limited dba WebNic.cc | Creation Date: 2015-09-02T01:46:43Z
+votelo.co.uk | FREE | No match for "votelo.co.uk". | WHOIS lookup made at 20:09:59 23-Dec-2026
+yuvana.com | TAKEN | Registrar: Tucows Domains Inc. | Creation Date: 2009-01-04T02:44:53Z
+votessa.co.uk | FREE | No match for "votessa.co.uk". | WHOIS lookup made at 20:10:01 23-Dec-2026
+zavela.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2014-09-25T22:25:34Z
+zemala.com | TAKEN | Registrar: Realtime Register B.V. | Creation Date: 2020-05-09T00:38:45Z
+votiko.co.uk | FREE | No match for "votiko.co.uk". | WHOIS lookup made at 20:10:02 23-Dec-2026
+zuvana.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2014-01-26T10:30:42Z
+vovela.co.uk | FREE | No match for "vovela.co.uk". | WHOIS lookup made at 20:10:03 23-Dec-2026
+zuvelo.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2025-07-06T12:21:54Z
+yesalo.co.uk | FREE | No match for "yesalo.co.uk". | WHOIS lookup made at 20:10:05 23-Dec-2026
+yesamo.co.uk | FREE | No match for "yesamo.co.uk". | WHOIS lookup made at 20:10:06 23-Dec-2026
+yesaroo.co.uk | FREE | No match for "yesaroo.co.uk". | WHOIS lookup made at 20:10:07 23-Dec-2026
+yesella.co.uk | FREE | No match for "yesella.co.uk". | WHOIS lookup made at 20:10:09 23-Dec-2026
+yesimo.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 08-Jan-2025
+yesmio.co.uk | FREE | No match for "yesmio.co.uk". | WHOIS lookup made at 20:10:11 23-Dec-2026
+yesolo.co.uk | FREE | No match for "yesolo.co.uk". | WHOIS lookup made at 20:10:13 23-Dec-2026
+yessaro.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 21-Jul-2026
+yessoo.co.uk | FREE | No match for "yessoo.co.uk". | WHOIS lookup made at 20:10:16 23-Dec-2026
+yesvia.co.uk | FREE | No match for "yesvia.co.uk". | WHOIS lookup made at 20:10:17 23-Dec-2026
+yezzo.co.uk | FREE | No match for "yezzo.co.uk". | WHOIS lookup made at 20:10:18 23-Dec-2026
+yumela.co.uk | FREE | No match for "yumela.co.uk". | WHOIS lookup made at 20:10:20 23-Dec-2026
+yuvana.co.uk | FREE | No match for "yuvana.co.uk". | WHOIS lookup made at 20:10:21 23-Dec-2026
+zavela.co.uk | FREE | No match for "zavela.co.uk". | WHOIS lookup made at 20:10:22 23-Dec-2026
+zemala.co.uk | FREE | No match for "zemala.co.uk". | WHOIS lookup made at 20:10:24 23-Dec-2026
+zuvana.co.uk | FREE | No match for "zuvana.co.uk". | WHOIS lookup made at 20:10:25 23-Dec-2026
+zuvelo.co.uk | FREE | No match for "zuvelo.co.uk". | WHOIS lookup made at 20:10:27 23-Dec-2026
+
+## [round3a-coined agent] batch 3: 107 more coined candidates, .co.uk and .com looked up in parallel
+amolio.com | TAKEN | Registrar: Atom.com Domains LLC | Creation Date: 2014-12-10T15:06:33Z
+amolio.co.uk | FREE | No match for "amolio.co.uk". | WHOIS lookup made at 20:13:51 23-Dec-2026
+annuda.com | FREE | No match for domain "ANNUDA.COM". | lookup 20:13:52 UTC 23-Dec-2026
+annuda.co.uk | FREE | No match for "annuda.co.uk". | WHOIS lookup made at 20:13:52 23-Dec-2026
+annudo.com | TAKEN | Registrar: IONOS SE | Creation Date: 2025-11-18T20:39:35Z
+annudo.co.uk | FREE | No match for "annudo.co.uk". | WHOIS lookup made at 20:13:53 23-Dec-2026
+annuta.com | TAKEN | Registrar: NameCheap, Inc. | Creation Date: 2026-07-18T16:10:12Z
+annuta.co.uk | FREE | No match for "annuta.co.uk". | WHOIS lookup made at 20:13:55 23-Dec-2026
+annuvi.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2022-10-11T19:53:26Z
+annuvi.co.uk | FREE | No match for "annuvi.co.uk". | WHOIS lookup made at 20:13:56 23-Dec-2026
+annuvoo.com | FREE | No match for domain "ANNUVOO.COM". | lookup 20:13:57 UTC 23-Dec-2026
+annuvoo.co.uk | FREE | No match for "annuvoo.co.uk". | WHOIS lookup made at 20:13:57 23-Dec-2026
+avuna.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2007-05-27T12:49:31Z
+avuna.co.uk | FREE | No match for "avuna.co.uk". | WHOIS lookup made at 20:13:59 23-Dec-2026
+ayebee.com | TAKEN | Registrar: TurnCommerce, Inc. DBA NameBright.com | Creation Date: 2013-03-28T18:34:23Z
+ayebee.co.uk | FREE | No match for "ayebee.co.uk". | WHOIS lookup made at 20:14:00 23-Dec-2026
+ayeboo.com | FREE | No match for domain "AYEBOO.COM". | lookup 20:14:00 UTC 23-Dec-2026
+ayedoo.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2011-05-27T13:00:44Z
+ayeboo.co.uk | FREE | No match for "ayeboo.co.uk". | WHOIS lookup made at 20:14:02 23-Dec-2026
+ayekoo.com | TAKEN | Registrar: eNom, LLC | Creation Date: 2006-08-05T03:24:18Z
+ayedoo.co.uk | FREE | No match for "ayedoo.co.uk". | WHOIS lookup made at 20:14:03 23-Dec-2026
+ayelani.com | FREE | No match for domain "AYELANI.COM". | lookup 20:14:04 UTC 23-Dec-2026
+ayekoo.co.uk | FREE | No match for "ayekoo.co.uk". | WHOIS lookup made at 20:14:04 23-Dec-2026
+ayelina.com | FREE | No match for domain "AYELINA.COM". | lookup 20:14:05 UTC 23-Dec-2026
+ayelani.co.uk | FREE | No match for "ayelani.co.uk". | WHOIS lookup made at 20:14:06 23-Dec-2026
+ayelino.com | FREE | No match for domain "AYELINO.COM". | lookup 20:14:06 UTC 23-Dec-2026
+ayelina.co.uk | FREE | No match for "ayelina.co.uk". | WHOIS lookup made at 20:14:07 23-Dec-2026
+ayelumo.com | FREE | No match for domain "AYELUMO.COM". | lookup 20:14:07 UTC 23-Dec-2026
+ayelino.co.uk | FREE | No match for "ayelino.co.uk". | WHOIS lookup made at 20:14:08 23-Dec-2026
+ayemate.com | TAKEN | Registrar: NameSilo, LLC | Creation Date: 2019-04-15T18:24:06Z
+ayelumo.co.uk | FREE | No match for "ayelumo.co.uk". | WHOIS lookup made at 20:14:10 23-Dec-2026
+ayemio.com | FREE | No match for domain "AYEMIO.COM". | lookup 20:14:10 UTC 23-Dec-2026
+ayemate.co.uk | FREE | No match for "ayemate.co.uk". | WHOIS lookup made at 20:14:11 23-Dec-2026
+ayether.com | FREE | No match for domain "AYETHER.COM". | lookup 20:14:11 UTC 23-Dec-2026
+ayemio.co.uk | FREE | No match for "ayemio.co.uk". | WHOIS lookup made at 20:14:12 23-Dec-2026
+ayewee.com | TAKEN | Registrar: Spaceship, Inc. | Creation Date: 2026-02-16T05:29:08Z
+ayeyay.com | FREE | No match for domain "AYEYAY.COM". | lookup 20:14:14 UTC 23-Dec-2026
+ayether.co.uk | FREE | No match for "ayether.co.uk". | WHOIS lookup made at 20:14:14 23-Dec-2026
+ayezoo.com | FREE | No match for domain "AYEZOO.COM". | lookup 20:14:15 UTC 23-Dec-2026
+ayewee.co.uk | FREE | No match for "ayewee.co.uk". | WHOIS lookup made at 20:14:15 23-Dec-2026
+aygether.com | FREE | No match for domain "AYGETHER.COM". | lookup 20:14:16 UTC 23-Dec-2026
+ayeyay.co.uk | FREE | No match for "ayeyay.co.uk". | WHOIS lookup made at 20:14:17 23-Dec-2026
+ayulani.com | FREE | No match for domain "AYULANI.COM". | lookup 20:14:18 UTC 23-Dec-2026
+ayezoo.co.uk | FREE | No match for "ayezoo.co.uk". | WHOIS lookup made at 20:14:18 23-Dec-2026
+ayuma.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2011-06-26T18:52:01Z
+aygether.co.uk | FREE | No match for "aygether.co.uk". | WHOIS lookup made at 20:14:19 23-Dec-2026
+elumo.com | TAKEN | Registrar: Gandi SAS | Creation Date: 2003-04-11T06:37:21Z
+ayulani.co.uk | FREE | No match for "ayulani.co.uk". | WHOIS lookup made at 20:14:21 23-Dec-2026
+hurrabo.com | FREE | No match for domain "HURRABO.COM". | lookup 20:14:21 UTC 23-Dec-2026
+ayuma.co.uk | FREE | No match for "ayuma.co.uk". | WHOIS lookup made at 20:14:23 23-Dec-2026
+juntika.com | FREE | No match for domain "JUNTIKA.COM". | lookup 20:14:23 UTC 23-Dec-2026
+elumo.co.uk | FREE | No match for "elumo.co.uk". | WHOIS lookup made at 20:14:24 23-Dec-2026
+juntimo.com | TAKEN | Registrar: Squarespace Domains LLC | Creation Date: 2025-04-18T14:10:27Z
+juntiva.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2017-06-24T18:02:06Z
+hurrabo.co.uk | FREE | No match for "hurrabo.co.uk". | WHOIS lookup made at 20:14:25 23-Dec-2026
+juntoko.com | FREE | No match for domain "JUNTOKO.COM". | lookup 20:14:26 UTC 23-Dec-2026
+juntika.co.uk | FREE | No match for "juntika.co.uk". | WHOIS lookup made at 20:14:27 23-Dec-2026
+kaluma.com | TAKEN | Registrar: NameCheap, Inc. | Creation Date: 2000-09-25T02:20:49Z
+juntimo.co.uk | FREE | No match for "juntimo.co.uk". | WHOIS lookup made at 20:14:28 23-Dec-2026
+kotavo.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2018-12-23T19:40:37Z
+juntiva.co.uk | FREE | No match for "juntiva.co.uk". | WHOIS lookup made at 20:14:29 23-Dec-2026
+lunavo.com | TAKEN | Registrar: Dynadot Inc | Creation Date: 2015-06-19T18:09:38Z
+juntoko.co.uk | FREE | No match for "juntoko.co.uk". | WHOIS lookup made at 20:14:31 23-Dec-2026
+mavoli.com | TAKEN | Registrar: Squarespace Domains LLC | Creation Date: 2016-04-18T20:09:15Z
+kaluma.co.uk | TAKEN | Namecheap, Inc. [Tag = NAMECHEAP-INC] | Registered on: 12-May-2001
+naiaye.com | FREE | No match for domain "NAIAYE.COM". | lookup 20:14:41 UTC 23-Dec-2026
+kotavo.co.uk | FREE | No match for "kotavo.co.uk". | WHOIS lookup made at 20:14:42 23-Dec-2026
+naivo.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2014-06-23T03:39:12Z
+lunavo.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 29-Dec-2024
+nodaloo.com | FREE | No match for domain "NODALOO.COM". | lookup 20:14:45 UTC 23-Dec-2026
+mavoli.co.uk | FREE | No match for "mavoli.co.uk". | WHOIS lookup made at 20:14:46 23-Dec-2026
+nodalu.com | TAKEN | Registrar: Cloudflare, Inc. | Creation Date: 2026-11-28T12:49:24Z
+nodami.com | TAKEN | Registrar: Porkbun LLC | Creation Date: 2020-12-18T19:13:44Z
+naiaye.co.uk | FREE | No match for "naiaye.co.uk". | WHOIS lookup made at 20:14:48 23-Dec-2026
+nodella.com | TAKEN | Registrar: Tucows Domains Inc. | Creation Date: 2010-02-07T11:15:32Z
+naivo.co.uk | TAKEN | 123-Reg Limited t/a 123-reg [Tag = 123-REG] | Registered on: 25-Aug-2026
+nodaloo.co.uk | FREE | No match for "nodaloo.co.uk". | WHOIS lookup made at 20:14:54 23-Dec-2026
+nodena.com | TAKEN | Registrar: Name SRS AB | Creation Date: 2021-01-15T19:11:55Z
+nodether.com | FREE | No match for domain "NODETHER.COM". | lookup 20:14:56 UTC 23-Dec-2026
+nodalu.co.uk | FREE | No match for "nodalu.co.uk". | WHOIS lookup made at 20:14:55 23-Dec-2026
+nodira.com | TAKEN | Registrar: Bluehost Inc. | Creation Date: 2005-06-08T19:03:33Z
+nodami.co.uk | FREE | No match for "nodami.co.uk". | WHOIS lookup made at 20:14:57 23-Dec-2026
+nodmate.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2025-02-17T21:42:18Z
+nodella.co.uk | FREE | No match for "nodella.co.uk". | WHOIS lookup made at 20:14:59 23-Dec-2026
+nodnod.com | TAKEN | Registrar: NameCheap, Inc. | Creation Date: 2012-12-05T19:31:19Z
+nodena.co.uk | FREE | No match for "nodena.co.uk". | WHOIS lookup made at 20:15:00 23-Dec-2026
+nodoki.com | TAKEN | Registrar: Cloudflare, Inc. | Creation Date: 2025-06-07T16:20:01Z
+nodether.co.uk | FREE | No match for "nodether.co.uk". | WHOIS lookup made at 20:15:02 23-Dec-2026
+nodoko.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2012-09-24T03:05:51Z
+nodira.co.uk | FREE | No match for "nodira.co.uk". | WHOIS lookup made at 20:15:03 23-Dec-2026
+nodola.com | TAKEN | Registrar: Atom.com Domains LLC | Creation Date: 2021-07-09T10:15:42Z
+nodmate.co.uk | FREE | No match for "nodmate.co.uk". | WHOIS lookup made at 20:15:04 23-Dec-2026
+nodvote.com | FREE | No match for domain "NODVOTE.COM". | lookup 20:15:05 UTC 23-Dec-2026
+nodnod.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 16-Aug-2026
+nutavoo.com | FREE | No match for domain "NUTAVOO.COM". | lookup 20:15:07 UTC 23-Dec-2026
+nodoki.co.uk | FREE | No match for "nodoki.co.uk". | WHOIS lookup made at 20:15:07 23-Dec-2026
+nutuva.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2014-10-22T05:20:28Z
+nodoko.co.uk | FREE | No match for "nodoko.co.uk". | WHOIS lookup made at 20:15:09 23-Dec-2026
+nuvalo.com | TAKEN | Registrar: Bluehost Inc. | Creation Date: 2011-01-07T07:43:31Z
+nodola.co.uk | FREE | No match for "nodola.co.uk". | WHOIS lookup made at 20:15:10 23-Dec-2026
+okalua.com | FREE | No match for domain "OKALUA.COM". | lookup 20:15:11 UTC 23-Dec-2026
+nodvote.co.uk | FREE | No match for "nodvote.co.uk". | WHOIS lookup made at 20:15:11 23-Dec-2026
+okaybee.com | TAKEN | Registrar: TurnCommerce, Inc. DBA NameBright.com | Creation Date: 2019-02-08T19:01:13Z
+nutavoo.co.uk | FREE | No match for "nutavoo.co.uk". | WHOIS lookup made at 20:15:13 23-Dec-2026
+okayoo.com | TAKEN | Registrar: Unstoppable Domains Inc. | Creation Date: 2024-01-07T18:04:52Z
+nutuva.co.uk | FREE | No match for "nutuva.co.uk". | WHOIS lookup made at 20:15:14 23-Dec-2026
+okeyoo.com | TAKEN | Registrar: Alibaba Cloud Computing (Beijing) Co., Ltd. | Creation Date: 2017-02-21T17:38:52Z
+ovalia.com | TAKEN | Registrar: Abion AB | Creation Date: 2002-12-09T14:55:56Z
+nuvalo.co.uk | FREE | No match for "nuvalo.co.uk". | WHOIS lookup made at 20:15:16 23-Dec-2026
+ovuna.com | TAKEN | Registrar: NameCheap, Inc. | Creation Date: 2016-02-01T19:30:07Z
+okalua.co.uk | FREE | No match for "okalua.co.uk". | WHOIS lookup made at 20:15:17 23-Dec-2026
+placeto.com | TAKEN | Registrar: Dynadot Inc | Creation Date: 2005-04-08T22:40:02Z
+okaybee.co.uk | FREE | No match for "okaybee.co.uk". | WHOIS lookup made at 20:15:19 23-Dec-2026
+plaudiva.com | FREE | No match for domain "PLAUDIVA.COM". | lookup 20:15:20 UTC 23-Dec-2026
+okayoo.co.uk | FREE | No match for "okayoo.co.uk". | WHOIS lookup made at 20:15:20 23-Dec-2026
+plaudoo.com | FREE | No match for domain "PLAUDOO.COM". | lookup 20:15:21 UTC 23-Dec-2026
+okeyoo.co.uk | FREE | No match for "okeyoo.co.uk". | WHOIS lookup made at 20:15:22 23-Dec-2026
+puvalo.com | FREE | No match for domain "PUVALO.COM". | lookup 20:15:23 UTC 23-Dec-2026
+ovalia.co.uk | FREE | No match for "ovalia.co.uk". | WHOIS lookup made at 20:15:23 23-Dec-2026
+simulavo.com | TAKEN | Registrar: IONOS SE | Creation Date: 2026-12-11T12:02:50Z
+ovuna.co.uk | FREE | No match for "ovuna.co.uk". | WHOIS lookup made at 20:15:25 23-Dec-2026
+simuva.com | TAKEN | Registrar: Network Solutions, LLC | Creation Date: 2000-03-10T13:24:04Z
+placeto.co.uk | TAKEN | XNS Registrar B.V. [Tag = XNSREG] | Registered on: 23-Jan-2023
+tamuva.com | TAKEN | Registrar: HOSTINGER operations, UAB | Creation Date: 2026-10-12T02:15:13Z
+plaudiva.co.uk | FREE | No match for "plaudiva.co.uk". | WHOIS lookup made at 20:15:28 23-Dec-2026
+togalia.com | TAKEN | Registrar: Tecnocratica Centro de Datos, S.L. | Creation Date: 2020-09-28T16:00:27Z
+togaya.com | TAKEN | Registrar: CV. Rumahweb Indonesia | Creation Date: 2014-08-21T12:52:25Z
+plaudoo.co.uk | FREE | No match for "plaudoo.co.uk". | WHOIS lookup made at 20:15:29 23-Dec-2026
+togimo.com | TAKEN | Registrar: Alibaba Cloud Computing Ltd. d/b/a HiChina (www.net.cn) | Creation Date: 2026-08-26T05:44:16Z
+puvalo.co.uk | FREE | No match for "puvalo.co.uk". | WHOIS lookup made at 20:15:31 23-Dec-2026
+togiva.com | TAKEN | Registrar: Porkbun LLC | Creation Date: 2026-06-28T02:36:38Z
+simulavo.co.uk | FREE | No match for "simulavo.co.uk". | WHOIS lookup made at 20:15:33 23-Dec-2026
+togumo.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2022-06-05T10:08:45Z
+simuva.co.uk | FREE | No match for "simuva.co.uk". | WHOIS lookup made at 20:15:35 23-Dec-2026
+ulavo.com | TAKEN | Registrar: Alibaba Cloud Computing (Beijing) Co., Ltd. | Creation Date: 2012-02-13T09:19:45Z
+tamuva.co.uk | FREE | No match for "tamuva.co.uk". | WHOIS lookup made at 20:15:36 23-Dec-2026
+umavo.com | TAKEN | Registrar: Realtime Register B.V. | Creation Date: 2016-02-07T03:07:32Z
+togalia.co.uk | FREE | No match for "togalia.co.uk". | WHOIS lookup made at 20:15:37 23-Dec-2026
+unabee.com | TAKEN | Registrar: Wild West Domains, LLC | Creation Date: 2025-10-05T17:21:46Z
+unakoo.com | FREE | No match for domain "UNAKOO.COM". | lookup 20:15:39 UTC 23-Dec-2026
+togaya.co.uk | FREE | No match for "togaya.co.uk". | WHOIS lookup made at 20:15:39 23-Dec-2026
+unamio.com | TAKEN | Registrar: Cloudflare, Inc. | Creation Date: 2024-12-28T19:54:35Z
+togimo.co.uk | FREE | No match for "togimo.co.uk". | WHOIS lookup made at 20:15:40 23-Dec-2026
+unanim.com | TAKEN | Registrar: Megazone Corp., dba HOSTING.KR | Creation Date: 2009-04-16T18:04:40Z
+togiva.co.uk | TAKEN | 123-Reg Limited t/a 123-reg [Tag = 123-REG] | Registered on: 25-Oct-2026
+unanima.com | TAKEN | Registrar: Strange Domains LLC | Creation Date: 2019-11-03T19:33:46Z
+togumo.co.uk | FREE | No match for "togumo.co.uk". | WHOIS lookup made at 20:15:43 23-Dec-2026
+unanimi.com | TAKEN | Registrar: Dynadot Inc | Creation Date: 2026-04-09T19:00:22Z
+ulavo.co.uk | FREE | No match for "ulavo.co.uk". | WHOIS lookup made at 20:15:45 23-Dec-2026
+unaniva.com | FREE | No match for domain "UNANIVA.COM". | lookup 20:15:45 UTC 23-Dec-2026
+umavo.co.uk | FREE | No match for "umavo.co.uk". | WHOIS lookup made at 20:15:46 23-Dec-2026
+unauna.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2012-08-30T18:20:31Z
+unabee.co.uk | FREE | No match for "unabee.co.uk". | WHOIS lookup made at 20:15:48 23-Dec-2026
+unazio.com | FREE | No match for domain "UNAZIO.COM". | lookup 20:15:48 UTC 23-Dec-2026
+unazoo.com | FREE | No match for domain "UNAZOO.COM". | lookup 20:15:49 UTC 23-Dec-2026
+unakoo.co.uk | FREE | No match for "unakoo.co.uk". | WHOIS lookup made at 20:15:49 23-Dec-2026
+votalia.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2007-05-03T08:09:24Z
+unamio.co.uk | FREE | No match for "unamio.co.uk". | WHOIS lookup made at 20:15:51 23-Dec-2026
+votaloo.com | FREE | No match for domain "VOTALOO.COM". | lookup 20:15:51 UTC 23-Dec-2026
+unanim.co.uk | FREE | No match for "unanim.co.uk". | WHOIS lookup made at 20:15:52 23-Dec-2026
+votaro.com | TAKEN | Registrar: TLDS L.L.C. d/b/a SRSPlus | Creation Date: 2006-11-17T14:34:39Z
+unanima.co.uk | TAKEN | Squarespace Domains LLC t/a SQUARESPACE DOMAINS [Tag = SQUARESPACE] | Registered on: 29-Aug-2023
+votavoo.com | FREE | No match for domain "VOTAVOO.COM". | lookup 20:15:54 UTC 23-Dec-2026
+unanimi.co.uk | FREE | No match for "unanimi.co.uk". | WHOIS lookup made at 20:15:55 23-Dec-2026
+votenod.com | FREE | No match for domain "VOTENOD.COM". | lookup 20:15:55 UTC 23-Dec-2026
+unaniva.co.uk | FREE | No match for "unaniva.co.uk". | WHOIS lookup made at 20:15:56 23-Dec-2026
+votuna.com | TAKEN | Registrar: NameCheap, Inc. | Creation Date: 2026-01-25T18:46:38Z
+unauna.co.uk | TAKEN | Ionos SE [Tag = 1AND1] | Registered on: 14-Nov-2025
+voxaye.com | FREE | No match for domain "VOXAYE.COM". | lookup 20:15:58 UTC 23-Dec-2026
+unazio.co.uk | FREE | No match for "unazio.co.uk". | WHOIS lookup made at 20:15:59 23-Dec-2026
+voxnod.com | TAKEN | Registrar: Cloudflare, Inc. | Creation Date: 2026-12-11T05:51:27Z
+unazoo.co.uk | FREE | No match for "unazoo.co.uk". | WHOIS lookup made at 20:16:00 23-Dec-2026
+weeaye.com | FREE | No match for domain "WEEAYE.COM". | lookup 20:16:00 UTC 23-Dec-2026
+whyaye.com | TAKEN | Registrar: Sav.com, LLC | Creation Date: 1999-12-10T13:19:10Z
+votalia.co.uk | FREE | No match for "votalia.co.uk". | WHOIS lookup made at 20:16:02 23-Dec-2026
+whyayo.com | FREE | No match for domain "WHYAYO.COM". | lookup 20:16:03 UTC 23-Dec-2026
+votaloo.co.uk | FREE | No match for "votaloo.co.uk". | WHOIS lookup made at 20:16:03 23-Dec-2026
+yaybee.com | TAKEN | Registrar: Tucows Domains Inc. | Creation Date: 2010-07-16T02:47:23Z
+votaro.co.uk | FREE | No match for "votaro.co.uk". | WHOIS lookup made at 20:16:04 23-Dec-2026
+yayvia.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2026-04-25T21:09:20Z
+votavoo.co.uk | FREE | No match for "votavoo.co.uk". | WHOIS lookup made at 20:16:06 23-Dec-2026
+yayvo.com | TAKEN | Registrar: Realtime Register B.V. | Creation Date: 2014-10-01T02:59:50Z
+votenod.co.uk | FREE | No match for "votenod.co.uk". | WHOIS lookup made at 20:16:07 23-Dec-2026
+yayzo.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2013-10-08T12:10:30Z
+votuna.co.uk | FREE | No match for "votuna.co.uk". | WHOIS lookup made at 20:16:09 23-Dec-2026
+yesalu.com | FREE | No match for domain "YESALU.COM". | lookup 20:16:09 UTC 23-Dec-2026
+voxaye.co.uk | FREE | No match for "voxaye.co.uk". | WHOIS lookup made at 20:16:10 23-Dec-2026
+yesami.com | TAKEN | Registrar: Domain Registration Services, Inc. dba dotEarth.com | Creation Date: 2006-05-30T19:56:00Z
+voxnod.co.uk | FREE | No match for "voxnod.co.uk". | WHOIS lookup made at 20:16:11 23-Dec-2026
+yesbee.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2000-03-12T03:26:28Z
+weeaye.co.uk | FREE | No match for "weeaye.co.uk". | WHOIS lookup made at 20:16:13 23-Dec-2026
+yesmoo.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2025-05-31T18:40:55Z
+yesoki.com | FREE | No match for domain "YESOKI.COM". | lookup 20:16:14 UTC 23-Dec-2026
+whyaye.co.uk | TAKEN | Domeneshop AS t/a Domain Name Shop [Tag = DOMENESHOP-NO] | Registered on: 10-Oct-2006
+yesoko.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2018-12-31T21:28:52Z
+whyayo.co.uk | FREE | No match for "whyayo.co.uk". | WHOIS lookup made at 20:16:16 23-Dec-2026
+yaybee.co.uk | FREE | No match for "yaybee.co.uk". | WHOIS lookup made at 20:16:26 23-Dec-2026
+yesyes.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 1997-03-18T05:00:00Z
+yolani.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2023-05-27T18:08:40Z
+yayvia.co.uk | FREE | No match for "yayvia.co.uk". | WHOIS lookup made at 20:16:28 23-Dec-2026
+yuvalo.com | TAKEN | Registrar: Cloudflare, Inc. | Creation Date: 2025-11-24T09:52:13Z
+yayvo.co.uk | FREE | No match for "yayvo.co.uk". | WHOIS lookup made at 20:16:30 23-Dec-2026
+zolami.com | TAKEN | Registrar: GoDaddy.com, LLC | Creation Date: 2005-07-06T18:28:08Z
+yayzo.co.uk | FREE | No match for "yayzo.co.uk". | WHOIS lookup made at 20:16:31 23-Dec-2026
+yesalu.co.uk | FREE | No match for "yesalu.co.uk". | WHOIS lookup made at 20:16:33 23-Dec-2026
+yesami.co.uk | FREE | No match for "yesami.co.uk". | WHOIS lookup made at 20:16:35 23-Dec-2026
+yesbee.co.uk | FREE | No match for "yesbee.co.uk". | WHOIS lookup made at 20:16:37 23-Dec-2026
+yesmoo.co.uk | FREE | No match for "yesmoo.co.uk". | WHOIS lookup made at 20:16:39 23-Dec-2026
+yesoki.co.uk | FREE | No match for "yesoki.co.uk". | WHOIS lookup made at 20:16:41 23-Dec-2026
+yesoko.co.uk | FREE | No match for "yesoko.co.uk". | WHOIS lookup made at 20:16:42 23-Dec-2026
+yesyes.co.uk | TAKEN | Mark Adams t/a 3DWeb.co.uk [Tag = 3DWEB] | Registered on: 30-Dec-2013
+yolani.co.uk | FREE | No match for "yolani.co.uk". | WHOIS lookup made at 20:16:45 23-Dec-2026
+yuvalo.co.uk | FREE | No match for "yuvalo.co.uk". | WHOIS lookup made at 20:16:46 23-Dec-2026
+zolami.co.uk | FREE | No match for "zolami.co.uk". | WHOIS lookup made at 20:16:48 23-Dec-2026
+
+## [round3a-coined agent] re-check of the 16 names with both .co.uk and .com free, run 20:25-20:26 UTC 23-Dec-2026 (Nominet and Verisign, same method): all 16 still returned "No match" on both
+ayevio | recheck co.uk FREE + .com FREE
+ayeroo | recheck co.uk FREE + .com FREE
+hurralo | recheck co.uk FREE + .com FREE
+unaniva | recheck co.uk FREE + .com FREE
+ayelani | recheck co.uk FREE + .com FREE
+okalua | recheck co.uk FREE + .com FREE
+ayemio | recheck co.uk FREE + .com FREE
+nodvote | recheck co.uk FREE + .com FREE
+unavota | recheck co.uk FREE + .com FREE
+ayenzo | recheck co.uk FREE + .com FREE
+ayembo | recheck co.uk FREE + .com FREE
+plaudiva | recheck co.uk FREE + .com FREE
+okeloa | recheck co.uk FREE + .com FREE
+puvalo | recheck co.uk FREE + .com FREE
+hurrabo | recheck co.uk FREE + .com FREE
+aygether | recheck co.uk FREE + .com FREE
