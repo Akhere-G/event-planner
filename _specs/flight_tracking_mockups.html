@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flight tracking: interactive mockups</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+
+/* Tokens copied from event-planner-app-frontend/src/index.css */
+.app {
+  --color-canvas: #f8fafc;
+  --color-surface: #ffffff;
+  --color-surface-muted: #f1f5f9;
+  --color-surface-border: #e2e8f0;
+  --color-text-primary: #0f172a;
+  --color-text-secondary: #64748b;
+  --color-text-inverse: #ffffff;
+  --color-brand-primary: #f97316;
+  --color-brand-secondary: #fb923c;
+  --color-success: #10b981;
+  --color-error: #ef4444;
+  --color-warning: #f59e0b;
+  --color-info: #3b82f6;
+}
+.app.dark {
+  --color-canvas: #0a0f1c;
+  --color-surface: #161d2a;
+  --color-surface-muted: #334155;
+  --color-surface-border: #475569;
+  --color-text-primary: #f8fafc;
+  --color-text-secondary: #cbd5e1;
+  --color-text-inverse: #111;
+}
+.app.theme-tokyo-neon {
+  --color-canvas: #09090b; --color-surface: #18181b; --color-surface-border: #404044;
+  --color-surface-muted: #27272a; --color-brand-primary: #d946ef; --color-brand-secondary: #22d3ee;
+  --color-text-primary: #ffffff; --color-text-secondary: #a1a1aa; --color-text-inverse: #09090b;
+}
+.app.theme-bali-jungle {
+  --color-canvas: #6ebfae; --color-surface: #145f48; --color-surface-muted: #084f38;
+  --color-brand-primary: #77c3a0; --color-surface-border: #053e26; --color-brand-secondary: #68d4c1;
+  --color-text-primary: #f8f8f8; --color-text-secondary: #f0f0f0; --color-text-inverse: #111;
+  --color-error: #faa;
+}
+.app.theme-amalfi-coast {
+  --color-canvas: #f0f9ff; --color-surface: #ffffff; --color-surface-border: #e0e8ee;
+  --color-surface-muted: #e0f2fe; --color-brand-primary: #0369a1; --color-brand-secondary: #facc15;
+}
+
+* { box-sizing: border-box; margin: 0; }
+html, body { height: 100%; }
+body { font-family: 'Outfit', system-ui, sans-serif; background: #e9edf2; color: #0f172a; -webkit-font-smoothing: antialiased; }
+button { font: inherit; cursor: pointer; border: 0; background: none; color: inherit; }
+ul { list-style: none; padding: 0; }
+
+/* Mockup chrome (not part of the app) */
+.shell { display: grid; grid-template-columns: 320px minmax(0, 1fr); min-height: 100vh; }
+.room { position: sticky; top: 0; height: 100vh; overflow-y: auto; padding: 20px 18px 28px; background: #0f172a; color: #e2e8f0; font-size: 13px; }
+.room h1 { font-size: 17px; font-weight: 600; margin-bottom: 4px; }
+.room p.lede { color: #94a3b8; line-height: 1.45; margin-bottom: 16px; }
+.room h2 { font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: #94a3b8; margin: 18px 0 8px; font-weight: 600; }
+.room .row { display: flex; flex-wrap: wrap; gap: 6px; }
+.room .ctl { padding: 6px 10px; border-radius: 8px; background: #1e293b; color: #e2e8f0; font-size: 12.5px; border: 1px solid #334155; }
+.room .ctl:hover { background: #334155; }
+.room .ctl[aria-pressed="true"] { background: #f97316; border-color: #f97316; color: #fff; }
+.room .ctl.danger { border-color: #7f1d1d; }
+.room select { width: 100%; padding: 7px 9px; border-radius: 8px; background: #1e293b; color: #e2e8f0; border: 1px solid #334155; font: inherit; font-size: 12.5px; }
+.log { margin-top: 6px; display: flex; flex-direction: column; gap: 6px; max-height: 260px; overflow-y: auto; }
+.log li { padding: 7px 9px; border-radius: 8px; background: #1e293b; border-left: 3px solid #475569; line-height: 1.4; font-size: 12px; }
+.log li.fired { border-left-color: #f97316; }
+.log li small { display: block; color: #94a3b8; }
+.next-check { margin-top: 8px; padding: 8px 10px; border-radius: 8px; background: #1e293b; line-height: 1.4; }
+
+.stage { padding: 24px 28px 80px; min-width: 0; }
+.stage-inner { margin: 0 auto; transition: max-width .2s; }
+.stage-inner.mobile { max-width: 390px; }
+.stage-inner.desktop { max-width: 880px; }
+.note { font-size: 12.5px; color: #475569; line-height: 1.5; margin: 0 0 8px; }
+.section-label { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: #64748b; margin: 28px 0 8px; }
+.section-label:first-child { margin-top: 0; }
+
+/* The app, in miniature */
+.app { background: var(--color-canvas); color: var(--color-text-primary); border-radius: 14px; overflow: hidden; border: 1px solid #cbd5e1; transition: background .2s; }
+.topbar { display: flex; align-items: center; gap: 12px; padding: 12px 18px; background: var(--color-surface); border-bottom: 1px solid var(--color-surface-border); position: relative; }
+.topbar .brand { font-weight: 700; font-size: 17px; color: var(--color-brand-primary); letter-spacing: -.01em; }
+.topbar .trip { color: var(--color-text-secondary); font-size: 13px; }
+.bell { margin-left: auto; position: relative; padding: 8px; border-radius: 8px; color: var(--color-text-primary); display: grid; place-items: center; }
+.bell:hover { background: var(--color-surface-muted); }
+.bell .badge { position: absolute; top: 2px; right: 2px; min-width: 16px; height: 16px; padding: 0 4px; border-radius: 99px; background: var(--color-error); color: #fff; font-size: 10px; font-weight: 700; display: grid; place-items: center; }
+.panelnotif { position: absolute; top: 52px; right: 12px; width: min(340px, calc(100% - 24px)); z-index: 20; background: var(--color-surface); border: 1px solid var(--color-surface-border); border-radius: 12px; box-shadow: 0 12px 30px rgba(0,0,0,.18); overflow: hidden; }
+.panelnotif header { display: flex; justify-content: space-between; padding: 10px 14px; border-bottom: 1px solid var(--color-surface-border); font-weight: 600; font-size: 14px; }
+.panelnotif header button { padding: 0; font-size: 12px; color: var(--color-brand-primary); font-weight: 500; }
+.panelnotif li { padding: 10px 14px; border-bottom: 1px solid var(--color-surface-border); display: grid; grid-template-columns: 8px 1fr; gap: 10px; font-size: 13px; }
+.panelnotif li:last-child { border-bottom: 0; }
+.panelnotif .dot { width: 8px; height: 8px; border-radius: 50%; margin-top: 6px; background: transparent; }
+.panelnotif li.unread .dot { background: var(--color-brand-primary); }
+.panelnotif li b { display: block; font-size: 13.5px; }
+.panelnotif li span { color: var(--color-text-secondary); line-height: 1.4; display: block; margin-top: 2px; }
+.panelnotif li small { color: var(--color-text-secondary); font-size: 11px; }
+.panelnotif .empty { padding: 20px 14px; color: var(--color-text-secondary); font-size: 13px; text-align: center; }
+
+.tabs { display: flex; overflow-x: auto; border-bottom: 1px solid var(--color-surface-border); background: var(--color-surface); padding: 0 12px; }
+.tabs button { margin-bottom: -1px; padding: 9px 12px; border-bottom: 2px solid transparent; font-size: 14px; font-weight: 500; color: var(--color-text-secondary); white-space: nowrap; }
+.tabs button[aria-pressed="true"] { border-bottom-color: var(--color-brand-primary); color: var(--color-text-primary); }
+.content { padding: 14px 18px 20px; }
+.card { background: var(--color-surface); border: 1px solid var(--color-surface-border); border-radius: 6px; box-shadow: 0 1px 2px rgba(0,0,0,.05); padding: 4px 16px; }
+.mobile .card { border-radius: 0; border-left: 0; border-right: 0; }
+.flights > li + li { border-top: 1px solid var(--color-surface-border); }
+
+/* Saved flight card, mirrors SavedJourneyCard */
+.fc { display: flex; flex-direction: column; gap: 12px; padding: 16px 0; border-radius: 8px; transition: box-shadow .3s; }
+.fc.flash { box-shadow: 0 0 0 2px var(--color-brand-primary), 0 0 0 6px var(--color-surface); }
+.fc-head { display: flex; align-items: center; gap: 10px; }
+.logo { width: 32px; height: 32px; flex: none; display: grid; place-items: center; border-radius: 8px; background: var(--color-surface-muted); font-size: 11px; font-weight: 700; }
+.fc h3 { font-size: 15px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.fc .sub { font-size: 13px; color: var(--color-text-secondary); }
+.menu { margin-left: auto; padding: 6px; border-radius: 6px; color: var(--color-text-secondary); }
+.route { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 16px; }
+.endpoint .time { font-size: 22px; font-weight: 600; line-height: 1.2; font-variant-numeric: tabular-nums; }
+.endpoint .est { font-size: 12px; line-height: 1.2; color: var(--color-warning); font-variant-numeric: tabular-nums; margin-top: 2px; font-weight: 500; }
+.endpoint .code { margin-top: 2px; font-size: 13px; font-weight: 600; }
+.endpoint .city { font-size: 12px; color: var(--color-text-secondary); }
+.endpoint.right { text-align: right; }
+.mid { text-align: center; font-size: 12px; color: var(--color-text-secondary); }
+.line { position: relative; height: 2px; margin: 6px 0; background: var(--color-surface-border); }
+.line i { position: absolute; top: -3px; width: 8px; height: 8px; border-radius: 50%; border: 2px solid var(--color-brand-primary); background: var(--color-surface); }
+.line i:first-child { left: 0; } .line i:last-child { right: 0; }
+.line i.mid-dot { left: calc(50% - 4px); right: auto; border-color: var(--color-text-secondary); }
+.meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; }
+.meta .plain { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: var(--color-text-secondary); }
+.meta a { font-size: 13px; font-weight: 500; color: var(--color-brand-primary); display: inline-flex; gap: 4px; align-items: center; text-decoration: none; }
+.expense-chip { display: inline-flex; align-items: center; gap: 8px; border-radius: 8px; border: 1px solid color-mix(in srgb, var(--color-brand-primary) 30%, transparent); background: color-mix(in srgb, var(--color-brand-primary) 10%, transparent); padding: 6px 12px; font-size: 14px; font-weight: 600; color: var(--color-brand-primary); }
+
+/* NEW: .status-chip, modelled on .expense-chip with tone variants */
+.status-chip { display: inline-flex; align-items: center; gap: 8px; border-radius: 8px; border: 1px solid; padding: 6px 12px; font-size: 14px; font-weight: 600; white-space: nowrap; }
+.status-chip::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: currentColor; flex: none; }
+.status-chip[data-tone="neutral"] { border-color: var(--color-surface-border); background: var(--color-surface-muted); color: var(--color-text-secondary); }
+.status-chip[data-tone="warning"] { border-color: color-mix(in srgb, var(--color-warning) 40%, transparent); background: color-mix(in srgb, var(--color-warning) 10%, transparent); color: var(--color-warning); }
+.status-chip[data-tone="error"] { border-color: color-mix(in srgb, var(--color-error) 30%, transparent); background: color-mix(in srgb, var(--color-error) 10%, transparent); color: var(--color-error); }
+.status-chip[data-tone="success"] { border-color: color-mix(in srgb, var(--color-success) 30%, transparent); background: color-mix(in srgb, var(--color-success) 10%, transparent); color: var(--color-success); }
+.status-chip.sm { padding: 2px 8px; font-size: 12px; gap: 6px; }
+.status-chip.sm::before { width: 6px; height: 6px; }
+
+.toggle { padding: 0; display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 500; color: var(--color-text-secondary); }
+.toggle svg { transition: transform .2s; }
+.toggle[aria-expanded="true"] svg { transform: rotate(180deg); }
+.details { border: 1px solid var(--color-surface-border); background: var(--color-surface); border-radius: 12px; padding: 14px 16px; }
+.details .hint { font-size: 13px; color: var(--color-text-secondary); margin-bottom: 10px; }
+.rail { position: relative; padding-left: 22px; }
+.rail::before { content: ""; position: absolute; left: 5px; top: 10px; bottom: 10px; width: 2px; background: var(--color-surface-border); }
+.stop { position: relative; display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 10px; }
+.stop::before { content: ""; position: absolute; left: -22px; top: 5px; width: 8px; height: 8px; border-radius: 50%; border: 2px solid var(--color-brand-primary); background: var(--color-surface); }
+.stop .t { font-size: 14px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.stop .p { font-size: 14px; } .stop .p span { font-size: 13px; color: var(--color-text-secondary); }
+.stop .t .est { display: block; font-size: 11.5px; font-weight: 500; color: var(--color-warning); }
+.stop-status { grid-column: 2; font-size: 13px; color: var(--color-text-secondary); margin-top: 2px; }
+.stop-status.err { color: var(--color-error); font-weight: 500; }
+.hop { margin: 8px 0 8px 66px; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; font-size: 13px; color: var(--color-text-secondary); }
+.hop .inl { display: inline-flex; gap: 6px; align-items: center; }
+.layover { position: relative; display: flex; align-items: center; gap: 8px; margin: 10px 0; padding: 8px 10px; border: 1px dashed var(--color-surface-border); border-radius: 8px; font-size: 13px; }
+.layover::before { content: ""; position: absolute; left: -21px; top: 50%; margin-top: -3px; width: 6px; height: 6px; border-radius: 50%; background: var(--color-text-secondary); }
+.footnote { margin-top: 12px; font-size: 12px; color: var(--color-text-secondary); }
+
+/* Day card */
+.daycard { overflow: hidden; padding: 0; }
+.daycard summary { display: flex; justify-content: space-between; align-items: center; padding: 14px 16px; font-weight: 600; cursor: pointer; list-style: none; }
+.daycard summary span { font-weight: 400; color: var(--color-text-secondary); font-size: 13px; }
+.daycard .body { padding: 0 8px 14px; }
+.dayflights { display: flex; flex-direction: column; gap: 8px; padding-bottom: 12px; }
+.dayflight { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; border-radius: 6px; background: var(--color-surface-muted); padding: 8px 12px; font-size: 14px; }
+.dayflight b { font-weight: 600; } .dayflight .sec { color: var(--color-text-secondary); }
+.dayflight svg { color: var(--color-brand-primary); flex: none; }
+.dayflight .status-chip { margin-left: auto; }
+.ev { display: flex; gap: 12px; padding: 10px 12px; border-radius: 8px; font-size: 14px; border: 1px solid var(--color-surface-border); background: var(--color-surface); margin-top: 8px; }
+.ev time { color: var(--color-text-secondary); font-variant-numeric: tabular-nums; min-width: 44px; }
+
+/* Calendar */
+.cal { position: relative; display: grid; grid-template-columns: 44px minmax(0, 1fr); background: var(--color-surface); border: 1px solid var(--color-surface-border); border-radius: 6px; height: 330px; overflow: hidden; }
+.cal .hours { display: flex; flex-direction: column; }
+.cal .hours div { flex: 1; font-size: 11px; color: var(--color-text-secondary); padding: 2px 6px; border-top: 1px solid var(--color-surface-border); font-variant-numeric: tabular-nums; }
+.cal .col { position: relative; }
+.cal .col .gridline { position: absolute; left: 0; right: 0; border-top: 1px solid var(--color-surface-border); }
+.cal .block { position: absolute; left: 6px; right: 6px; border-radius: 6px; background: var(--color-brand-primary); color: var(--color-text-inverse); padding: 6px 8px; font-size: 12.5px; font-weight: 600; display: flex; flex-direction: column; gap: 4px; align-items: flex-start; overflow: hidden; }
+.cal .block small { font-weight: 400; opacity: .9; }
+.cal .block .status-chip { background: var(--color-surface); }
+.cal .est-ghost { position: absolute; left: 6px; right: 6px; border: 1.5px dashed var(--color-warning); border-radius: 6px; pointer-events: none; }
+
+/* Notification previews */
+.push { position: fixed; top: 16px; right: 16px; width: 330px; z-index: 50; display: flex; flex-direction: column; gap: 8px; }
+.push .banner { display: grid; grid-template-columns: 36px 1fr; gap: 10px; padding: 12px; border-radius: 16px; background: rgba(30, 41, 59, .96); color: #f1f5f9; box-shadow: 0 10px 30px rgba(0,0,0,.3); animation: slide .25s ease-out; font-size: 13px; line-height: 1.35; }
+.push .banner .ico { width: 36px; height: 36px; border-radius: 9px; background: #f97316; display: grid; place-items: center; font-weight: 700; color: #fff; }
+.push .banner b { display: block; font-size: 13.5px; } .push .banner small { color: #94a3b8; }
+@keyframes slide { from { transform: translateY(-10px); opacity: 0; } to { transform: none; opacity: 1; } }
+.toast { position: fixed; left: 50%; transform: translateX(-50%); bottom: 22px; background: var(--toast-bg, #0f172a); color: #fff; padding: 10px 16px; border-radius: 10px; font-size: 13px; box-shadow: 0 8px 24px rgba(0,0,0,.25); z-index: 60; }
+
+.gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 10px; }
+.gallery .tile { padding: 12px; border-radius: 10px; background: var(--color-surface); border: 1px solid var(--color-surface-border); display: flex; flex-direction: column; gap: 6px; align-items: flex-start; }
+.gallery .tile small { font-size: 12px; color: var(--color-text-secondary); }
+
+@media (max-width: 900px) {
+  .shell { grid-template-columns: 1fr; }
+  .room { position: static; height: auto; }
+  .stage { padding: 16px 12px 60px; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+</style>
+</head>
+<body>
+<div class="shell">
+  <aside class="room" aria-label="Mockup controls">
+    <h1>Flight tracking</h1>
+    <p class="lede">Interactive mockups of the design in <code>_specs/flight_tracking_spec.md</code>. Use the buttons to send simulated OAG updates to the saved flight and watch the card, the day card, the calendar and the notifications react.</p>
+
+    <h2>View</h2>
+    <div class="row" id="viewport">
+      <button class="ctl" data-viewport="desktop" aria-pressed="true">Desktop</button>
+      <button class="ctl" data-viewport="mobile" aria-pressed="false">Mobile</button>
+    </div>
+    <h2>Theme</h2>
+    <select id="theme" aria-label="Theme">
+      <option value="">Default (light)</option>
+      <option value="dark">Default (dark)</option>
+      <option value="theme-tokyo-neon">Tokyo Neon</option>
+      <option value="theme-bali-jungle">Bali Jungle</option>
+      <option value="theme-amalfi-coast">Amalfi Coast</option>
+    </select>
+
+    <h2>Simulated OAG update: BA101 LHR → LIS</h2>
+    <div class="row">
+      <button class="ctl" data-act="delay5">Delay +5 min</button>
+      <button class="ctl" data-act="delay20">Delay +20 min</button>
+      <button class="ctl" data-act="recover">Back on time</button>
+    </div>
+    <div class="row" style="margin-top:6px">
+      <button class="ctl" data-act="gateAssign">Assign gate (first time)</button>
+      <button class="ctl" data-act="gateChange">Change gate</button>
+    </div>
+    <div class="row" style="margin-top:6px">
+      <button class="ctl" data-act="outGate">Left gate</button>
+      <button class="ctl" data-act="inAir">In air</button>
+      <button class="ctl" data-act="landed">Landed</button>
+      <button class="ctl" data-act="inGate">At gate</button>
+    </div>
+    <div class="row" style="margin-top:6px">
+      <button class="ctl danger" data-act="cancel">Cancel</button>
+      <button class="ctl danger" data-act="divert">Divert to AMS</button>
+      <button class="ctl" data-act="combo">Delay 40 + gate change</button>
+    </div>
+    <div class="row" style="margin-top:6px">
+      <button class="ctl" data-act="reset">Reset</button>
+      <button class="ctl" data-act="noStatus">Not polled yet</button>
+    </div>
+
+    <h2>Polling</h2>
+    <select id="tte" aria-label="Time to departure">
+      <option value="72">Departs in 3 days</option>
+      <option value="12">Departs in 12 hours</option>
+      <option value="3">Departs in 3 hours</option>
+      <option value="-1">Already departed</option>
+    </select>
+    <div class="next-check" id="nextCheck"></div>
+
+    <h2>What the server decided</h2>
+    <ul class="log" id="log" aria-live="polite"></ul>
+  </aside>
+
+  <main class="stage">
+    <div class="stage-inner desktop" id="stageInner">
+      <div class="app" id="app">
+        <div class="topbar">
+          <span class="brand">TripTrack</span>
+          <span class="trip">Lisbon long weekend · 1 – 4 Aug</span>
+          <button class="bell" id="bell" aria-label="Notifications" aria-expanded="false"></button>
+          <div class="panelnotif" id="notifPanel" hidden></div>
+        </div>
+        <div class="tabs" role="tablist">
+          <button aria-pressed="false">Itinerary</button>
+          <button aria-pressed="true">Flights</button>
+          <button aria-pressed="false">Stays</button>
+          <button aria-pressed="false">Expenses</button>
+        </div>
+        <div class="content" id="content"></div>
+      </div>
+    </div>
+  </main>
+</div>
+<div class="push" id="push" aria-live="polite"></div>
+
+<script>
+const icons = {
+  plane: '<path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/>',
+  clock: '<circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>',
+  luggage: '<rect x="6" y="6" width="12" height="14" rx="2"/><path d="M9 6V4h6v2M9 20v1M15 20v1"/>',
+  chevron: '<path d="m6 9 6 6 6-6"/>',
+  bell: '<path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/>',
+  receipt: '<path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"/>',
+  link: '<path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>',
+  dots: '<circle cx="12" cy="5" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="12" cy="19" r="1"/>'
+};
+const icon = (name, size = 14) =>
+  `<svg width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${icons[name]}</svg>`;
+
+/* ---------- Data (same fixture as the Vitest savedFlight) ---------- */
+const BOOKED = { code: 'BA101', airline: 'BA', dep: 'LHR', arr: 'LIS', depCity: 'London', arrCity: 'Lisbon',
+  depName: 'Heathrow Airport', arrName: 'Humberto Delgado Airport', depMin: 9 * 60 + 10, arrMin: 11 * 60 + 45 };
+const CONN = [
+  { code: 'KL1000', dep: 'LHR', arr: 'AMS', depName: 'Heathrow Airport', arrName: 'Amsterdam Airport Schiphol', depMin: 8 * 60, arrMin: 10 * 60 + 15 },
+  { code: 'KL642', dep: 'AMS', arr: 'JFK', depName: 'Amsterdam Airport Schiphol', arrName: 'John F Kennedy International Airport', depMin: 11 * 60 + 30, arrMin: 13 * 60 + 30 }
+];
+const DELAY_THRESHOLD = 15;
+
+const fresh = () => ({ hasStatus: true, state: 'scheduled', delayDep: 0, delayArr: 0,
+  depTerm: '5', depGate: null, arrTerm: null, arrGate: null, carousel: null, diverted: null, lastNotified: 0 });
+let S = fresh();
+let conn = { leg1: 'ontime', leg2: 'ontime' };
+let expanded = { direct: false, conn: false };
+let notifications = [];
+let unread = 0;
+let logEntries = [];
+
+/* ---------- Formatting ---------- */
+const pad = n => String(n).padStart(2, '0');
+const clock = m => { const x = ((m % 1440) + 1440) % 1440; return `${pad(Math.floor(x / 60))}:${pad(x % 60)}`; };
+const dur = m => m < 60 ? `${m}m` : `${Math.floor(m / 60)}h ${pad(m % 60)}m`;
+const delayText = m => m < 60 ? `${m} min` : `${Math.floor(m / 60)} h ${pad(m % 60)} min`;
+const label = () => `${BOOKED.code} ${BOOKED.dep} → ${BOOKED.arr}`;
+
+/* ---------- Mirrors the planned helpers (flightStatus.ts / delay.py) ---------- */
+const phaseDelay = s => s.state === 'scheduled' ? s.delayDep : s.delayArr;
+const effectiveDelay = s => { const d = phaseDelay(s); return d >= DELAY_THRESHOLD ? d : 0; };
+
+function describe(s) {
+  if (!s.hasStatus) return null;
+  if (s.state === 'canceled') return { label: 'Cancelled', tone: 'error' };
+  if (s.diverted) return { label: 'Diverted', tone: 'error' };
+  const d = effectiveDelay(s);
+  const late = d >= DELAY_THRESHOLD;
+  if (s.state === 'scheduled') return late ? { label: `Delayed ${dur(d)}`, tone: 'warning' } : { label: 'On time', tone: 'neutral' };
+  if (s.state === 'out_gate' || s.state === 'in_air') {
+    const base = s.state === 'out_gate' ? 'Left gate' : 'In air';
+    return late ? { label: `${base} · ${dur(d)} late`, tone: 'warning' } : { label: base, tone: 'neutral' };
+  }
+  if (s.state === 'landed') return { label: 'Landed', tone: 'success' };
+  return { label: 'Arrived', tone: 'success' };
+}
+const chip = (view, small = false) => view ? `<span class="status-chip${small ? ' sm' : ''}" data-tone="${view.tone}" data-testid="flight-status">${view.label}</span>` : '';
+
+/* ---------- Change detectors (same rules as detectors.py) ---------- */
+const detectors = [
+  { kind: 'cancelled', detect: (p, n) => n.state === 'canceled' && p.state !== 'canceled'
+      ? { kind: 'cancelled', title: 'Flight cancelled', message: `${label()} has been cancelled.` } : null },
+  { kind: 'diverted', detect: (p, n) => n.diverted && n.diverted !== p.diverted
+      ? { kind: 'diverted', title: 'Flight diverted', message: `${label()} is diverted to ${n.diverted}.` } : null },
+  { kind: 'delay', detect: (p, n) => {
+      const eff = effectiveDelay(n);
+      if (Math.abs(eff - p.lastNotified) < DELAY_THRESHOLD) return null;
+      if (eff === 0) return { kind: 'back', title: 'Flight back on schedule', message: `${label()} is no longer delayed.` };
+      const arrival = n.state !== 'scheduled';
+      const booked = arrival ? BOOKED.arrMin : BOOKED.depMin;
+      return { kind: 'delay', title: 'Flight delayed',
+        message: `${label()} is delayed by ${delayText(eff)}. Estimated ${arrival ? 'arrival' : 'departure'} ${clock(booked + eff)} (booked ${clock(booked)}).` };
+    } },
+  { kind: 'gate', detect: (p, n) => {
+      const fields = [['departure terminal', 'depTerm'], ['departure gate', 'depGate'], ['arrival terminal', 'arrTerm'], ['arrival gate', 'arrGate']];
+      const parts = [];
+      for (const [name, key] of fields) {
+        if (p[key] && n[key] && p[key] !== n[key]) parts.push(`${name} ${p[key]} → ${n[key]}.`);
+      }
+      return parts.length ? { kind: 'gate', title: 'Gate or terminal change', message: `${label()}: ${parts.join(' ')}` } : null;
+    } }
+];
+
+function combine(changes) {
+  if (changes.length === 1) return changes[0];
+  return { title: 'Flight update', message: changes.map(c => c.message).join(' ') };
+}
+
+/* ---------- Simulated updates ---------- */
+const actions = {
+  delay5: { text: 'Delay +5 min', run: s => addDelay(s, 5) },
+  delay20: { text: 'Delay +20 min', run: s => addDelay(s, 20) },
+  recover: { text: 'Back on time', run: s => { s.delayDep = 0; s.delayArr = 0; } },
+  gateAssign: { text: 'Gate assigned for the first time', run: s => { s.depGate = 'A12'; } },
+  gateChange: { text: 'Gate changed', run: s => { s.depGate = s.depGate === 'B4' ? 'A12' : 'B4'; } },
+  outGate: { text: 'Left the gate', run: s => { s.state = 'out_gate'; } },
+  inAir: { text: 'In the air', run: s => { s.state = 'in_air'; } },
+  landed: { text: 'Landed', run: s => { s.state = 'landed'; s.arrTerm = s.arrTerm || '2'; s.arrGate = s.arrGate || 'C12'; } },
+  inGate: { text: 'At the gate', run: s => { s.state = 'in_gate'; s.carousel = '7'; } },
+  cancel: { text: 'Flight cancelled', run: s => { s.state = 'canceled'; } },
+  divert: { text: 'Flight diverted', run: s => { s.diverted = 'AMS'; s.state = 'in_air'; } },
+  combo: { text: 'Delay 40 and gate change in one update', run: s => { s.depGate = s.depGate === 'B4' ? 'A12' : 'B4'; addDelay(s, 40); } }
+};
+function addDelay(s, n) { if (s.state === 'scheduled') { s.delayDep += n; } s.delayArr += n; }
+
+function apply(key) {
+  if (key === 'combo' && !S.depGate) S.depGate = 'A12';
+  const prev = JSON.parse(JSON.stringify(S));
+  S.hasStatus = true;
+  actions[key].run(S);
+  const changes = [];
+  for (const d of detectors) { const c = d.detect(prev, S); if (c) changes.push(c); }
+  const delayFired = changes.some(c => c.kind === 'delay' || c.kind === 'back');
+  const before = S.lastNotified;
+  if (delayFired) S.lastNotified = effectiveDelay(S);
+  const delayInfo = `delay ${effectiveDelay(S)} min vs last notified ${before}`;
+  if (changes.length) {
+    const note = combine(changes);
+    addNotification(note);
+    pushLog(`${actions[key].text}`, `${delayInfo}. Notified every trip member: “${note.title}”.`, true);
+  } else {
+    pushLog(`${actions[key].text}`, `${delayInfo}. No material change, so no notification (the card still updates).`, false);
+  }
+  render(true);
+}
+function pushLog(title, detail, fired) { logEntries.unshift({ title, detail, fired }); logEntries = logEntries.slice(0, 12); renderLog(); }
+
+function addNotification(n) {
+  notifications.unshift({ ...n, at: 'just now', unread: true });
+  unread += 1;
+  const push = document.getElementById('push');
+  const el = document.createElement('div');
+  el.className = 'banner';
+  el.innerHTML = `<div class="ico">T</div><div><small>TripTrack · now</small><b>${n.title}</b>${n.message}</div>`;
+  push.prepend(el);
+  while (push.children.length > 2) push.lastElementChild.remove();
+  setTimeout(() => el.remove(), 6500);
+  renderBell();
+}
+
+/* ---------- Cadence (mirrors schedule.py) ---------- */
+function renderNext() {
+  const h = Number(document.getElementById('tte').value);
+  let text;
+  if (!S.hasStatus) text = 'No status row yet. The next scheduler run (every 10 minutes) polls this flight, then schedules the next check.';
+  else if (S.state === 'in_gate' || S.state === 'canceled') text = 'Tracking finished. <b>next_check_at</b> is empty and the flight is no longer polled.';
+  else {
+    const interval = h < 0 ? '60 min' : h > 24 ? '12 hours' : h >= 6 ? '2 hours' : '20 min';
+    text = `Next provider check in <b>${interval}</b> (about 32 calls over the whole window; one call serves every leg of a flight number).`;
+  }
+  document.getElementById('nextCheck').innerHTML = text;
+}
+
+/* ---------- Views ---------- */
+function endpoint(time, est, code, city, right) {
+  return `<div class="endpoint${right ? ' right' : ''}"><p class="time">${time}</p>${est ? `<p class="est">Est. ${est}</p>` : ''}<p class="code">${code}</p><p class="city">${city}</p></div>`;
+}
+function estimates(s) {
+  const dep = s.hasStatus && s.delayDep >= DELAY_THRESHOLD && s.state !== 'canceled' ? clock(BOOKED.depMin + s.delayDep) : null;
+  const arr = s.hasStatus && s.delayArr >= DELAY_THRESHOLD && s.state !== 'canceled' && !s.diverted ? clock(BOOKED.arrMin + s.delayArr) : null;
+  return { dep, arr };
+}
+function statusLines(s, side) {
+  if (!s.hasStatus) return '';
+  const parts = side === 'dep'
+    ? [s.depTerm && `Terminal ${s.depTerm}`, s.depGate && `Gate ${s.depGate}`]
+    : [s.arrTerm && `Terminal ${s.arrTerm}`, s.arrGate && `Gate ${s.arrGate}`, s.carousel && `Carousel ${s.carousel}`];
+  const text = parts.filter(Boolean).join(' · ');
+  const diverted = side === 'arr' && s.diverted ? `<div class="stop-status err">Diverted to ${s.diverted}</div>` : '';
+  return (text ? `<div class="stop-status">${text}</div>` : '') + diverted;
+}
+
+function directCard() {
+  const view = describe(S);
+  const est = estimates(S);
+  const open = expanded.direct;
+  return `<li><div class="fc" id="card-direct" data-testid="flight-card">
+    <div class="fc-head"><span class="logo">BA</span>
+      <div><h3>${BOOKED.code}</h3><p class="sub">Economy</p></div>
+      <button class="menu" aria-label="Flight options">${icon('dots', 18)}</button></div>
+    <div class="route">
+      ${endpoint(clock(BOOKED.depMin), est.dep, BOOKED.dep, BOOKED.depCity)}
+      <div class="mid"><span>${dur(BOOKED.arrMin - BOOKED.depMin)}</span>
+        <div class="line"><i></i><i></i></div>Direct</div>
+      ${endpoint(clock(BOOKED.arrMin), est.arr, BOOKED.arr, BOOKED.arrCity, true)}
+    </div>
+    <div class="meta">
+      ${chip(view)}
+      <span class="plain">${icon('luggage')}1 cabin bag included</span>
+      <span class="expense-chip">${icon('receipt', 16)}£182.00</span>
+      <a href="#">Book flight ${icon('link', 13)}</a>
+    </div>
+    <div><button class="toggle" data-toggle="direct" aria-expanded="${open}">${open ? 'Hide' : 'Show'} flight details ${icon('chevron')}</button></div>
+    ${open ? directDetails() : ''}
+  </div></li>`;
+}
+function directDetails() {
+  const est = estimates(S);
+  return `<div class="details"><p class="hint">Times are local to each airport.</p>
+    <div class="rail">
+      <div class="stop"><span class="t">${clock(BOOKED.depMin)}${est.dep ? `<span class="est">Est. ${est.dep}</span>` : ''}</span><p class="p"><b>${BOOKED.dep}</b> <span>${BOOKED.depName}, ${BOOKED.depCity}</span></p>${statusLines(S, 'dep')}</div>
+      <div class="hop"><span class="inl">${icon('plane')}${BOOKED.code}</span><span class="inl">${icon('clock')}2h 35m</span></div>
+      <div class="stop"><span class="t">${clock(BOOKED.arrMin)}${est.arr ? `<span class="est">Est. ${est.arr}</span>` : ''}</span><p class="p"><b>${BOOKED.arr}</b> <span>${BOOKED.arrName}, ${BOOKED.arrCity}</span></p>${statusLines(S, 'arr')}</div>
+    </div></div>`;
+}
+
+function legView(kind) {
+  if (kind === 'ontime') return { label: 'On time', tone: 'neutral' };
+  if (kind === 'delay') return { label: 'Delayed 25m', tone: 'warning' };
+  return { label: 'Cancelled', tone: 'error' };
+}
+const rank = { error: 3, warning: 2, neutral: 1, success: 0 };
+function connectionCard() {
+  const v1 = legView(conn.leg1), v2 = legView(conn.leg2);
+  const worst = rank[v2.tone] > rank[v1.tone] ? v2 : v1;
+  const open = expanded.conn;
+  const est2 = '';
+  return `<li><div class="fc" id="card-conn" data-testid="flight-card">
+    <div class="fc-head"><span class="logo">KL</span>
+      <div><h3>KL1000 + KL642</h3><p class="sub">Economy</p></div>
+      <button class="menu" aria-label="Flight options">${icon('dots', 18)}</button></div>
+    <div class="route">
+      ${endpoint(clock(CONN[0].depMin), null, 'LHR', 'London')}
+      <div class="mid"><span>10h 30m</span><div class="line"><i></i><i class="mid-dot"></i><i></i></div>1 stop · AMS</div>
+      ${endpoint(clock(CONN[1].arrMin), null, 'JFK', 'New York', true)}
+    </div>
+    <div class="meta">${chip(worst)}<span class="plain">${icon('luggage')}1 cabin bag included</span></div>
+    <div><button class="toggle" data-toggle="conn" aria-expanded="${open}">${open ? 'Hide' : 'Show'} flight &amp; layover details ${icon('chevron')}</button></div>
+    ${open ? `<div class="details"><p class="hint">Times are local to each airport.</p><div class="rail">
+      <div class="stop"><span class="t">${clock(CONN[0].depMin)}</span><p class="p"><b>LHR</b> <span>${CONN[0].depName}, London</span></p></div>
+      <div class="hop"><span class="inl">${icon('plane')}KL1000</span><span class="inl">${icon('clock')}2h 15m</span>${chip(v1, true)}</div>
+      <div class="stop"><span class="t">${clock(CONN[0].arrMin)}</span><p class="p"><b>AMS</b> <span>${CONN[0].arrName}, Amsterdam</span></p></div>
+      <p class="layover">${icon('clock')}<span><b>1h 15m</b> layover in Amsterdam (AMS)${est2}</span></p>
+      <div class="stop"><span class="t">${clock(CONN[1].depMin)}</span><p class="p"><b>AMS</b> <span>${CONN[1].depName}, Amsterdam</span></p></div>
+      <div class="hop"><span class="inl">${icon('plane')}KL642</span><span class="inl">${icon('clock')}8h 00m</span>${chip(v2, true)}</div>
+      <div class="stop"><span class="t">${clock(CONN[1].arrMin)}</span><p class="p"><b>JFK</b> <span>${CONN[1].arrName}, New York</span></p></div>
+    </div></div>` : ''}
+  </div></li>`;
+}
+
+function flightsTab() {
+  return `<ul class="card flights" aria-label="Saved flights">${directCard()}${connectionCard()}</ul>
+    <p class="footnote">Flight status is provided by OAG and is informational. Check with your airline.</p>
+    <p class="note" style="margin-top:14px">Connection card: the header shows the worst leg. Try the legs here →
+      <select id="leg1" aria-label="Leg 1 status" style="width:auto;padding:3px 8px;border-radius:6px;border:1px solid var(--color-surface-border);background:var(--color-surface);color:var(--color-text-primary)">
+        <option value="ontime">KL1000 on time</option><option value="delay" ${conn.leg1 === 'delay' ? 'selected' : ''}>KL1000 delayed 25m</option></select>
+      <select id="leg2" aria-label="Leg 2 status" style="width:auto;padding:3px 8px;border-radius:6px;border:1px solid var(--color-surface-border);background:var(--color-surface);color:var(--color-text-primary)">
+        <option value="ontime">KL642 on time</option><option value="delay" ${conn.leg2 === 'delay' ? 'selected' : ''}>KL642 delayed 25m</option><option value="cancel" ${conn.leg2 === 'cancel' ? 'selected' : ''}>KL642 cancelled</option></select></p>`;
+}
+
+function dayCard() {
+  const view = describe(S);
+  return `<details class="card daycard" open><summary>Sat 1 Aug <span>Day 1 · 3 items</span></summary><div class="body">
+    <ul class="dayflights" aria-label="Flights"><li class="dayflight">${icon('plane')}<b>${BOOKED.code} ${BOOKED.dep} → ${BOOKED.arr}</b><span class="sec">departs ${clock(BOOKED.depMin)}</span>${chip(view, true)}</li></ul>
+    <div class="ev"><time>13:00</time><span>Check in at Casa do Príncipe</span></div>
+    <div class="ev"><time>19:30</time><span>Dinner at Taberna da Rua das Flores</span></div></div></details>`;
+}
+
+function calendar() {
+  const view = describe(S);
+  const start = 6, end = 14, rows = end - start;
+  const pct = m => ((m / 60 - start) / rows) * 100;
+  const top = pct(BOOKED.depMin), height = pct(BOOKED.arrMin) - top;
+  const est = estimates(S);
+  let ghost = '';
+  if (est.dep || est.arr) {
+    const gTop = pct(BOOKED.depMin + S.delayDep), gH = pct(BOOKED.arrMin + S.delayArr) - gTop;
+    ghost = `<div class="est-ghost" style="top:${gTop}%;height:${gH}%"></div>`;
+  }
+  let hours = '', lines = '';
+  for (let h = start; h < end; h++) { hours += `<div>${pad(h)}:00</div>`; lines += `<div class="gridline" style="top:${((h - start) / rows) * 100}%"></div>`; }
+  return `<div class="cal" aria-label="Calendar, Saturday 1 August"><div class="hours">${hours}</div>
+    <div class="col">${lines}${ghost}
+      <div class="block" style="top:${top}%;height:${height}%"><span>${BOOKED.code} ${BOOKED.dep} → ${BOOKED.arr}</span><small>${clock(BOOKED.depMin)} – ${clock(BOOKED.arrMin)}</small>${chip(view, true)}</div></div></div>
+    <p class="note" style="margin-top:8px">The block stays at the booked time, and only the chip changes. The dashed outline is shown here only to picture the estimate. It is not in the build.</p>`;
+}
+
+function gallery() {
+  const items = [
+    ['On time', 'scheduled, delay under 15 min'], ['Delayed 40m', 'scheduled, delay 15 min or more'],
+    ['Left gate', 'out_gate, on time'], ['In air · 40m late', 'in_air, arrival delay 15 min or more'],
+    ['Landed', 'landed'], ['Arrived', 'in_gate'], ['Cancelled', 'canceled'], ['Diverted', 'diversion airport set']];
+  const tone = { 'On time': 'neutral', 'Left gate': 'neutral', 'Delayed 40m': 'warning', 'In air · 40m late': 'warning', Landed: 'success', Arrived: 'success', Cancelled: 'error', Diverted: 'error' };
+  return `<div class="gallery">${items.map(([l, d]) => `<div class="tile">${chip({ label: l, tone: tone[l] })}<small>${d}</small></div>`).join('')}</div>`;
+}
+
+function renderBell() {
+  const bell = document.getElementById('bell');
+  bell.innerHTML = `${icon('bell', 20)}${unread ? `<span class="badge">${unread}</span>` : ''}`;
+  const panel = document.getElementById('notifPanel');
+  panel.innerHTML = `<header>Notifications <button id="markRead">Mark all read</button></header>` +
+    (notifications.length
+      ? `<ul>${notifications.map(n => `<li class="${n.unread ? 'unread' : ''}"><i class="dot"></i><div><b>${n.title}</b><span>${n.message}</span><small>${n.at}</small></div></li>`).join('')}</ul>`
+      : `<p class="empty">Nothing yet. Send an update from the controls.</p>`);
+}
+function renderLog() {
+  const el = document.getElementById('log');
+  el.innerHTML = logEntries.length
+    ? logEntries.map(e => `<li class="${e.fired ? 'fired' : ''}"><b>${e.title}</b><small>${e.detail}</small></li>`).join('')
+    : '<li><small>Nothing sent yet. Press a button above.</small></li>';
+}
+
+function render(flash = false) {
+  document.getElementById('content').innerHTML =
+    `<p class="section-label">Flights tab</p>${flightsTab()}
+     <p class="section-label">Trip day card</p>${dayCard()}
+     <p class="section-label">Trip calendar, week view</p>${calendar()}
+     <p class="section-label">Every chip state</p>${gallery()}`;
+  renderNext();
+  if (flash) {
+    const card = document.getElementById('card-direct');
+    card.classList.add('flash');
+    setTimeout(() => card.classList.remove('flash'), 1100);
+  }
+}
+
+/* ---------- Wiring ---------- */
+document.addEventListener('click', e => {
+  const act = e.target.closest('[data-act]');
+  if (act) {
+    const key = act.dataset.act;
+    if (key === 'reset') { S = fresh(); notifications = []; unread = 0; logEntries = []; renderBell(); renderLog(); render(); return; }
+    if (key === 'noStatus') { S = fresh(); S.hasStatus = false; pushLog('Not polled yet', 'No flight_statuses row. The card looks exactly as it does today.', false); render(); return; }
+    apply(key); return;
+  }
+  const tog = e.target.closest('[data-toggle]');
+  if (tog) { expanded[tog.dataset.toggle] = !expanded[tog.dataset.toggle]; render(); return; }
+  const vp = e.target.closest('[data-viewport]');
+  if (vp) {
+    document.getElementById('stageInner').className = 'stage-inner ' + vp.dataset.viewport;
+    document.getElementById('app').classList.toggle('mobile', vp.dataset.viewport === 'mobile');
+    document.querySelectorAll('[data-viewport]').forEach(b => b.setAttribute('aria-pressed', String(b === vp)));
+    return;
+  }
+  if (e.target.closest('#bell')) {
+    const panel = document.getElementById('notifPanel');
+    panel.hidden = !panel.hidden;
+    document.getElementById('bell').setAttribute('aria-expanded', String(!panel.hidden));
+    return;
+  }
+  if (e.target.closest('#markRead')) {
+    notifications.forEach(n => { n.unread = false; }); unread = 0; renderBell(); return;
+  }
+});
+document.addEventListener('change', e => {
+  if (e.target.id === 'tte') renderNext();
+  if (e.target.id === 'leg1') { conn.leg1 = e.target.value; render(); }
+  if (e.target.id === 'leg2') { conn.leg2 = e.target.value; render(); }
+});
+
+/* A theme change replaces the class list, so keep .dark and the theme class together. */
+document.getElementById('theme').addEventListener('change', e => {
+  const app = document.getElementById('app');
+  const mobile = document.getElementById('stageInner').classList.contains('mobile');
+  app.className = 'app' + (e.target.value ? ' ' + e.target.value : '') + (mobile ? ' mobile' : '');
+});
+
+renderBell(); renderLog(); render();
+</script>
+</body>
+</html>
