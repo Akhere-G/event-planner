@@ -101,6 +101,12 @@ docker compose up --build
 
 For development without Docker, the backend is in `event-planner-app-backend/` (`init_setup.sh` creates a virtualenv and installs the requirements) and the frontend is in `event-planner-app-frontend/` (`npm install`, then `npm run dev`). `event-planner-app-backend/.env.example` lists the Google Calendar and Unsplash settings. `marketing/` is a separate Next.js site with destination guides and articles.
 
+Install the git hooks once per clone. They scan staged files for secrets, lint and format-check them, block dumps and SQL files, and check commit messages:
+
+```bash
+brew install lefthook gitleaks ruff && lefthook install
+```
+
 ## Known limitations
 
 * Some leftover MySQL-era code remains from before the database moved to PostgreSQL.

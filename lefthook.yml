@@ -1,0 +1,33 @@
+glob_matcher: doublestar
+
+pre-commit:
+  parallel: true
+  jobs:
+    - name: gitleaks
+      run: gitleaks git --pre-commit --staged --redact --no-banner
+
+    - name: block dumps and backups
+      glob: "**/*.{dump,sql,bak}"
+      run: |
+        echo "Database dumps, SQL files and backups stay out of git:" {staged_files}
+        exit 1
+
+    - name: ruff
+      root: event-planner-app-backend/
+      glob: "event-planner-app-backend/**/*.py"
+      run: ruff check --force-exclude {staged_files} && ruff format --check --force-exclude {staged_files}
+
+    - name: eslint frontend
+      root: event-planner-app-frontend/
+      glob: "event-planner-app-frontend/**/*.{ts,tsx,js,jsx}"
+      run: node_modules/.bin/eslint --no-warn-ignored {staged_files}
+
+    - name: eslint marketing
+      root: marketing/
+      glob: "marketing/**/*.{ts,tsx,js,jsx,mjs}"
+      run: node_modules/.bin/eslint --no-warn-ignored {staged_files}
+
+commit-msg:
+  jobs:
+    - name: conventional commit without attribution
+      run: sh .lefthook/commit-msg/check-message.sh {1}
