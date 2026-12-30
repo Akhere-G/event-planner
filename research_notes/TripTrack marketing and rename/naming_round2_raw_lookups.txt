@@ -1,0 +1,710 @@
+# Round 2 raw domain lookups, 23-Dec-2026 (UK time ~12:55-13:19)
+# .co.uk/.uk: Nominet WHOIS (whois -h whois.nic.uk); .com: Verisign WHOIS (whois -h whois.verisign-grs.com); .app: Google Registry RDAP https://pubapi.registry.google/rdap/domain/<name>.app (404 = not registered)
+# Format for .co.uk rows: name | status | registrar (TAKEN) or Nominet 'No match' line + lookup timestamp (FREE) | registration date (TAKEN)
+
+## .co.uk batch 1 (201 names: coined, foreign roots, real words)
+abreast.co.uk | TAKEN | Stenning Limited t/a Client Domain Management [Tag = DOF] | Registered on: 28-May-2024
+afield.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 18-Jul-2015
+agreo.co.uk | FREE | No match for "agreo.co.uk". | WHOIS lookup made at 12:55:19 23-Dec-2026
+ahoy.co.uk | TAKEN | 123-Reg Limited t/a 123-reg [Tag = 123-REG] | Registered on: 21-Mar-2005
+allgo.co.uk | TAKEN | Mark Adams t/a 3DWeb.co.uk [Tag = 3DWEB] | Registered on: 20-Feb-2024
+allihop.co.uk | FREE | No match for "allihop.co.uk". | WHOIS lookup made at 12:55:24 23-Dec-2026
+allin.co.uk | TAKEN | 123-Reg Limited t/a 123-reg [Tag = 123-REG] | Registered on: 13-Mar-2009
+allong.co.uk | FREE | No match for "allong.co.uk". | WHOIS lookup made at 12:55:28 23-Dec-2026
+armada.co.uk | TAKEN | SWBROADBAND Ltd t/a cloudabove [Tag = CLOUDABOVE] | Registered on: 18-Jun-2009
+assent.co.uk | TAKEN | Stenning Limited t/a Client Domain Management [Tag = DOF] | Registered on: 27-Mar-2024
+aweigh.co.uk | TAKEN | Easy Internet Solutions Ltd t/a NetNerd [Tag = EASY-INTERNET] | Registered on: 06-Aug-2018
+ayeo.co.uk | TAKEN | Team Blue Internet Services UK Limited t/a Team Blue Internet Services Limited t/a names.co.uk [Tag = NAMESCO] | Registered on: 15-Dec-2005
+ayevo.co.uk | FREE | No match for "ayevo.co.uk". | WHOIS lookup made at 12:55:36 23-Dec-2026
+aylo.co.uk | TAKEN | Register.com Inc t/a Network Solutions [Tag = NSI-US] | Registered on: 27-Jan-2015
+ayoo.co.uk | TAKEN | Hans Lempka [Tag = ALPHADOMAINS] | Registered on: 21-Nov-2024
+balade.co.uk | FREE | No match for "balade.co.uk". | WHOIS lookup made at 12:55:41 23-Dec-2026
+bande.co.uk | TAKEN | Mark Adams t/a 3DWeb.co.uk [Tag = 3DWEB] | Registered on: 03-Mar-2012
+bearing.co.uk | TAKEN | Alan Drury [Tag = SIGNS] | Registered on: 01-Apr-1997
+becket.co.uk | TAKEN | RegistryGate GmbH [Tag = REGISTRYGATE-DE] | Registered on: 01-Oct-1999
+beraber.co.uk | FREE | No match for "beraber.co.uk". | WHOIS lookup made at 12:55:47 23-Dec-2026
+bevy.co.uk | TAKEN | Sam Charles [Tag = CHARLES] | Registered on: 23-Sep-1999
+bimble.co.uk | TAKEN | Ionos SE [Tag = 1AND1] | Registered on: 16-Jan-2013
+bora.co.uk | TAKEN | Stenning Limited t/a Client Domain Management [Tag = DOF] | Registered on: 19-Feb-2005
+bosun.co.uk | TAKEN | Ionos SE [Tag = 1AND1] | Registered on: 17-Jul-1999
+bowline.co.uk | TAKEN | 123-Reg Limited t/a 123-reg [Tag = 123-REG] | Registered on: 15-Nov-1999
+brigata.co.uk | FREE | No match for "brigata.co.uk". | WHOIS lookup made at 12:55:57 23-Dec-2026
+buddo.co.uk | TAKEN | Abion AB [Tag = ABION] | Registered on: 16-Nov-2025
+cadenza.co.uk | TAKEN | 123-Reg Limited t/a 123-reg [Tag = 123-REG] | Registered on: 03-Dec-2004
+cairn.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 21-Dec-2025
+caravan.co.uk | TAKEN | Fastnet International Ltd [Tag = FASTNET] | Registered on: before Aug-1996
+cavalcade.co.uk | TAKEN | 123-Reg Limited t/a 123-reg [Tag = 123-REG] | Registered on: 10-Jan-2012
+chorale.co.uk | TAKEN | 20i Ltd [Tag = STACK] | Registered on: 12-Jan-2000
+cleat.co.uk | TAKEN | Mr C Davies t/a Name Magnet [Tag = NAMEMAGNET] | Registered on: 01-Sep-1999
+coda.co.uk | TAKEN | Ionos SE [Tag = 1AND1] | Registered on: 26-Jun-2024
+cojourn.co.uk | FREE | No match for "cojourn.co.uk". | WHOIS lookup made at 12:56:12 23-Dec-2026
+comap.co.uk | TAKEN | OVH [Tag = OVH-FR] | Registered on: 10-Dec-1999
+comes.co.uk | TAKEN | Stenning Limited t/a Client Domain Management [Tag = DOF] | Registered on: 15-Jan-2016
+comhla.co.uk | TAKEN | Tucows Inc t/a Tucows [Tag = TUCOWS-CA] | Registered on: 17-Sep-2020
+comita.co.uk | FREE | No match for "comita.co.uk". | WHOIS lookup made at 12:56:18 23-Dec-2026
+comitiva.co.uk | FREE | No match for "comitiva.co.uk". | WHOIS lookup made at 12:56:20 23-Dec-2026
+comity.co.uk | TAKEN | Ionos SE [Tag = 1AND1] | Registered on: 12-Oct-2005
+concur.co.uk | TAKEN | CSC Corporate Domains, Inc [Tag = CSC-CORP-DOMAINS] | Registered on: 13-Jan-1999
+conga.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 19-Apr-2004
+conva.co.uk | TAKEN | XNS Registrar B.V. [Tag = XNSREG] | Registered on: 23-Apr-2024
+convoya.co.uk | TAKEN | Namecheap, Inc. [Tag = NAMECHEAP-INC] | Registered on: 19-Jul-2026
+coroute.co.uk | TAKEN | Porkbun LLC [Tag = PORKBUN] | Registered on: 07-Oct-2026
+coterie.co.uk | TAKEN | Easily Limited t/a easily.co.uk [Tag = WEBCONSULTANCY] | Registered on: 28-Feb-1997
+covia.co.uk | TAKEN | Porkbun LLC [Tag = PORKBUN] | Registered on: 10-Sep-2026
+covoy.co.uk | FREE | No match for "covoy.co.uk". | WHOIS lookup made at 12:56:35 23-Dec-2026
+covoya.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 08-Sep-2022
+deffo.co.uk | TAKEN | Tucows Inc t/a Tucows [Tag = TUCOWS-CA] | Registered on: 19-Jan-2024
+defo.co.uk | TAKEN | 123-Reg Limited t/a 123-reg [Tag = 123-REG] | Registered on: 05-Sep-2007
+ditto.co.uk | TAKEN | Darren Cunningham [Tag = CUNNINGHAM] | Registered on: 02-Jan-2017
+duetto.co.uk | TAKEN | Stenning Limited t/a Client Domain Management [Tag = DOF] | Registered on: 24-Aug-2025
+echelon.co.uk | TAKEN | GCI Network Solutions Ltd t/a Nasstar [Tag = ECLIPSE] | Registered on: before Aug-1996
+ensem.co.uk | FREE | No match for "ensem.co.uk". | WHOIS lookup made at 12:56:46 23-Dec-2026
+ensemo.co.uk | FREE | No match for "ensemo.co.uk". | WHOIS lookup made at 12:56:48 23-Dec-2026
+entourage.co.uk | TAKEN | Simon Fox [Tag = FAIRY] | Registered on: 08-Apr-2002
+everyo.co.uk | FREE | No match for "everyo.co.uk". | WHOIS lookup made at 12:56:51 23-Dec-2026
+fareo.co.uk | TAKEN | Ionos SE [Tag = 1AND1] | Registered on: 23-Oct-2026
+faring.co.uk | TAKEN | eRank Ltd t/a eRank [Tag = ERANK] | Registered on: 04-Mar-2006
+fathom.co.uk | TAKEN | Team Blue Internet Services UK Limited t/a Team Blue Internet Services Limited t/a names.co.uk [Tag = NAMESCO] | Registered on: 12-May-1997
+foray.co.uk | TAKEN | Stenning Limited t/a Client Domain Management [Tag = DOF] | Registered on: 02-Jun-2020
+gathr.co.uk | TAKEN | Tucows Inc t/a Tucows [Tag = TUCOWS-CA] | Registered on: 20-Mar-2020
+gita.co.uk | TAKEN | Sitefinders Net Limited [Tag = SITEFINDERS] | Registered on: 17-Nov-2003
+godwit.co.uk | TAKEN | Namecheap, Inc. t/a Spaceship [Tag = SPACESHIP] | Registered on: 14-Mar-2025
+groop.co.uk | TAKEN | Ionos SE [Tag = 1AND1] | Registered on: 25-Mar-2014
+grupa.co.uk | FREE | No match for "grupa.co.uk". | WHOIS lookup made at 12:57:06 23-Dec-2026
+halyard.co.uk | TAKEN | 20i Ltd [Tag = STACK] | Registered on: 08-Oct-1997
+haya.co.uk | TAKEN | Ionos SE [Tag = 1AND1] | Registered on: 31-Jul-2010
+hodos.co.uk | TAKEN | Garth Piesse [Tag = COHERENT-NZ] | Registered on: 22-Nov-2015
+huddl.co.uk | TAKEN | Hans Lempka [Tag = ALPHADOMAINS] | Registered on: 03-Nov-2026
+imin.co.uk | TAKEN | Jim McIlroy t/a ECONIC [Tag = MCILROY] | Registered on: 01-Jul-2006
+insieme.co.uk | TAKEN | WebMate Internet Service Limited t/a WebMate [Tag = WEBMATE] | Registered on: 22-Jul-2010
+issho.co.uk | TAKEN | Chris Conwell t/a Zycon Domains [Tag = ZYCON] | Registered on: 07-Aug-2025
+iter.co.uk | TAKEN | Garth Piesse [Tag = COHERENT-NZ] | Registered on: 14-Aug-2026
+itera.co.uk | TAKEN | One.com A/S [Tag = TJNF-DK] | Registered on: 19-Aug-2013
+itero.co.uk | TAKEN | Stenning Limited t/a Client Domain Management [Tag = DOF] | Registered on: 14-Jun-2026
+iterra.co.uk | TAKEN | Krystal Hosting Ltd [Tag = KRYSTAL] | Registered on: 22-May-2026
+itiner.co.uk | FREE | No match for "itiner.co.uk". | WHOIS lookup made at 12:57:25 23-Dec-2026
+junket.co.uk | TAKEN | Behrendt Professional Corporation t/a Amazing Domains [Tag = BPC-CA] | Registered on: 05-Oct-1999
+juntas.co.uk | FREE | No match for "juntas.co.uk". | WHOIS lookup made at 12:57:29 23-Dec-2026
+kafila.co.uk | FREE | No match for "kafila.co.uk". | WHOIS lookup made at 12:57:30 23-Dec-2026
+karavan.co.uk | TAKEN | Heart Internet Limited t/a Heart Internet [Tag = EXTEND] | Registered on: 19-Jan-2000
+kinsy.co.uk | TAKEN | 123-Reg Limited t/a 123-reg [Tag = 123-REG] | Registered on: 20-May-2008
+kith.co.uk | TAKEN | Stenning Limited t/a Client Domain Management [Tag = DOF] | Registered on: 18-Oct-2021
+koina.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 10-Dec-2025
+koino.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 16-Dec-2025
+komo.co.uk | TAKEN | Jeff Smith [Tag = JSMITH] | Registered on: 29-Mar-2025
+kova.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 24-Nov-2003
+kovo.co.uk | TAKEN | Garth Piesse [Tag = COHERENT-NZ] | Registered on: 19-Jul-2018
+kumi.co.uk | TAKEN | Mark Adams t/a 3DWeb.co.uk [Tag = 3DWEB] | Registered on: 07-Jun-2010
+kumio.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 01-Jul-2026
+lodestar.co.uk | TAKEN | Cloudflare, Inc. [Tag = CLOUDFLARE] | Registered on: 05-Sep-2006
+mappd.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 12-May-2026
+matey.co.uk | TAKEN | Behrendt Professional Corporation t/a Amazing Domains [Tag = BPC-CA] | Registered on: 21-Oct-2015
+mazi.co.uk | TAKEN | Team Blue Internet Services UK Limited t/a Team Blue Internet Services Limited t/a LCN [Tag = LCN] | Registered on: 12-Apr-2012
+merryo.co.uk | FREE | No match for "merryo.co.uk". | WHOIS lookup made at 12:57:55 23-Dec-2026
+minna.co.uk | TAKEN | Easyspace Ltd [Tag = EASYSPACE] | Registered on: 13-Mar-2006
+mooch.co.uk | TAKEN | Cloudflare, Inc. [Tag = CLOUDFLARE] | Registered on: 12-Dec-2013
+mosey.co.uk | TAKEN | Christopher Clark [Tag = CCLARK] | Registered on: 27-Jan-2004
+mucka.co.uk | TAKEN | 123-Reg Limited t/a 123-reg [Tag = 123-REG] | Registered on: 22-Aug-2013
+nakama.co.uk | TAKEN | Garth Piesse [Tag = COHERENT-NZ] | Registered on: 20-Feb-2019
+nodda.co.uk | FREE | No match for "nodda.co.uk". | WHOIS lookup made at 12:58:05 23-Dec-2026
+noddle.co.uk | TAKEN | Markmonitor Inc. [Tag = MARKMONITOR] | Registered on: 09-Aug-2004
+noddo.co.uk | FREE | No match for "noddo.co.uk". | WHOIS lookup made at 12:58:08 23-Dec-2026
+nodli.co.uk | TAKEN | Freeola Limited t/a Freeola and Get Dotted [Tag = FREEOLA] | Registered on: 10-Mar-2026
+nodo.co.uk | TAKEN | Chris Conwell t/a Zycon Domains [Tag = ERWOOD] | Registered on: 23-Mar-2010
+nodsy.co.uk | FREE | No match for "nodsy.co.uk". | WHOIS lookup made at 12:58:13 23-Dec-2026
+odyo.co.uk | TAKEN | Key-Systems GmbH [Tag = KEY-SYSTEMS-DE] | Registered on: 26-Nov-2018
+omada.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 30-Dec-2003
+omnibo.co.uk | FREE | No match for "omnibo.co.uk". | WHOIS lookup made at 12:58:17 23-Dec-2026
+ondo.co.uk | TAKEN | Jonathan Gregory t/a isurveyor.com [Tag = ISURVEYOR] | Registered on: 20-Sep-2023
+pallo.co.uk | TAKEN | Heart Internet Limited t/a Heart Internet [Tag = HEARTINTERNET] | Registered on: 31-Oct-2015
+pally.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 12-Jan-2017
+pamoja.co.uk | TAKEN | 123-Reg Limited t/a 123-reg [Tag = 123-REG] | Registered on: 07-Mar-2014
+parea.co.uk | TAKEN | Garth Piesse [Tag = COHERENT-NZ] | Registered on: 13-Aug-2026
+partiu.co.uk | FREE | No match for "partiu.co.uk". | WHOIS lookup made at 12:58:27 23-Dec-2026
+paseo.co.uk | TAKEN | Toyota (GB) Plc [Tag = TOYOTA] | Registered on: 04-Nov-1997
+pennant.co.uk | TAKEN | Namecheap, Inc. [Tag = NAMECHEAP-INC] | Registered on: 19-May-1998
+pinnd.co.uk | TAKEN | 123-Reg Limited t/a 123-reg [Tag = 123-REG] | Registered on: 22-Jun-2021
+plotr.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 12-Apr-2012
+plover.co.uk | TAKEN | Miss Ann-marie Morgan [Tag = MORGANWEB] | Registered on: 02-Aug-2014
+pootle.co.uk | TAKEN | Tucows Inc t/a Tucows [Tag = TUCOWS-CA] | Registered on: 28-Jan-2024
+qafila.co.uk | FREE | No match for "qafila.co.uk". | WHOIS lookup made at 12:58:38 23-Dec-2026
+quorum.co.uk | TAKEN | Easyspace Ltd [Tag = EASYSPACE] | Registered on: before Aug-1996
+rafiq.co.uk | TAKEN | Servitor Ltd [Tag = SERVITOR] | Registered on: 12-Mar-2006
+refrain.co.uk | TAKEN | Existent Ltd [Tag = EXISTENT] | Registered on: 08-Apr-2006
+regatta.co.uk | TAKEN | Nom-IQ Limited t/a Com Laude [Tag = NOMIQ] | Registered on: before Aug-1996
+resa.co.uk | TAKEN | Garth Piesse [Tag = COHERENT-NZ] | Registered on: 30-Jul-2010
+retinue.co.uk | TAKEN | Ionos SE [Tag = 1AND1] | Registered on: 24-Feb-2000
+rhumb.co.uk | TAKEN | Squarespace Domains LLC t/a SQUARESPACE DOMAINS [Tag = SQUARESPACE] | Registered on: 12-Oct-2025
+rihla.co.uk | TAKEN | 123-Reg Limited t/a 123-reg [Tag = 123-REG] | Registered on: 09-Jun-2022
+routa.co.uk | TAKEN | Garth Piesse [Tag = COHERENT-NZ] | Registered on: 09-Apr-2026
+routly.co.uk | TAKEN | UK-2 Limited t/a UK2 [Tag = UK2NET] | Registered on: 07-Apr-2000
+routo.co.uk | TAKEN | GCI Network Solutions Ltd t/a Nasstar [Tag = MISTRAL] | Registered on: 16-Oct-2001
+rumbo.co.uk | TAKEN | EuroDNS SA [Tag = EURODNS] | Registered on: 28-Aug-2000
+saath.co.uk | TAKEN | Realtime Register BV [Tag = YOURSRS-NL] | Registered on: 05-Aug-2024
+safar.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 04-Oct-2021
+sallie.co.uk | TAKEN | XNS Registrar B.V. [Tag = XNSREG] | Registered on: 04-Jan-2025
+sally.co.uk | TAKEN | Stenning Limited t/a Client Domain Management [Tag = DOF] | Registered on: 19-Jan-2022
+saman.co.uk | TAKEN | 123-Reg Limited t/a 123-reg [Tag = 123-REG] | Registered on: 14-Nov-1999
+samen.co.uk | TAKEN | Islam Hegazy [Tag = HEGAZY] | Registered on: 11-Jun-2025
+sammen.co.uk | TAKEN | Black Nova Designs Limited [Tag = BLACKNOVA] | Registered on: 23-Feb-2021
+sangam.co.uk | TAKEN | Team Blue Internet Services UK Limited t/a Team Blue Internet Services Limited t/a names.co.uk [Tag = NAMESCO] | Registered on: 10-Mar-2003
+sawa.co.uk | TAKEN | Mark Adams t/a 3DWeb.co.uk [Tag = 3DWEB] | Registered on: 17-Feb-2024
+sayso.co.uk | TAKEN | Garth Piesse [Tag = COHERENT-NZ] | Registered on: 10-Sep-2016
+sextant.co.uk | TAKEN | Bee Internet Ltd [Tag = HALLIWELL] | Registered on: 02-Nov-2019
+simul.co.uk | TAKEN | UK-2 Limited t/a UK2 [Tag = UK2NET] | Registered on: 21-Apr-2005
+sodali.co.uk | TAKEN | Easyspace Ltd [Tag = EASYSPACE] | Registered on: 05-Oct-2011
+sortie.co.uk | TAKEN | EPAG Domainservices GmbH [Tag = EPAG-DE] | Registered on: 07-Jan-2000
+spreely.co.uk | TAKEN | Porkbun LLC [Tag = PORKBUN] | Registered on: 20-May-2026
+starling.co.uk | TAKEN | Christopher Clark [Tag = SUCCESSFUL] | Registered on: 22-Mar-2004
+swiftlet.co.uk | TAKEN | Stephen Hall [Tag = SHALL] | Registered on: 06-Jul-2022
+synodia.co.uk | FREE | No match for "synodia.co.uk". | WHOIS lookup made at 12:59:28 23-Dec-2026
+synodo.co.uk | FREE | No match for "synodo.co.uk". | WHOIS lookup made at 12:59:30 23-Dec-2026
+synvoy.co.uk | FREE | No match for "synvoy.co.uk". | WHOIS lookup made at 12:59:31 23-Dec-2026
+tabi.co.uk | TAKEN | UK-2 Limited t/a UK2 [Tag = UK2NET] | Registered on: 11-Dec-2004
+taith.co.uk | TAKEN | 123-Reg Limited t/a 123-reg [Tag = 123-REG] | Registered on: 24-Feb-2009
+tandem.co.uk | TAKEN | Gandi [Tag = GANDI] | Registered on: 10-Jul-2006
+taxidi.co.uk | TAKEN | Ionos SE [Tag = 1AND1] | Registered on: 25-Jan-2013
+tiller.co.uk | TAKEN | Darren Cunningham [Tag = CUNNINGHAM] | Registered on: 05-Aug-2021
+toddle.co.uk | TAKEN | eNom LLC [Tag = ENOM] | Registered on: 14-Dec-2004
+togeth.co.uk | FREE | No match for "togeth.co.uk". | WHOIS lookup made at 12:59:43 23-Dec-2026
+tomo.co.uk | TAKEN | Ionos SE [Tag = 1AND1] | Registered on: before Aug-1996
+tootle.co.uk | TAKEN | damon iddins t/a Nomad Domains [Tag = NOMAD] | Registered on: 12-Apr-2025
+tribo.co.uk | TAKEN | Darren Cunningham [Tag = CUNNINGHAM] | Registered on: 26-Oct-2022
+trig.co.uk | TAKEN | Team Blue Internet Services UK Limited t/a Team Blue Internet Services Limited t/a names.co.uk [Tag = NAMESCO] | Registered on: 18-May-1999
+trigpoint.co.uk | TAKEN | 123-Reg Limited t/a 123-reg [Tag = 123-REG] | Registered on: 04-Sep-1998
+trundle.co.uk | TAKEN | EPAG Domainservices GmbH [Tag = EPAG-DE] | Registered on: 07-Jan-2000
+turas.co.uk | TAKEN | Ionos SE [Tag = 1AND1] | Registered on: 24-Apr-2005
+tutti.co.uk | TAKEN | Gandi [Tag = GANDI] | Registered on: 03-Dec-1999
+tuttio.co.uk | FREE | No match for "tuttio.co.uk". | WHOIS lookup made at 12:59:57 23-Dec-2026
+twende.co.uk | FREE | No match for "twende.co.uk". | WHOIS lookup made at 12:59:59 23-Dec-2026
+una.co.uk | TAKEN | Team Blue Internet Services UK Limited t/a Team Blue Internet Services Limited t/a names.co.uk [Tag = NAMESCO] | Registered on: 17-Feb-1999
+unio.co.uk | TAKEN | xilo Ltd [Tag = XILO] | Registered on: 23-Jan-2008
+unisa.co.uk | TAKEN | Stenning Limited t/a Client Domain Management [Tag = DOF] | Registered on: 02-Jul-2021
+unito.co.uk | TAKEN | Jonathan Gregory t/a isurveyor.com [Tag = ISURVEYOR] | Registered on: 05-Jul-2018
+univoy.co.uk | FREE | No match for "univoy.co.uk". | WHOIS lookup made at 13:00:07 23-Dec-2026
+vamo.co.uk | TAKEN | Tool Domains EOOD [Tag = TOOLDOMAINS] | Registered on: 10-Jan-2023
+vayo.co.uk | TAKEN | Jahno Andris [Tag = JAHNAND] | Registered on: 09-Aug-2026
+viaja.co.uk | TAKEN | Realtime Register BV t/a Axidomains [Tag = AXIDOMAINS] | Registered on: 27-Mar-2026
+viator.co.uk | TAKEN | CSC Corporate Domains, Inc [Tag = CSC-CORP-DOMAINS] | Registered on: 04-Oct-2004
+volery.co.uk | FREE | No match for "volery.co.uk". | WHOIS lookup made at 13:00:15 23-Dec-2026
+votely.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 07-May-2024
+votey.co.uk | FREE | No match for "votey.co.uk". | WHOIS lookup made at 13:00:19 23-Dec-2026
+voyo.co.uk | TAKEN | Garth Piesse [Tag = COHERENT-NZ] | Registered on: 23-Oct-2016
+waggle.co.uk | TAKEN | Stenning Limited t/a Client Domain Management [Tag = DOF] | Registered on: 28-Mar-2004
+wagglo.co.uk | FREE | No match for "wagglo.co.uk". | WHOIS lookup made at 13:00:23 23-Dec-2026
+wend.co.uk | TAKEN | eRank Ltd t/a eRank [Tag = ERANK] | Registered on: 22-Sep-2003
+wendly.co.uk | TAKEN | Tucows Inc t/a Tucows [Tag = TUCOWS-CA] | Registered on: 19-Aug-2024
+wendo.co.uk | TAKEN | Garth Piesse [Tag = COHERENT-NZ] | Registered on: 02-Sep-2026
+wilco.co.uk | TAKEN | Stenning Limited t/a Client Domain Management [Tag = DOF] | Registered on: 03-Jun-2024
+yalla.co.uk | TAKEN | Garth Piesse [Tag = COHERENT-NZ] | Registered on: 21-Dec-2015
+yea.co.uk | TAKEN | Alan Drury [Tag = SIGNS] | Registered on: 16-May-2004
+yeas.co.uk | TAKEN | Abion AB [Tag = ABION] | Registered on: 17-Sep-2025
+yeppa.co.uk | TAKEN | Ionos SE [Tag = 1AND1] | Registered on: 28-Nov-2024
+ymlaen.co.uk | TAKEN | eNom LLC [Tag = ENOM] | Registered on: 21-Apr-2023
+yolda.co.uk | TAKEN | Gandi [Tag = GANDI] | Registered on: 26-Oct-2021
+zusa.co.uk | FREE | No match for "zusa.co.uk". | WHOIS lookup made at 13:00:41 23-Dec-2026
+zusam.co.uk | FREE | No match for "zusam.co.uk". | WHOIS lookup made at 13:00:43 23-Dec-2026
+
+## .co.uk batch 2
+accordi.co.uk | FREE | No match for "accordi.co.uk". | WHOIS lookup made at 13:01:35 23-Dec-2026
+accordia.co.uk | TAKEN | Mark Adams t/a 3DWeb.co.uk [Tag = 3DWEB] | Registered on: 19-Apr-2010
+amiko.co.uk | TAKEN | 123-Reg Limited t/a 123-reg [Tag = 123-REG] | Registered on: 07-Aug-2012
+amityo.co.uk | FREE | No match for "amityo.co.uk". | WHOIS lookup made at 13:01:40 23-Dec-2026
+andamo.co.uk | FREE | No match for "andamo.co.uk". | WHOIS lookup made at 13:01:41 23-Dec-2026
+andanza.co.uk | TAKEN | Team Blue Internet Services UK Limited t/a Team Blue Internet Services Limited t/a names.co.uk [Tag = NAMESCO] | Registered on: 17-Aug-2020
+armonia.co.uk | TAKEN | Fasthosts Internet Ltd [Tag = LIVEDOMAINS] | Registered on: 13-Jul-2000
+ayelo.co.uk | FREE | No match for "ayelo.co.uk". | WHOIS lookup made at 13:01:46 23-Dec-2026
+ayeva.co.uk | FREE | No match for "ayeva.co.uk". | WHOIS lookup made at 13:01:48 23-Dec-2026
+ayora.co.uk | TAKEN | Tucows Inc t/a Tucows [Tag = TUCOWS-CA] | Registered on: 06-Aug-2026
+aywa.co.uk | TAKEN | Team Blue Internet Services UK Limited t/a Team Blue Internet Services Limited t/a LCN [Tag = LCN] | Registered on: 10-Nov-2012
+barkada.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 24-Jun-2022
+beelin.co.uk | TAKEN | eNom LLC [Tag = ENOM] | Registered on: 12-Aug-2018
+bonhomie.co.uk | TAKEN | 123-Reg Limited t/a 123-reg [Tag = 123-REG] | Registered on: 11-Sep-1999
+braw.co.uk | TAKEN | Unlimited Web Hosting UK Ltd [Tag = UNLIMITED] | Registered on: 11-Mar-2000
+cammino.co.uk | TAKEN | Amasci Creative Limited [Tag = AMASCI] | Registered on: 16-Dec-2025
+caravel.co.uk | TAKEN | Hosting Concepts B.V. [Tag = REGISTRAR-EU] | Registered on: 08-Apr-2026
+carta.co.uk | TAKEN | Heart Internet Limited t/a Heart Internet [Tag = EXTEND] | Registered on: 22-Nov-1996
+cofare.co.uk | FREE | No match for "cofare.co.uk". | WHOIS lookup made at 13:02:05 23-Dec-2026
+cogoing.co.uk | FREE | No match for "cogoing.co.uk". | WHOIS lookup made at 13:02:07 23-Dec-2026
+cohop.co.uk | FREE | No match for "cohop.co.uk". | WHOIS lookup made at 13:02:08 23-Dec-2026
+cojaunt.co.uk | FREE | No match for "cojaunt.co.uk". | WHOIS lookup made at 13:02:10 23-Dec-2026
+comove.co.uk | TAKEN | Ayrshire IT Ltd t/a Ayrshire Domains [Tag = AYRDOM] | Registered on: 25-Oct-2017
+compa.co.uk | TAKEN | Fasthosts Internet Ltd [Tag = LIVEDOMAINS] | Registered on: 18-May-2004
+concora.co.uk | FREE | No match for "concora.co.uk". | WHOIS lookup made at 13:02:15 23-Dec-2026
+concordo.co.uk | TAKEN | Namecheap, Inc. [Tag = NAMECHEAP-INC] | Registered on: 11-Aug-2026
+consenso.co.uk | TAKEN | Hosting Concepts B.V. [Tag = REGISTRAR-EU] | Registered on: 05-Jun-2015
+conviva.co.uk | TAKEN | Realtime Register BV [Tag = YOURSRS-NL] | Registered on: 24-Jul-2018
+convivia.co.uk | TAKEN | ICUK Computing Services Ltd [Tag = ICUK] | Registered on: 31-Jan-2003
+convivo.co.uk | FREE | No match for "convivo.co.uk". | WHOIS lookup made at 13:02:23 23-Dec-2026
+coracle.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 07-Jan-2019
+coro.co.uk | TAKEN | Mark Adams t/a 3DWeb.co.uk [Tag = 3DWEB] | Registered on: 19-May-2010
+corus.co.uk | TAKEN | Stenning Limited t/a Client Domain Management [Tag = DOF] | Registered on: 29-Jul-2013
+cosail.co.uk | FREE | No match for "cosail.co.uk". | WHOIS lookup made at 13:02:30 23-Dec-2026
+cotour.co.uk | FREE | No match for "cotour.co.uk". | WHOIS lookup made at 13:02:31 23-Dec-2026
+covista.co.uk | FREE | No match for "covista.co.uk". | WHOIS lookup made at 13:02:33 23-Dec-2026
+cowend.co.uk | FREE | No match for "cowend.co.uk". | WHOIS lookup made at 13:02:34 23-Dec-2026
+dander.co.uk | TAKEN | 123-Reg Limited t/a 123-reg [Tag = 123-REG] | Registered on: 13-Apr-2018
+embarky.co.uk | FREE | No match for "embarky.co.uk". | WHOIS lookup made at 13:02:38 23-Dec-2026
+ensembly.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 21-Mar-2022
+flockr.co.uk | TAKEN | Namecheap, Inc. [Tag = NAMECHEAP-INC] | Registered on: 13-Nov-2007
+flokka.co.uk | FREE | No match for "flokka.co.uk". | WHOIS lookup made at 13:02:42 23-Dec-2026
+getaboard.co.uk | FREE | No match for "getaboard.co.uk". | WHOIS lookup made at 13:02:44 23-Dec-2026
+gither.co.uk | FREE | No match for "gither.co.uk". | WHOIS lookup made at 13:02:46 23-Dec-2026
+hopalong.co.uk | TAKEN | Mark Adams t/a 3DWeb.co.uk [Tag = 3DWEB] | Registered on: 31-Dec-2012
+hopon.co.uk | TAKEN | Garth Piesse [Tag = COHERENT-NZ] | Registered on: 23-Oct-2010
+itinera.co.uk | TAKEN | 123-Reg Limited t/a 123-reg [Tag = 123-REG] | Registered on: 23-Jul-2001
+joinry.co.uk | FREE | No match for "joinry.co.uk". | WHOIS lookup made at 13:02:52 23-Dec-2026
+jornada.co.uk | FREE | No match for "jornada.co.uk". | WHOIS lookup made at 13:02:54 23-Dec-2026
+jovio.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 11-Jul-2025
+kaveri.co.uk | TAKEN | Heart Internet Limited t/a Heart Internet [Tag = HEARTINTERNET] | Registered on: 21-Jun-2018
+kompis.co.uk | TAKEN | 123-Reg Limited t/a 123-reg [Tag = 123-REG] | Registered on: 11-Nov-2006
+koos.co.uk | TAKEN | Hosting Concepts B.V. [Tag = REGISTRAR-EU] | Registered on: 15-Nov-2019
+kumpel.co.uk | FREE | No match for "kumpel.co.uk". | WHOIS lookup made at 13:03:02 23-Dec-2026
+kune.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 12-Feb-2016
+kunevo.co.uk | FREE | No match for "kunevo.co.uk". | WHOIS lookup made at 13:03:05 23-Dec-2026
+kunveno.co.uk | FREE | No match for "kunveno.co.uk". | WHOIS lookup made at 13:03:07 23-Dec-2026
+mappa.co.uk | TAKEN | Garth Piesse [Tag = COHERENT-NZ] | Registered on: 17-Nov-2021
+mappamo.co.uk | FREE | No match for "mappamo.co.uk". | WHOIS lookup made at 13:03:10 23-Dec-2026
+murmo.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 24-May-2023
+murmura.co.uk | TAKEN | Ionos SE [Tag = 1AND1] | Registered on: 06-Nov-2026
+nodara.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 05-May-2026
+nodwell.co.uk | TAKEN | Ionos SE [Tag = 1AND1] | Registered on: 11-Sep-1999
+odosa.co.uk | FREE | No match for "odosa.co.uk". | WHOIS lookup made at 13:03:18 23-Dec-2026
+odova.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 20-Jul-2026
+pamo.co.uk | TAKEN | UK-2 Limited t/a UK2 [Tag = UK2NET] | Registered on: 29-Aug-2000
+papo.co.uk | TAKEN | Garth Piesse [Tag = COHERENT-NZ] | Registered on: 16-Sep-2016
+parela.co.uk | FREE | No match for "parela.co.uk". | WHOIS lookup made at 13:03:25 23-Dec-2026
+pareya.co.uk | FREE | No match for "pareya.co.uk". | WHOIS lookup made at 13:03:26 23-Dec-2026
+peripla.co.uk | FREE | No match for "peripla.co.uk". | WHOIS lookup made at 13:03:28 23-Dec-2026
+periplo.co.uk | FREE | No match for "periplo.co.uk". | WHOIS lookup made at 13:03:30 23-Dec-2026
+pilgra.co.uk | FREE | No match for "pilgra.co.uk". | WHOIS lookup made at 13:03:31 23-Dec-2026
+saysy.co.uk | FREE | No match for "saysy.co.uk". | WHOIS lookup made at 13:03:33 23-Dec-2026
+skeino.co.uk | FREE | No match for "skeino.co.uk". | WHOIS lookup made at 13:03:34 23-Dec-2026
+sonke.co.uk | FREE | No match for "sonke.co.uk". | WHOIS lookup made at 13:03:36 23-Dec-2026
+stravaig.co.uk | TAKEN | Heart Internet Limited t/a Heart Internet [Tag = HEARTINTERNET] | Registered on: 10-Apr-2001
+swarmo.co.uk | FREE | No match for "swarmo.co.uk". | WHOIS lookup made at 13:03:39 23-Dec-2026
+swifto.co.uk | TAKEN | Premkumar Veerabadran t/a sitekart [Tag = PREMKUMARV] | Registered on: 31-Oct-2026
+ternly.co.uk | FREE | No match for "ternly.co.uk". | WHOIS lookup made at 13:03:43 23-Dec-2026
+travesia.co.uk | FREE | No match for "travesia.co.uk". | WHOIS lookup made at 13:03:44 23-Dec-2026
+tribu.co.uk | TAKEN | 123-Reg Limited t/a 123-reg [Tag = 123-REG] | Registered on: 19-Sep-2001
+tuttigo.co.uk | FREE | No match for "tuttigo.co.uk". | WHOIS lookup made at 13:03:47 23-Dec-2026
+tuttly.co.uk | FREE | No match for "tuttly.co.uk". | WHOIS lookup made at 13:03:49 23-Dec-2026
+unago.co.uk | TAKEN | Namecheap, Inc. [Tag = NAMECHEAP-INC] | Registered on: 23-Oct-2025
+unavia.co.uk | FREE | No match for "unavia.co.uk". | WHOIS lookup made at 13:03:52 23-Dec-2026
+unavo.co.uk | FREE | No match for "unavo.co.uk". | WHOIS lookup made at 13:03:54 23-Dec-2026
+unaway.co.uk | FREE | No match for "unaway.co.uk". | WHOIS lookup made at 13:03:55 23-Dec-2026
+unisono.co.uk | TAKEN | XNS Registrar B.V. [Tag = XNSREG] | Registered on: 16-Sep-2018
+usly.co.uk | FREE | No match for "usly.co.uk". | WHOIS lookup made at 13:03:59 23-Dec-2026
+veeform.co.uk | FREE | No match for "veeform.co.uk". | WHOIS lookup made at 13:04:00 23-Dec-2026
+veeline.co.uk | FREE | No match for "veeline.co.uk". | WHOIS lookup made at 13:04:02 23-Dec-2026
+viamo.co.uk | TAKEN | Heart Internet Limited t/a Heart Internet [Tag = HEARTINTERNET] | Registered on: 08-Apr-2016
+viatica.co.uk | FREE | No match for "viatica.co.uk". | WHOIS lookup made at 13:04:05 23-Dec-2026
+viatico.co.uk | FREE | No match for "viatico.co.uk". | WHOIS lookup made at 13:04:07 23-Dec-2026
+viavo.co.uk | TAKEN | UK-2 Limited t/a UK2 [Tag = UK2NET] | Registered on: 23-Jul-2007
+vojo.co.uk | TAKEN | Islam Hegazy [Tag = HEGAZY] | Registered on: 24-Feb-2023
+voyago.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 21-Dec-2023
+voyaj.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 27-May-2025
+waggl.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 06-Nov-2022
+wagla.co.uk | FREE | No match for "wagla.co.uk". | WHOIS lookup made at 13:04:18 23-Dec-2026
+wendful.co.uk | FREE | No match for "wendful.co.uk". | WHOIS lookup made at 13:04:19 23-Dec-2026
+wesay.co.uk | TAKEN | Garth Piesse [Tag = COHERENT-NZ] | Registered on: 12-Dec-2018
+yesmate.co.uk | TAKEN | Krystal Hosting Ltd [Tag = KRYSTAL] | Registered on: 22-Apr-2008
+
+## .co.uk batch 3
+alleyhop.co.uk | FREE | No match for "alleyhop.co.uk". | WHOIS lookup made at 13:05:11 23-Dec-2026
+allezo.co.uk | FREE | No match for "allezo.co.uk". | WHOIS lookup made at 13:05:13 23-Dec-2026
+allfor.co.uk | TAKEN | UK-2 Limited t/a UK2 [Tag = UK2NET] | Registered on: 05-May-2000
+allihoop.co.uk | FREE | No match for "allihoop.co.uk". | WHOIS lookup made at 13:05:16 23-Dec-2026
+allvoy.co.uk | FREE | No match for "allvoy.co.uk". | WHOIS lookup made at 13:05:18 23-Dec-2026
+allyhop.co.uk | FREE | No match for "allyhop.co.uk". | WHOIS lookup made at 13:05:19 23-Dec-2026
+ayevoy.co.uk | FREE | No match for "ayevoy.co.uk". | WHOIS lookup made at 13:05:21 23-Dec-2026
+bandvoy.co.uk | FREE | No match for "bandvoy.co.uk". | WHOIS lookup made at 13:05:23 23-Dec-2026
+comora.co.uk | FREE | No match for "comora.co.uk". | WHOIS lookup made at 13:05:24 23-Dec-2026
+confab.co.uk | TAKEN | Lively Ltd [Tag = GOOSEBERRY] | Registered on: 11-Jun-2001
+covoyo.co.uk | FREE | No match for "covoyo.co.uk". | WHOIS lookup made at 13:05:27 23-Dec-2026
+drover.co.uk | TAKEN | Markmonitor Inc. [Tag = MARKMONITOR] | Registered on: 22-Aug-2012
+entente.co.uk | FREE | No match for "entente.co.uk". | WHOIS lookup made at 13:05:31 23-Dec-2026
+flockit.co.uk | TAKEN | 123-Reg Limited t/a 123-reg [Tag = 123-REG] | Registered on: 26-Nov-2012
+flokky.co.uk | FREE | No match for "flokky.co.uk". | WHOIS lookup made at 13:05:34 23-Dec-2026
+gamly.co.uk | FREE | No match for "gamly.co.uk". | WHOIS lookup made at 13:05:36 23-Dec-2026
+gammo.co.uk | TAKEN | Fasthosts Internet Ltd [Tag = LIVEDOMAINS] | Registered on: 03-Nov-2012
+haydi.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 08-Aug-2024
+hopaboard.co.uk | FREE | No match for "hopaboard.co.uk". | WHOIS lookup made at 13:05:40 23-Dec-2026
+ikuzo.co.uk | TAKEN | Ionos SE [Tag = 1AND1] | Registered on: 22-Mar-2016
+itson.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 02-May-2024
+kinvoy.co.uk | TAKEN | One.com A/S [Tag = TJNF-DK] | Registered on: 19-Mar-2026
+kovoy.co.uk | FREE | No match for "kovoy.co.uk". | WHOIS lookup made at 13:05:47 23-Dec-2026
+lesgo.co.uk | FREE | No match for "lesgo.co.uk". | WHOIS lookup made at 13:05:48 23-Dec-2026
+lezgo.co.uk | TAKEN | 123-Reg Limited t/a 123-reg [Tag = 123-REG] | Registered on: 16-Jun-2020
+mapmob.co.uk | FREE | No match for "mapmob.co.uk". | WHOIS lookup made at 13:05:52 23-Dec-2026
+moot.co.uk | TAKEN | Christopher Clark [Tag = CCLARK] | Registered on: 29-Dec-2003
+moota.co.uk | TAKEN | Ascio Technologies Corp. Denmark &ndash; filial af Ascio Technologies Corp. Canada [Tag = ASCIO] | Registered on: 22-Sep-1999
+mootly.co.uk | TAKEN | 123-Reg Limited t/a 123-reg [Tag = 123-REG] | Registered on: 11-May-2026
+mooto.co.uk | TAKEN | Gandi [Tag = GANDI] | Registered on: 25-Sep-2007
+murmury.co.uk | FREE | No match for "murmury.co.uk". | WHOIS lookup made at 13:06:00 23-Dec-2026
+nodora.co.uk | FREE | No match for "nodora.co.uk". | WHOIS lookup made at 13:06:01 23-Dec-2026
+ourvoy.co.uk | FREE | No match for "ourvoy.co.uk". | WHOIS lookup made at 13:06:03 23-Dec-2026
+parley.co.uk | TAKEN | ANY-Web Limited [Tag = WEBHOUND] | Registered on: 06-Oct-1999
+parleyo.co.uk | FREE | No match for "parleyo.co.uk". | WHOIS lookup made at 13:06:06 23-Dec-2026
+pinmates.co.uk | FREE | No match for "pinmates.co.uk". | WHOIS lookup made at 13:06:08 23-Dec-2026
+rendevu.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 13-Jul-2009
+rondevu.co.uk | FREE | No match for "rondevu.co.uk". | WHOIS lookup made at 13:06:11 23-Dec-2026
+secondo.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 06-Jan-2026
+tabito.co.uk | FREE | No match for "tabito.co.uk". | WHOIS lookup made at 13:06:14 23-Dec-2026
+togora.co.uk | TAKEN | Namecheap, Inc. [Tag = NAMECHEAP-INC] | Registered on: 27-Mar-2026
+tuende.co.uk | FREE | No match for "tuende.co.uk". | WHOIS lookup made at 13:06:18 23-Dec-2026
+unavoy.co.uk | FREE | No match for "unavoy.co.uk". | WHOIS lookup made at 13:06:19 23-Dec-2026
+unora.co.uk | TAKEN | Cloudflare, Inc. [Tag = CLOUDFLARE] | Registered on: 14-Apr-2025
+wendora.co.uk | FREE | No match for "wendora.co.uk". | WHOIS lookup made at 13:06:22 23-Dec-2026
+wereon.co.uk | FREE | No match for "wereon.co.uk". | WHOIS lookup made at 13:06:24 23-Dec-2026
+wevoy.co.uk | FREE | No match for "wevoy.co.uk". | WHOIS lookup made at 13:06:26 23-Dec-2026
+
+## .co.uk batch 4
+alivoy.co.uk | FREE | No match for "alivoy.co.uk". | WHOIS lookup made at 13:07:17 23-Dec-2026
+allhop.co.uk | FREE | No match for "allhop.co.uk". | WHOIS lookup made at 13:07:19 23-Dec-2026
+alvoy.co.uk | FREE | No match for "alvoy.co.uk". | WHOIS lookup made at 13:07:21 23-Dec-2026
+hopsy.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 06-Jun-2019
+hoptoo.co.uk | FREE | No match for "hoptoo.co.uk". | WHOIS lookup made at 13:07:24 23-Dec-2026
+joyvoy.co.uk | TAKEN | Namecheap, Inc. t/a Spaceship [Tag = SPACESHIP] | Registered on: 21-Dec-2026
+kafilah.co.uk | FREE | No match for "kafilah.co.uk". | WHOIS lookup made at 13:07:27 23-Dec-2026
+kinhop.co.uk | FREE | No match for "kinhop.co.uk". | WHOIS lookup made at 13:07:29 23-Dec-2026
+matehop.co.uk | FREE | No match for "matehop.co.uk". | WHOIS lookup made at 13:07:30 23-Dec-2026
+murmuri.co.uk | FREE | No match for "murmuri.co.uk". | WHOIS lookup made at 13:07:32 23-Dec-2026
+murmurly.co.uk | FREE | No match for "murmurly.co.uk". | WHOIS lookup made at 13:07:34 23-Dec-2026
+nodaro.co.uk | FREE | No match for "nodaro.co.uk". | WHOIS lookup made at 13:07:35 23-Dec-2026
+ourhop.co.uk | FREE | No match for "ourhop.co.uk". | WHOIS lookup made at 13:07:37 23-Dec-2026
+palhop.co.uk | FREE | No match for "palhop.co.uk". | WHOIS lookup made at 13:07:38 23-Dec-2026
+skeinly.co.uk | FREE | No match for "skeinly.co.uk". | WHOIS lookup made at 13:07:40 23-Dec-2026
+starlo.co.uk | TAKEN | One.com A/S [Tag = TJNF-DK] | Registered on: 25-Oct-2026
+wehop.co.uk | FREE | No match for "wehop.co.uk". | WHOIS lookup made at 13:07:43 23-Dec-2026
+
+## .co.uk batch 5
+aboarda.co.uk | FREE | No match for "aboarda.co.uk". | WHOIS lookup made at 13:14:12 23-Dec-2026
+aborda.co.uk | FREE | No match for "aborda.co.uk". | WHOIS lookup made at 13:14:14 23-Dec-2026
+abordo.co.uk | FREE | No match for "abordo.co.uk". | WHOIS lookup made at 13:14:16 23-Dec-2026
+ahoyo.co.uk | FREE | No match for "ahoyo.co.uk". | WHOIS lookup made at 13:14:17 23-Dec-2026
+allabo.co.uk | FREE | No match for "allabo.co.uk". | WHOIS lookup made at 13:14:19 23-Dec-2026
+allaboo.co.uk | FREE | No match for "allaboo.co.uk". | WHOIS lookup made at 13:14:21 23-Dec-2026
+anbord.co.uk | FREE | No match for "anbord.co.uk". | WHOIS lookup made at 13:14:22 23-Dec-2026
+ayeli.co.uk | FREE | No match for "ayeli.co.uk". | WHOIS lookup made at 13:14:24 23-Dec-2026
+bandi.co.uk | TAKEN | Mark Adams t/a 3DWeb.co.uk [Tag = 3DWEB] | Registered on: 06-Jan-2012
+comitas.co.uk | TAKEN | Ionos SE [Tag = 1AND1] | Registered on: 15-Jan-2025
+concurro.co.uk | TAKEN | 123-Reg Limited t/a 123-reg [Tag = 123-REG] | Registered on: 26-Jul-2026
+convoi.co.uk | TAKEN | 123-Reg Limited t/a 123-reg [Tag = 123-REG] | Registered on: 18-Oct-1996
+crewmate.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | Registered on: 14-Apr-2024
+embarca.co.uk | FREE | No match for "embarca.co.uk". | WHOIS lookup made at 13:14:33 23-Dec-2026
+flocca.co.uk | TAKEN | OVH [Tag = OVH-FR] | Registered on: 25-Dec-2025
+goaboard.co.uk | FREE | No match for "goaboard.co.uk". | WHOIS lookup made at 13:14:37 23-Dec-2026
+joinda.co.uk | FREE | No match for "joinda.co.uk". | WHOIS lookup made at 13:14:38 23-Dec-2026
+mazio.co.uk | TAKEN | Redspa Ltd [Tag = REDSPA] | Registered on: 22-Jul-2026
+nodder.co.uk | TAKEN | Fasthosts Internet Ltd [Tag = LIVEDOMAINS] | Registered on: 10-Dec-2008
+ombord.co.uk | FREE | No match for "ombord.co.uk". | WHOIS lookup made at 13:14:43 23-Dec-2026
+onbord.co.uk | FREE | No match for "onbord.co.uk". | WHOIS lookup made at 13:14:45 23-Dec-2026
+pamojo.co.uk | FREE | No match for "pamojo.co.uk". | WHOIS lookup made at 13:14:46 23-Dec-2026
+shipmates.co.uk | TAKEN | Garth Piesse [Tag = COHERENT-NZ] | Registered on: 01-Jul-2018
+tuggle.co.uk | FREE | No match for "tuggle.co.uk". | WHOIS lookup made at 13:14:50 23-Dec-2026
+uniter.co.uk | TAKEN | Stenning Limited t/a Client Domain Management [Tag = DOF] | Registered on: 13-Mar-2021
+wendle.co.uk | TAKEN | 123-Reg Limited t/a 123-reg [Tag = 123-REG] | Registered on: 06-Nov-2018
+yondo.co.uk | TAKEN | Dynadot, LLC t/a Dynadot [Tag = DYNADOT] | Registered on: 23-Sep-2026
+
+## .com + .app for every free .co.uk
+agreo | .com TAKEN (Domain Name: AGREO.COM; Creation Date: 1996-09-28T04:00:00Z) | .app FREE (404 "agreo.app not found")
+allihop | .com TAKEN (Domain Name: ALLIHOP.COM; Creation Date: 2010-10-28T00:49:23Z) | .app FREE (404 "allihop.app not found")
+allong | .com TAKEN (Domain Name: ALLONG.COM; Creation Date: 1999-11-01T22:30:00Z) | .app TAKEN (RDAP 200)
+ayevo | .com TAKEN (Domain Name: AYEVO.COM; Creation Date: 2016-10-11T08:13:13Z) | .app FREE (404 "ayevo.app not found")
+balade | .com TAKEN (Domain Name: BALADE.COM; Creation Date: 2002-09-02T18:39:03Z) | .app TAKEN (RDAP 200)
+beraber | .com TAKEN (Domain Name: BERABER.COM; Creation Date: 2003-03-12T19:26:10Z) | .app TAKEN (RDAP 200)
+brigata | .com TAKEN (Domain Name: BRIGATA.COM; Creation Date: 1997-04-18T04:00:00Z) | .app TAKEN (RDAP 200)
+cojourn | .com TAKEN (Domain Name: COJOURN.COM; Creation Date: 2002-10-02T21:53:35Z) | .app TAKEN (RDAP 200)
+comita | .com TAKEN (Domain Name: COMITA.COM; Creation Date: 2000-10-18T02:16:59Z) | .app TAKEN (RDAP 200)
+comitiva | .com TAKEN (Domain Name: COMITIVA.COM; Creation Date: 2003-05-12T18:11:17Z) | .app TAKEN (RDAP 200)
+covoy | .com TAKEN (Domain Name: COVOY.COM; Creation Date: 2014-03-27T21:04:00Z) | .app TAKEN (RDAP 200)
+ensem | .com TAKEN (Domain Name: ENSEM.COM; Creation Date: 2001-10-21T20:00:34Z) | .app FREE (404 "ensem.app not found")
+ensemo | .com TAKEN (Domain Name: ENSEMO.COM; Creation Date: 2021-02-13T06:49:18Z) | .app TAKEN (RDAP 200)
+everyo | .com TAKEN (Domain Name: EVERYO.COM; Creation Date: 2005-10-24T01:07:49Z) | .app FREE (404 "everyo.app not found")
+grupa | .com TAKEN (Domain Name: GRUPA.COM; Creation Date: 1999-03-28T05:00:00Z) | .app TAKEN (RDAP 200)
+itiner | .com TAKEN (Domain Name: ITINER.COM; Creation Date: 2025-07-08T18:30:32Z) | .app TAKEN (RDAP 200)
+juntas | .com TAKEN (Domain Name: JUNTAS.COM; Creation Date: 2003-06-04T18:13:01Z) | .app TAKEN (RDAP 200)
+kafila | .com TAKEN (Domain Name: KAFILA.COM; Creation Date: 2003-07-10T21:43:54Z) | .app TAKEN (RDAP 200)
+merryo | .com TAKEN (Domain Name: MERRYO.COM; Creation Date: 2016-01-07T19:33:29Z) | .app FREE (404 "merryo.app not found")
+nodda | .com TAKEN (Domain Name: NODDA.COM; Creation Date: 2001-12-13T22:32:10Z) | .app TAKEN (RDAP 200)
+noddo | .com TAKEN (Domain Name: NODDO.COM; Creation Date: 2006-10-19T15:27:39Z) | .app TAKEN (RDAP 200)
+nodsy | .com TAKEN (Domain Name: NODSY.COM; Creation Date: 2014-12-24T21:01:08Z) | .app TAKEN (RDAP 200)
+omnibo | .com TAKEN (Domain Name: OMNIBO.COM; Creation Date: 2024-04-04T18:23:13Z) | .app FREE (404 "omnibo.app not found")
+partiu | .com TAKEN (Domain Name: PARTIU.COM; Creation Date: 2002-01-04T04:35:25Z) | .app TAKEN (RDAP 200)
+qafila | .com TAKEN (Domain Name: QAFILA.COM; Creation Date: 2004-08-22T18:48:37Z) | .app TAKEN (RDAP 200)
+synodia | .com TAKEN (Domain Name: SYNODIA.COM; Creation Date: 2004-11-02T19:23:20Z) | .app TAKEN (RDAP 200)
+synodo | .com TAKEN (Domain Name: SYNODO.COM; Creation Date: 2015-03-29T19:07:29Z) | .app TAKEN (RDAP 200)
+synvoy | .com TAKEN (Domain Name: SYNVOY.COM; Creation Date: 2025-12-10T16:38:53Z) | .app FREE (404 "synvoy.app not found")
+togeth | .com TAKEN (Domain Name: TOGETH.COM; Creation Date: 2010-02-19T07:59:55Z) | .app FREE (404 "togeth.app not found")
+tuttio | .com TAKEN (Domain Name: TUTTIO.COM; Creation Date: 2011-01-22T08:42:38Z) | .app TAKEN (RDAP 200)
+twende | .com TAKEN (Domain Name: TWENDE.COM; Creation Date: 1997-09-29T04:00:00Z) | .app TAKEN (RDAP 200)
+univoy | .com TAKEN (Domain Name: UNIVOY.COM; Creation Date: 2022-02-19T19:16:15Z) | .app TAKEN (RDAP 200)
+volery | .com TAKEN (Domain Name: VOLERY.COM; Creation Date: 2003-12-11T06:05:03Z) | .app TAKEN (RDAP 200)
+votey | .com TAKEN (Domain Name: VOTEY.COM; Creation Date: 2000-01-07T23:36:22Z) | .app TAKEN (RDAP 200)
+wagglo | .com TAKEN (Domain Name: WAGGLO.COM; Creation Date: 2010-07-01T18:43:38Z) | .app TAKEN (RDAP 200)
+zusa | .com TAKEN (Domain Name: ZUSA.COM; Creation Date: 2002-04-08T18:10:40Z) | .app TAKEN (RDAP 200)
+zusam | .com TAKEN (Domain Name: ZUSAM.COM; Creation Date: 2004-04-04T14:08:53Z) | .app FREE (404 "zusam.app not found")
+accordi | .com TAKEN (Domain Name: ACCORDI.COM; Creation Date: 2000-01-22T16:43:18Z) | .app TAKEN (RDAP 200)
+amityo | .com TAKEN (Domain Name: AMITYO.COM; Creation Date: 2025-01-10T21:03:23Z) | .app FREE (404 "amityo.app not found")
+andamo | .com TAKEN (Domain Name: ANDAMO.COM; Creation Date: 1995-12-11T05:00:00Z) | .app TAKEN (RDAP 200)
+ayelo | .com TAKEN (Domain Name: AYELO.COM; Creation Date: 2015-08-30T18:43:56Z) | .app FREE (404 "ayelo.app not found")
+ayeva | .com TAKEN (Domain Name: AYEVA.COM; Creation Date: 2007-06-23T13:45:57Z) | .app FREE (404 "ayeva.app not found")
+cofare | .com TAKEN (Domain Name: COFARE.COM; Creation Date: 2018-12-22T19:50:45Z) | .app FREE (404 "cofare.app not found")
+cogoing | .com TAKEN (Domain Name: COGOING.COM; Creation Date: 2026-06-24T18:01:13Z) | .app FREE (404 "cogoing.app not found")
+cohop | .com TAKEN (Domain Name: COHOP.COM; Creation Date: 2005-11-09T19:10:12Z) | .app TAKEN (RDAP 200)
+cojaunt | .com FREE (No match for domain "COJAUNT.COM".) | .app FREE (404 "cojaunt.app not found")
+concora | .com TAKEN (Domain Name: CONCORA.COM; Creation Date: 2000-01-26T14:08:18Z) | .app TAKEN (RDAP 200)
+convivo | .com TAKEN (Domain Name: CONVIVO.COM; Creation Date: 2004-01-26T19:17:09Z) | .app TAKEN (RDAP 200)
+cosail | .com TAKEN (Domain Name: COSAIL.COM; Creation Date: 2019-04-10T18:47:21Z) | .app TAKEN (RDAP 200)
+cotour | .com TAKEN (Domain Name: COTOUR.COM; Creation Date: 2002-01-16T10:06:32Z) | .app FREE (404 "cotour.app not found")
+covista | .com TAKEN (Domain Name: COVISTA.COM; Creation Date: 1998-08-23T04:00:00Z) | .app TAKEN (RDAP 200)
+cowend | .com FREE (No match for domain "COWEND.COM".) | .app FREE (404 "cowend.app not found")
+embarky | .com TAKEN (Domain Name: EMBARKY.COM; Creation Date: 2015-04-17T18:22:43Z) | .app TAKEN (RDAP 200)
+flokka | .com TAKEN (Domain Name: FLOKKA.COM; Creation Date: 2008-07-03T07:41:09Z) | .app TAKEN (RDAP 200)
+getaboard | .com TAKEN (Domain Name: GETABOARD.COM; Creation Date: 2003-06-20T18:26:37Z) | .app TAKEN (RDAP 200)
+gither | .com TAKEN (Domain Name: GITHER.COM; Creation Date: 2005-06-07T17:14:36Z) | .app TAKEN (RDAP 200)
+joinry | .com TAKEN (Domain Name: JOINRY.COM; Creation Date: 2016-07-06T07:14:19Z) | .app FREE (404 "joinry.app not found")
+jornada | .com TAKEN (Domain Name: JORNADA.COM; Creation Date: 2004-01-19T19:12:56Z) | .app TAKEN (RDAP 200)
+kumpel | .com TAKEN (Domain Name: KUMPEL.COM; Creation Date: 2003-09-05T18:36:45Z) | .app FREE (404 "kumpel.app not found")
+kunevo | .com TAKEN (Domain Name: KUNEVO.COM; Creation Date: 2024-07-29T11:07:26Z) | .app FREE (404 "kunevo.app not found")
+kunveno | .com TAKEN (Domain Name: KUNVENO.COM; Creation Date: 2002-07-30T16:35:19Z) | .app FREE (404 "kunveno.app not found")
+mappamo | .com FREE (No match for domain "MAPPAMO.COM".) | .app FREE (404 "mappamo.app not found")
+odosa | .com TAKEN (Domain Name: ODOSA.COM; Creation Date: 2011-06-27T08:08:06Z) | .app FREE (404 "odosa.app not found")
+parela | .com TAKEN (Domain Name: PARELA.COM; Creation Date: 2005-03-28T00:31:34Z) | .app TAKEN (RDAP 200)
+pareya | .com TAKEN (Domain Name: PAREYA.COM; Creation Date: 2026-01-23T12:24:15Z) | .app FREE (404 "pareya.app not found")
+peripla | .com TAKEN (Domain Name: PERIPLA.COM; Creation Date: 2026-01-15T17:56:34Z) | .app FREE (404 "peripla.app not found")
+periplo | .com TAKEN (Domain Name: PERIPLO.COM; Creation Date: 1997-08-08T04:00:00Z) | .app TAKEN (RDAP 200)
+pilgra | .com TAKEN (Domain Name: PILGRA.COM; Creation Date: 2026-10-17T18:27:10Z) | .app FREE (404 "pilgra.app not found")
+saysy | .com TAKEN (Domain Name: SAYSY.COM; Creation Date: 2010-01-24T19:22:09Z) | .app FREE (404 "saysy.app not found")
+skeino | .com TAKEN (Domain Name: SKEINO.COM; Creation Date: 2013-12-09T20:58:27Z) | .app FREE (404 "skeino.app not found")
+sonke | .com TAKEN (Domain Name: SONKE.COM; Creation Date: 2017-08-20T18:37:26Z) | .app TAKEN (RDAP 200)
+swarmo | .com TAKEN (Domain Name: SWARMO.COM; Creation Date: 2014-10-09T18:01:12Z) | .app FREE (404 "swarmo.app not found")
+ternly | .com TAKEN (Domain Name: TERNLY.COM; Creation Date: 2014-01-18T06:07:51Z) | .app TAKEN (RDAP 200)
+travesia | .com TAKEN (Domain Name: TRAVESIA.COM; Creation Date: 2000-09-26T10:38:26Z) | .app TAKEN (RDAP 200)
+tuttigo | .com TAKEN (Domain Name: TUTTIGO.COM; Creation Date: 2017-08-10T04:01:52Z) | .app TAKEN (RDAP 200)
+tuttly | .com TAKEN (Domain Name: TUTTLY.COM; Creation Date: 2014-09-17T15:17:25Z) | .app FREE (404 "tuttly.app not found")
+unavia | .com TAKEN (Domain Name: UNAVIA.COM; Creation Date: 2000-01-29T00:43:31Z) | .app TAKEN (RDAP 200)
+unavo | .com TAKEN (Domain Name: UNAVO.COM; Creation Date: 2005-07-07T15:26:45Z) | .app FREE (404 "unavo.app not found")
+unaway | .com TAKEN (Domain Name: UNAWAY.COM; Creation Date: 2012-11-07T19:45:38Z) | .app FREE (404 "unaway.app not found")
+usly | .com TAKEN (Domain Name: USLY.COM; Creation Date: 2002-04-28T15:58:19Z) | .app TAKEN (RDAP 200)
+veeform | .com TAKEN (Domain Name: VEEFORM.COM; Creation Date: 2022-11-14T15:26:30Z) | .app FREE (404 "veeform.app not found")
+veeline | .com TAKEN (Domain Name: VEELINE.COM; Creation Date: 2000-06-08T04:36:18Z) | .app FREE (404 "veeline.app not found")
+viatica | .com TAKEN (Domain Name: VIATICA.COM; Creation Date: 1999-08-12T12:38:05Z) | .app TAKEN (RDAP 200)
+viatico | .com TAKEN (Domain Name: VIATICO.COM; Creation Date: 2003-03-17T19:08:34Z) | .app TAKEN (RDAP 200)
+wagla | .com TAKEN (Domain Name: WAGLA.COM; Creation Date: 2005-02-06T18:47:18Z) | .app FREE (404 "wagla.app not found")
+wendful | .com FREE (No match for domain "WENDFUL.COM".) | .app FREE (404 "wendful.app not found")
+alleyhop | .com TAKEN (Domain Name: ALLEYHOP.COM; Creation Date: 2015-04-06T20:03:53Z) | .app FREE (404 "alleyhop.app not found")
+allezo | .com TAKEN (Domain Name: ALLEZO.COM; Creation Date: 2012-11-13T19:44:43Z) | .app TAKEN (RDAP 200)
+allihoop | .com TAKEN (Domain Name: ALLIHOOP.COM; Creation Date: 2013-09-01T00:26:23Z) | .app TAKEN (RDAP 200)
+allvoy | .com TAKEN (Domain Name: ALLVOY.COM; Creation Date: 2026-02-22T18:25:09Z) | .app FREE (404 "allvoy.app not found")
+allyhop | .com TAKEN (Domain Name: ALLYHOP.COM; Creation Date: 2026-01-26T19:34:26Z) | .app FREE (404 "allyhop.app not found")
+ayevoy | .com FREE (No match for domain "AYEVOY.COM".) | .app FREE (404 "ayevoy.app not found")
+bandvoy | .com TAKEN (Domain Name: BANDVOY.COM; Creation Date: 2026-02-06T18:45:24Z) | .app FREE (404 "bandvoy.app not found")
+comora | .com TAKEN (Domain Name: COMORA.COM; Creation Date: 1999-11-11T18:16:14Z) | .app TAKEN (RDAP 200)
+covoyo | .com TAKEN (Domain Name: COVOYO.COM; Creation Date: 2015-11-03T17:10:10Z) | .app FREE (404 "covoyo.app not found")
+entente | .com TAKEN (Domain Name: ENTENTE.COM; Creation Date: 1997-12-31T05:00:00Z) | .app TAKEN (RDAP 200)
+flokky | .com TAKEN (Domain Name: FLOKKY.COM; Creation Date: 2017-11-21T19:43:14Z) | .app TAKEN (RDAP 200)
+gamly | .com TAKEN (Domain Name: GAMLY.COM; Creation Date: 2009-05-28T18:22:57Z) | .app TAKEN (RDAP 200)
+hopaboard | .com TAKEN (Domain Name: HOPABOARD.COM; Creation Date: 1999-09-10T10:23:32Z) | .app TAKEN (RDAP 200)
+kovoy | .com TAKEN (Domain Name: KOVOY.COM; Creation Date: 2013-01-17T07:33:59Z) | .app TAKEN (RDAP 200)
+lesgo | .com TAKEN (Domain Name: LESGO.COM; Creation Date: 1998-02-12T05:00:00Z) | .app TAKEN (RDAP 200)
+mapmob | .com TAKEN (Domain Name: MAPMOB.COM; Creation Date: 2008-09-30T18:49:45Z) | .app FREE (404 "mapmob.app not found")
+murmury | .com TAKEN (Domain Name: MURMURY.COM; Creation Date: 2026-07-30T18:23:17Z) | .app TAKEN (RDAP 200)
+nodora | .com TAKEN (Domain Name: NODORA.COM; Creation Date: 2014-05-18T18:32:30Z) | .app TAKEN (RDAP 200)
+ourvoy | .com TAKEN (Domain Name: OURVOY.COM; Creation Date: 2024-05-06T14:44:02Z) | .app FREE (404 "ourvoy.app not found")
+parleyo | .com TAKEN (Domain Name: PARLEYO.COM; Creation Date: 2026-01-10T19:00:25Z) | .app TAKEN (RDAP 200)
+pinmates | .com TAKEN (Domain Name: PINMATES.COM; Creation Date: 2007-08-17T20:23:14Z) | .app TAKEN (RDAP 200)
+rondevu | .com TAKEN (Domain Name: RONDEVU.COM; Creation Date: 2003-12-31T19:27:12Z) | .app TAKEN (RDAP 200)
+tabito | .com TAKEN (Domain Name: TABITO.COM; Creation Date: 1999-08-06T00:27:37Z) | .app TAKEN (RDAP 200)
+tuende | .com TAKEN (Domain Name: TUENDE.COM; Creation Date: 2018-03-20T18:42:49Z) | .app TAKEN (RDAP 200)
+unavoy | .com FREE (No match for domain "UNAVOY.COM".) | .app FREE (404 "unavoy.app not found")
+wendora | .com TAKEN (Domain Name: WENDORA.COM; Creation Date: 2020-08-18T18:19:58Z) | .app TAKEN (RDAP 200)
+wereon | .com TAKEN (Domain Name: WEREON.COM; Creation Date: 2003-01-03T02:19:55Z) | .app TAKEN (RDAP 200)
+wevoy | .com TAKEN (Domain Name: WEVOY.COM; Creation Date: 2017-07-13T21:53:34Z) | .app TAKEN (RDAP 200)
+alivoy | .com TAKEN (Domain Name: ALIVOY.COM; Creation Date: 2026-09-17T05:07:02Z) | .app FREE (404 "alivoy.app not found")
+allhop | .com TAKEN (Domain Name: ALLHOP.COM; Creation Date: 2025-07-21T18:47:53Z) | .app FREE (404 "allhop.app not found")
+alvoy | .com TAKEN (Domain Name: ALVOY.COM; Creation Date: 2009-03-22T07:35:48Z) | .app TAKEN (RDAP 200)
+hoptoo | .com TAKEN (Domain Name: HOPTOO.COM; Creation Date: 2019-09-11T22:54:35Z) | .app FREE (404 "hoptoo.app not found")
+kafilah | .com TAKEN (Domain Name: KAFILAH.COM; Creation Date: 2012-07-10T18:04:02Z) | .app FREE (404 "kafilah.app not found")
+kinhop | .com TAKEN (Domain Name: KINHOP.COM; Creation Date: 2014-03-31T09:27:18Z) | .app TAKEN (RDAP 200)
+matehop | .com TAKEN (Domain Name: MATEHOP.COM; Creation Date: 2025-07-23T12:29:36Z) | .app FREE (404 "matehop.app not found")
+murmuri | .com TAKEN (Domain Name: MURMURI.COM; Creation Date: 2007-08-07T07:58:41Z) | .app FREE (404 "murmuri.app not found")
+murmurly | .com TAKEN (Domain Name: MURMURLY.COM; Creation Date: 2024-08-03T20:02:04Z) | .app TAKEN (RDAP 200)
+nodaro | .com TAKEN (Domain Name: NODARO.COM; Creation Date: 2023-11-27T03:55:07Z) | .app TAKEN (RDAP 200)
+ourhop | .com TAKEN (Domain Name: OURHOP.COM; Creation Date: 2011-08-03T08:30:28Z) | .app FREE (404 "ourhop.app not found")
+palhop | .com TAKEN (Domain Name: PALHOP.COM; Creation Date: 2017-09-15T18:51:21Z) | .app TAKEN (RDAP 200)
+skeinly | .com TAKEN (Domain Name: SKEINLY.COM; Creation Date: 2025-05-18T20:48:30Z) | .app TAKEN (RDAP 200)
+wehop | .com TAKEN (Domain Name: WEHOP.COM; Creation Date: 1997-06-21T04:00:00Z) | .app TAKEN (RDAP 200)
+aboarda | .com TAKEN (Domain Name: ABOARDA.COM; Creation Date: 2017-06-12T18:26:41Z) | .app FREE (404 "aboarda.app not found")
+aborda | .com TAKEN (Domain Name: ABORDA.COM; Creation Date: 2002-09-20T12:28:40Z) | .app FREE (404 "aborda.app not found")
+abordo | .com TAKEN (Domain Name: ABORDO.COM; Creation Date: 2007-05-15T18:21:25Z) | .app TAKEN (RDAP 200)
+ahoyo | .com TAKEN (Domain Name: AHOYO.COM; Creation Date: 2009-05-18T12:52:33Z) | .app TAKEN (RDAP 200)
+allabo | .com TAKEN (Domain Name: ALLABO.COM; Creation Date: 2013-01-09T19:47:10Z) | .app FREE (404 "allabo.app not found")
+allaboo | .com FREE (No match for domain "ALLABOO.COM".) | .app FREE (404 "allaboo.app not found")
+anbord | .com TAKEN (Domain Name: ANBORD.COM; Creation Date: 2007-02-17T11:12:00Z) | .app TAKEN (RDAP 200)
+ayeli | .com TAKEN (Domain Name: AYELI.COM; Creation Date: 2010-10-30T18:51:43Z) | .app FREE (404 "ayeli.app not found")
+embarca | .com TAKEN (Domain Name: EMBARCA.COM; Creation Date: 2007-02-22T19:23:07Z) | .app TAKEN (RDAP 200)
+goaboard | .com TAKEN (Domain Name: GOABOARD.COM; Creation Date: 2001-06-14T13:36:44Z) | .app FREE (404 "goaboard.app not found")
+joinda | .com TAKEN (Domain Name: JOINDA.COM; Creation Date: 2004-06-04T04:15:25Z) | .app FREE (404 "joinda.app not found")
+ombord | .com TAKEN (Domain Name: OMBORD.COM; Creation Date: 2005-04-23T18:31:28Z) | .app TAKEN (RDAP 200)
+onbord | .com TAKEN (Domain Name: ONBORD.COM; Creation Date: 2016-03-10T19:40:45Z) | .app TAKEN (RDAP 200)
+pamojo | .com TAKEN (Domain Name: PAMOJO.COM; Creation Date: 2022-06-20T20:45:37Z) | .app FREE (404 "pamojo.app not found")
+tuggle | .com TAKEN (Domain Name: TUGGLE.COM; Creation Date: 1996-06-04T04:00:00Z) | .app TAKEN (RDAP 200)
+
+## .uk (Nominet) for shortlist
+allihop.uk | FREE | No match for "allihop.uk". | WHOIS lookup made at 13:11:22 23-Dec-2026
+allyhop.uk | FREE | No match for "allyhop.uk". | WHOIS lookup made at 13:11:24 23-Dec-2026
+alleyhop.uk | FREE | No match for "alleyhop.uk". | WHOIS lookup made at 13:11:25 23-Dec-2026
+covoy.uk | FREE | No match for "covoy.uk". | WHOIS lookup made at 13:11:27 23-Dec-2026
+kafila.uk | FREE | No match for "kafila.uk". | WHOIS lookup made at 13:11:29 23-Dec-2026
+synodia.uk | FREE | No match for "synodia.uk". | WHOIS lookup made at 13:11:31 23-Dec-2026
+twende.uk | TAKEN | Cloudflare, Inc. [Tag = CLOUDFLARE] | Registered on: 27-Nov-2025
+entente.uk | TAKEN | Cloudflare, Inc. [Tag = CLOUDFLARE] | Registered on: 04-Dec-2026
+convivo.uk | FREE | No match for "convivo.uk". | WHOIS lookup made at 13:11:36 23-Dec-2026
+periplo.uk | FREE | No match for "periplo.uk". | WHOIS lookup made at 13:11:37 23-Dec-2026
+volery.uk | FREE | No match for "volery.uk". | WHOIS lookup made at 13:11:39 23-Dec-2026
+murmury.uk | FREE | No match for "murmury.uk". | WHOIS lookup made at 13:11:41 23-Dec-2026
+nodora.uk | FREE | No match for "nodora.uk". | WHOIS lookup made at 13:11:43 23-Dec-2026
+allvoy.uk | FREE | No match for "allvoy.uk". | WHOIS lookup made at 13:11:44 23-Dec-2026
+unavoy.uk | FREE | No match for "unavoy.uk". | WHOIS lookup made at 13:11:46 23-Dec-2026
+ayevoy.uk | FREE | No match for "ayevoy.uk". | WHOIS lookup made at 13:11:48 23-Dec-2026
+wendful.uk | FREE | No match for "wendful.uk". | WHOIS lookup made at 13:11:50 23-Dec-2026
+veeline.uk | FREE | No match for "veeline.uk". | WHOIS lookup made at 13:11:51 23-Dec-2026
+comitiva.uk | FREE | No match for "comitiva.uk". | WHOIS lookup made at 13:11:53 23-Dec-2026
+brigata.uk | FREE | No match for "brigata.uk". | WHOIS lookup made at 13:11:55 23-Dec-2026
+tabito.uk | FREE | No match for "tabito.uk". | WHOIS lookup made at 13:11:56 23-Dec-2026
+kunevo.uk | FREE | No match for "kunevo.uk". | WHOIS lookup made at 13:11:58 23-Dec-2026
+pareya.uk | FREE | No match for "pareya.uk". | WHOIS lookup made at 13:12:00 23-Dec-2026
+ourvoy.uk | FREE | No match for "ourvoy.uk". | WHOIS lookup made at 13:12:02 23-Dec-2026
+cotour.uk | FREE | No match for "cotour.uk". | WHOIS lookup made at 13:12:03 23-Dec-2026
+jornada.uk | FREE | No match for "jornada.uk". | WHOIS lookup made at 13:12:05 23-Dec-2026
+skeino.uk | FREE | No match for "skeino.uk". | WHOIS lookup made at 13:12:07 23-Dec-2026
+murmuri.uk | FREE | No match for "murmuri.uk". | WHOIS lookup made at 13:12:08 23-Dec-2026
+wevoy.uk | FREE | No match for "wevoy.uk". | WHOIS lookup made at 13:12:10 23-Dec-2026
+allhop.uk | FREE | No match for "allhop.uk". | WHOIS lookup made at 13:12:12 23-Dec-2026
+abordo.uk | FREE | No match for "abordo.uk". | WHOIS lookup made at 13:15:39 23-Dec-2026
+allabo.uk | FREE | No match for "allabo.uk". | WHOIS lookup made at 13:15:42 23-Dec-2026
+allaboo.uk | FREE | No match for "allaboo.uk". | WHOIS lookup made at 13:15:44 23-Dec-2026
+embarca.uk | FREE | No match for "embarca.uk". | WHOIS lookup made at 13:15:46 23-Dec-2026
+aboarda.uk | FREE | No match for "aboarda.uk". | WHOIS lookup made at 13:15:47 23-Dec-2026
+
+## Clash: iTunes Search API (country=gb, entity=software, top 5) + Companies House search (top 3)
+allihop | iOS-GB: Allihoop Community [Productivity]; AllEasyWay [Social Networking] | CompaniesHouse: {{{title}}} ({{{description}}}); ALLIHOP LTD (15498824 - Dissolved on 21 January 2025); ALLIHOPA LTD (06915569 - Dissolved on 6 February 2024)
+covoy | iOS-GB: Convoy・Drive with Friends [Navigation]; Cee: Speed Camera & Convoy [Navigation]; RevNet [Navigation]; Idle Convoy VS Zombies Inc [Games]; Velox: Drive, Convoy, Explore [Navigation] | CompaniesHouse: {{{title}}} ({{{description}}}); COVOYA LTD (06955104 - Incorporated on 7 July 2009)
+kafila | iOS-GB: Kafila Loyalty Program [Business]; Kafila Indian [Food & Drink]; KAFD [Business] | CompaniesHouse: {{{title}}} ({{{description}}}); KAFILA LIMITED (07216184 - Dissolved on 31 May 2016); KAFILA HAJJ & UMRAH TOURS LTD (11818923 - Incorporated on 11 February 2019)
+synodia | iOS-GB: Synodia: Places You Go [Travel]; Synodia [Lifestyle]; Elysion Synodia [Lifestyle]; CofE General Synod [Productivity]; Coptic Reader [Reference] | CompaniesHouse: {{{title}}} ({{{description}}}); SYNODIA GROUP LTD (17613445 - Incorporated on 1 December 2026)
+twende | iOS-GB: Twende Ride [Travel]; Twende Rides & Deliveries [Travel]; Twende Drive & Deliver [Travel]; Twende : running, vélo & tri [Sports]; Twende Dereva: Kazi na Kipato [Travel] | CompaniesHouse: {{{title}}} ({{{description}}}); TWENDE LTD (17202715 - Incorporated on 6 May 2026); TWENDE LIMITED (05726379 - Dissolved on 8 January 2020)
+entente | iOS-GB: Air Canada + Aeroplan [Travel]; Brocly: Brocantes & Antiquités [Shopping]; Recreplus [Productivity] | CompaniesHouse: {{{title}}} ({{{description}}}); ENTENTE LIMITED (10176890 - Dissolved on 24 October 2017); ENTENTE ASSET HOLDINGS LTD (16749184 - Incorporated on 29 September 2025)
+convivo | iOS-GB: Convivo [Lifestyle]; Convivo Autonadzor [Navigation]; VooV Meeting [Business]; Convo – Team collaboration [Business]; TokToMate: Talk, Grow, Resolve [Entertainment] | CompaniesHouse: {{{title}}} ({{{description}}}); CONVIVO LTD (SC847293 - Incorporated on 2 May 2025); CONVIVO ASSET MANAGEMENT LIMITED (03489814 - Dissolved on 28 February 2023)
+periplo | iOS-GB: Periplo World: Geography Quiz [Games]; Periplo: Pacific Geography [Games]; Periplo: AI Trip Planner [Travel]; Periplo: Africa Geography Quiz [Games] | CompaniesHouse: {{{title}}} ({{{description}}}); PERIPLO VISION LTD (14367793 - Dissolved on 21 April 2026); PERIPLOT LIMITED (02301944 - Dissolved on 8 December 2026)
+volery | iOS-GB: no results | CompaniesHouse: {{{title}}} ({{{description}}}); VOLERY TECHNOLOGY LTD (17048051 - Incorporated on 23 February 2026)
+murmury | iOS-GB: Pocket Voice - Talking Piano [Music]; A Soft Murmur [Health & Fitness]; Pig Farm Band: Twinkle, Twinkle, Little Star [Games] | CompaniesHouse: {{{title}}} ({{{description}}}); MURMUR Y MOR LIMITED (13934497 - Incorporated on 23 February 2022); MURMUR Y COED HOLIDAY COTTAGES LTD (13460423 - Dissolved on 21 November 2023)
+nodora | iOS-GB: no results | CompaniesHouse: {{{title}}} ({{{description}}})
+allvoy | iOS-GB: Alltrade [Shopping] | CompaniesHouse: {{{title}}} ({{{description}}})
+unavoy | iOS-GB: no results | CompaniesHouse: {{{title}}} ({{{description}}})
+ayevoy | iOS-GB: Alapp - rendkívüli hírek [News]; Yayzo [Travel]; MONSEC [Finance]; My Yurist [Business] | CompaniesHouse: {{{title}}} ({{{description}}})
+wendful | iOS-GB: Wend: Word Path Puzzle [Games]; Words Wend [Games]; Wend: Word Search Puzzle Game [Games]; Wend - Cosmetic Scanner [Health & Fitness]; Wend - Word Search Puzzle [Games] | CompaniesHouse: {{{title}}} ({{{description}}})
+veeline | iOS-GB: Vendée Vallée [Travel]; #Venlo [Travel]; Hue & You [Lifestyle] | CompaniesHouse: {{{title}}} ({{{description}}}); VEELINE TRADING LTD (05722753 - Dissolved on 17 May 2011)
+comitiva | iOS-GB: Comitiva [Travel]; The DailyHoroscope [Lifestyle]; Addiopizzo [Shopping]; The Daily Fortune Cookie [Lifestyle] | CompaniesHouse: {{{title}}} ({{{description}}}); COMITIVA TOSCANA LIMITED (07491845 - Dissolved on 30 April 2013)
+brigata | iOS-GB: Brigata Folgore.net [News]; Brigata [Productivity]; Hotel Ambassador Brig [Travel]; Brig Eats [Food & Drink]; The Brig Fish and Chip Bar [Food & Drink] | CompaniesHouse: {{{title}}} ({{{description}}}); BRIGATA NEBU LIMITED (12820980 - Incorporated on 18 August 2020); BRIGATAN LTD (13386408 - Incorporated on 11 May 2021)
+tabito | iOS-GB: T-Abito [Reference]; Tabito: Japan Trip Planner [Travel]; Sight Pocket [Music] | CompaniesHouse: {{{title}}} ({{{description}}})
+kunevo | iOS-GB: Онлайн радио България [Music]; Slagalica Kviz [Games]; Grabo Оферти [Lifestyle]; Triumf Taxi [Travel]; HOMES.bg [Reference] | CompaniesHouse: {{{title}}} ({{{description}}})
+pareya | iOS-GB: Vraja Mandala Parikrama [Lifestyle]; Siva Kavasam&Thirupalliezhuchi [Music]; AJA Panchang [Lifestyle]; Pareek Samaj [Lifestyle] | CompaniesHouse: {{{title}}} ({{{description}}}); PARÉYA PROPERTIES LTD (16974401 - Incorporated on 20 January 2026)
+ourvoy | iOS-GB: WeShop - Shop. Earn. Share. [Shopping]; OurHouse Clubs [Lifestyle]; WE ARE ONE - WAO [Lifestyle]; [wexchange] [Business] | CompaniesHouse: {{{title}}} ({{{description}}})
+cotour | iOS-GB: CONTOUR DIABETES app (UK) [Medical]; Bloom: Learn to Invest [Finance]; TV Remote - Universal [Utilities]; Photo Tune - Photo Editor [Photo & Video]; Contour [Business] | CompaniesHouse: {{{title}}} ({{{description}}}); COTOUR SOLUTIONS LTD (17151595 - Incorporated on 11 April 2026)
+jornada | iOS-GB: JornAda: Control horario [Productivity]; guia meu pe de meia jornada [Education]; La Jornada [News]; gov.br [Utilities] | CompaniesHouse: {{{title}}} ({{{description}}}); JORNADA LIMITED (14201235 - Dissolved on 3 December 2024); JORNADA PETRICHOR LIMITED (12082664 - Dissolved on 13 December 2022)
+allaboo | iOS-GB: Yalla Ludo - Ludo&Jackaroo [Games]; Chkobba Tn [Games]; Oduu Durii Afaan Oromoo - Oromo Fable Stories [Entertainment]; AllAfrica [News] | CompaniesHouse: {{{title}}} ({{{description}}}); ALLA BOOM LTD (12541784 - Dissolved on 7 September 2021)
+allabo | iOS-GB: Amada [Business]; Afan Oromo English Dictionary [Reference]; Oromo-English Dictionary [Reference]; AllAfrica [News] | CompaniesHouse: {{{title}}} ({{{description}}}); ALLABO LTD (16660675 - Incorporated on 19 August 2025); ALLABO FASHION LTD (15769977 - Incorporated on 10 June 2024)
+abordo | iOS-GB: Abordo: Guía de transporte [Navigation]; Abordo [Magazines & Newspapers]; Abordo [Travel] | CompaniesHouse: {{{title}}} ({{{description}}}); ABORDO LTD (08862522 - Incorporated on 27 January 2014 - Liquidation); CHARITO ABORDO RECRUITMENT LIMITED (14881757 - Dissolved on 22 December 2026)
+embarca | iOS-GB: Embarca: Boating Navigation [Navigation] | CompaniesHouse: {{{title}}} ({{{description}}}); EMBARCADERO SA LIMITED (OE024916 - Registered on 8 February 2023); EMBARCADERO SA LIMITED (10684745 - Incorporated on 22 March 2017)
+
+## Clash: Google Play search (hl=en_GB, gl=GB) parsed titles
+allihop | GooglePlay-GB: Allihoop Community; All in Aleppo; Allsop; allsaphi opera; AllFoundries; All In Supps
+covoy | GooglePlay-GB: Convoy: Drive Together; Convoys; Convoy Tracker: Group Drives; Convoy: Group Map & Voice Chat; Star Convoy; Convoy
+nodora | GooglePlay-GB: Noodoe; NoMachine; NoMeet - AI Note Taker; Noerden; Noota - Call & Voice to Text; noflair - Home Bar & Cocktails
+allaboo | GooglePlay-GB: Labubu; Labubu: Collection Unboxing; Labubu Unboxing Piano Games; Labubu World - Relaxing Games; Labubu Unboxing Games; Labubu Dress Up Games for kids
+abordo | GooglePlay-GB: Abordo; Fever: Events & Tickets; Lifer - Bird ID & Birding; Waze Navigation & Live Traffic; Trainline: Cheap Train Tickets; Honkai: Star Rail
+volery | GooglePlay-GB: Volery – Private On-Device AI; VYPYR Edit Mobile; Voltie: Smart EV Charging; Woury; Volatly: Stock Earnings Radar; Volair
+ayevoy | GooglePlay-GB: no parse/none
+veeline | GooglePlay-GB: Viking Line; Veewinkel; V-LINE; Vetline: Online Vet & Pet Care; Verty: Live Event Map; Veeonline
+murmury | GooglePlay-GB: Murmur : Bluetooth Group Calls; Murmur: Offline Voice to Text; Murmur - Chat and See; Murmur: Your Inner Voice; Murmur - Voice Diary; Murmur
+allvoy | GooglePlay-GB: Alloy App; Y'allery; my.allod; Allvion; Alloy; Alloy Navigator
+
+## Final verification pass, shortlist (13:17-13:19 UK time)
+### nodora
+.co.uk: No match for "nodora.co.uk".  WHOIS lookup made at 13:17:54 23-Dec-2026 
+.uk:    No match for "nodora.uk".  WHOIS lookup made at 13:17:56 23-Dec-2026 
+.com:   Domain Name: NODORA.COM Creation Date: 2014-05-18T18:32:30Z
+.app:   RDAP HTTP 200 
+### ayevoy
+.co.uk: No match for "ayevoy.co.uk".  WHOIS lookup made at 13:17:58 23-Dec-2026 
+.uk:    No match for "ayevoy.uk".  WHOIS lookup made at 13:18:00 23-Dec-2026 
+.com:   No match for domain "AYEVOY.COM". 
+.app:   RDAP HTTP 404 "ayevoy.app not found"
+### allihop
+.co.uk: No match for "allihop.co.uk".  WHOIS lookup made at 13:18:03 23-Dec-2026 
+.uk:    No match for "allihop.uk".  WHOIS lookup made at 13:18:04 23-Dec-2026 
+.com:   Domain Name: ALLIHOP.COM Creation Date: 2010-10-28T00:49:23Z
+.app:   RDAP HTTP 404 "allihop.app not found"
+### covoy
+.co.uk: No match for "covoy.co.uk".  WHOIS lookup made at 13:18:07 23-Dec-2026 
+.uk:    No match for "covoy.uk".  WHOIS lookup made at 13:18:08 23-Dec-2026 
+.com:   Domain Name: COVOY.COM Creation Date: 2014-03-27T21:04:00Z
+.app:   RDAP HTTP 200 
+### allaboo
+.co.uk: No match for "allaboo.co.uk".  WHOIS lookup made at 13:18:11 23-Dec-2026 
+.uk:    No match for "allaboo.uk".  WHOIS lookup made at 13:18:12 23-Dec-2026 
+.com:   No match for domain "ALLABOO.COM". 
+.app:   RDAP HTTP 404 "allaboo.app not found"
+### allvoy
+.co.uk: No match for "allvoy.co.uk".  WHOIS lookup made at 13:18:15 23-Dec-2026 
+.uk:    No match for "allvoy.uk".  WHOIS lookup made at 13:18:17 23-Dec-2026 
+.com:   Domain Name: ALLVOY.COM Creation Date: 2026-02-22T18:25:09Z
+.app:   RDAP HTTP 404 "allvoy.app not found"
+### ourvoy
+.co.uk: No match for "ourvoy.co.uk".  WHOIS lookup made at 13:18:19 23-Dec-2026 
+.uk:    No match for "ourvoy.uk".  WHOIS lookup made at 13:18:21 23-Dec-2026 
+.com:   Domain Name: OURVOY.COM Creation Date: 2024-05-06T14:44:02Z
+.app:   RDAP HTTP 404 "ourvoy.app not found"
+### unavoy
+.co.uk: No match for "unavoy.co.uk".  WHOIS lookup made at 13:18:23 23-Dec-2026 
+.uk:    No match for "unavoy.uk".  WHOIS lookup made at 13:18:25 23-Dec-2026 
+.com:   No match for domain "UNAVOY.COM". 
+.app:   RDAP HTTP 404 "unavoy.app not found"
+### wendful
+.co.uk: No match for "wendful.co.uk".  WHOIS lookup made at 13:18:28 23-Dec-2026 
+.uk:    No match for "wendful.uk".  WHOIS lookup made at 13:18:29 23-Dec-2026 
+.com:   No match for domain "WENDFUL.COM". 
+.app:   RDAP HTTP 404 "wendful.app not found"
+### murmury
+.co.uk: No match for "murmury.co.uk".  WHOIS lookup made at 13:18:32 23-Dec-2026 
+.uk:    No match for "murmury.uk".  WHOIS lookup made at 13:18:34 23-Dec-2026 
+.com:   Domain Name: MURMURY.COM Creation Date: 2026-07-30T18:23:17Z
+.app:   RDAP HTTP 200 
+### kunevo
+.co.uk: No match for "kunevo.co.uk".  WHOIS lookup made at 13:18:36 23-Dec-2026 
+.uk:    No match for "kunevo.uk".  WHOIS lookup made at 13:18:38 23-Dec-2026 
+.com:   Domain Name: KUNEVO.COM Creation Date: 2024-07-29T11:07:26Z
+.app:   RDAP HTTP 404 "kunevo.app not found"
+### pareya
+.co.uk: No match for "pareya.co.uk".  WHOIS lookup made at 13:18:41 23-Dec-2026 
+.uk:    No match for "pareya.uk".  WHOIS lookup made at 13:18:42 23-Dec-2026 
+.com:   Domain Name: PAREYA.COM Creation Date: 2026-01-23T12:24:15Z
+.app:   RDAP HTTP 404 "pareya.app not found"
+### skeino
+.co.uk: No match for "skeino.co.uk".  WHOIS lookup made at 13:18:45 23-Dec-2026 
+.uk:    No match for "skeino.uk".  WHOIS lookup made at 13:18:46 23-Dec-2026 
+.com:   Domain Name: SKEINO.COM Creation Date: 2013-12-09T20:58:27Z
+.app:   RDAP HTTP 404 "skeino.app not found"
+### defensive/variant checks
+eyevoy.co.uk: No match for "eyevoy.co.uk".  
+aivoy.co.uk: No match for "aivoy.co.uk".  
+ivoy.co.uk: Registrar: Cloudflare, Inc. [Tag = CLOUDFLARE] 
+nadora.co.uk: No match for "nadora.co.uk".  
+nodorah.co.uk: No match for "nodorah.co.uk".  
+getnodora.com: No match for domain "GETNODORA.COM".
+nodoraapp.com: No match for domain "NODORAAPP.COM".
+trynodora.com: Domain Name: TRYNODORA.COM
+getayevoy.com: No match for domain "GETAYEVOY.COM".
+nodora.com HTTP check 23-Dec-2026: curl -sL http://nodora.com -> 403

@@ -1,0 +1,495 @@
+# Raw domain lookups, 23-Dec-2026 (Nominet whois.nic.uk for .co.uk/.uk; Verisign whois for .com; Google Registry RDAP for .app)
+## .co.uk batch lookups (name | status | first matching line)
+awayday.co.uk | TAKEN | 123-Reg Limited t/a 123-reg [Tag = 123-REG]
+awaydays.co.uk | TAKEN | Namecheap, Inc. t/a Spaceship [Tag = SPACESHIP]
+jollies.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY]
+gadabout.co.uk | TAKEN | Christopher Clark [Tag = CCLARK]
+jaunt.co.uk | TAKEN | CSC Corporate Domains, Inc [Tag = CSC-CORP-DOMAINS]
+jauntly.co.uk | FREE | No match for "jauntly.co.uk".
+tagalong.co.uk | TAKEN | Alan Drury [Tag = SIGNS]
+bandwagon.co.uk | TAKEN | Graeme Wingate [Tag = GREYWING]
+flotilla.co.uk | TAKEN | iDAQ Limited [Tag = IDAQ]
+muster.co.uk | TAKEN | Easyspace Ltd [Tag = EASYSPACE]
+gangway.co.uk | TAKEN | Stenning Limited t/a Client Domain Management [Tag = DOF]
+hiveplan.co.uk | FREE | No match for "hiveplan.co.uk".
+flockwise.co.uk | FREE | No match for "flockwise.co.uk".
+herdwise.co.uk | TAKEN | Markmonitor Inc. [Tag = MARKMONITOR]
+junto.co.uk | TAKEN | Cloudflare, Inc. [Tag = CLOUDFLARE]
+convoy.co.uk | TAKEN | Dulwich Storage Company Ltd t/a Giraffe.co.uk [Tag = DULWICH]
+posse.co.uk | TAKEN | Garth Piesse [Tag = COHERENT-NZ]
+ayes.co.uk | TAKEN | Garth Piesse [Tag = COHERENT-NZ]
+ayeplan.co.uk | FREE | No match for "ayeplan.co.uk".
+nodwise.co.uk | FREE | No match for "nodwise.co.uk".
+yesplan.co.uk | TAKEN | Gandi [Tag = GANDI]
+sameplan.co.uk | TAKEN | H Smith &amp; Sons (Honingham) Ltd [Tag = SOHGROUP]
+plotline.co.uk | TAKEN | Jonathan Gregory t/a isurveyor.com [Tag = ISURVEYOR]
+mapmates.co.uk | TAKEN | Ionos SE [Tag = 1AND1]
+pinpals.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY]
+outandabout.co.uk | TAKEN | Cloudflare, Inc. [Tag = CLOUDFLARE]
+breakaway.co.uk | TAKEN | Stenning Limited t/a Client Domain Management [Tag = DOF]
+escapade.co.uk | TAKEN | Gandi [Tag = GANDI]
+larkabout.co.uk | TAKEN | Ionos SE [Tag = 1AND1]
+shipshape.co.uk | TAKEN | Abion AB [Tag = ABION]
+cushty.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY]
+ticketyboo.co.uk | TAKEN | 123-Reg Limited t/a 123-reg [Tag = 123-REG]
+yonder.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY]
+wayfellow.co.uk | FREE | No match for "wayfellow.co.uk".
+waymate.co.uk | TAKEN | Team Blue Internet Services UK Limited t/a Team Blue Internet Services Limited t/a LCN [Tag = LCN]
+kinfolk.co.uk | TAKEN | Behrendt Professional Corporation t/a Amazing Domains [Tag = BPC-CA]
+planfolk.co.uk | FREE | No match for "planfolk.co.uk".
+packmates.co.uk | TAKEN | Namecheap, Inc. [Tag = NAMECHEAP-INC]
+grouply.co.uk | TAKEN | Islam Hegazy [Tag = HEGAZY]
+togethr.co.uk | TAKEN | CSC Corporate Domains, Inc [Tag = CSC-CORP-DOMAINS]
+huddlr.co.uk | FREE | No match for "huddlr.co.uk".
+gatherly.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY]
+muckers.co.uk | TAKEN | XNS Registrar B.V. [Tag = XNSREG]
+chumly.co.uk | TAKEN | Fasthosts Internet Ltd [Tag = LIVEDOMAINS]
+offwego.co.uk | TAKEN | Sav.com LLC t/a Sav [Tag = SAV]
+allonsy.co.uk | FREE | No match for "allonsy.co.uk".
+andiamo.co.uk | TAKEN | Fasthosts Internet Ltd [Tag = LIVEDOMAINS]
+wayzo.co.uk | TAKEN | Key-Systems GmbH [Tag = KEY-SYSTEMS-DE]
+plotto.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY]
+hopla.co.uk | TAKEN | Stenning Limited t/a Client Domain Management [Tag = DOF]
+flokk.co.uk | TAKEN | Ascio Technologies Corp. Denmark &ndash; filial af Ascio Technologies Corp. Canada [Tag = ASCIO]
+trovo.co.uk | TAKEN | Team Blue Internet Services UK Limited [Tag = FREEPARKING]
+gruvi.co.uk | FREE | No match for "gruvi.co.uk".
+plano.co.uk | TAKEN | Garth Piesse [Tag = COHERENT-NZ]
+itina.co.uk | TAKEN | Ms Betina Balle t/a VirtualBranding [Tag = VIRTUALADDRESS]
+goyo.co.uk | TAKEN | EuroDNS SA [Tag = EURODNS]
+wayvo.co.uk | TAKEN | Krystal Hosting Ltd [Tag = KRYSTAL]
+crewly.co.uk | TAKEN | Realtime Register BV t/a Axidomains [Tag = AXIDOMAINS]
+squadly.co.uk | TAKEN | Realtime Register BV t/a Axidomains [Tag = AXIDOMAINS]
+clanly.co.uk | FREE | No match for "clanly.co.uk".
+tribeway.co.uk | FREE | No match for "tribeway.co.uk".
+hivey.co.uk | TAKEN | Heart Internet Limited t/a Heart Internet [Tag = HEARTINTERNET]
+herdly.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY]
+flockly.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY]
+wayparty.co.uk | FREE | No match for "wayparty.co.uk".
+plotpals.co.uk | FREE | No match for "plotpals.co.uk".
+yesway.co.uk | TAKEN | Fasthosts Internet Ltd [Tag = LIVEDOMAINS]
+ayeway.co.uk | FREE | No match for "ayeway.co.uk".
+nodtrip.co.uk | FREE | No match for "nodtrip.co.uk".
+holsquad.co.uk | FREE | No match for "holsquad.co.uk".
+crewplan.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY]
+plansquad.co.uk | FREE | No match for "plansquad.co.uk".
+groupmap.co.uk | FREE | No match for "groupmap.co.uk".
+mapcrew.co.uk | FREE | No match for "mapcrew.co.uk".
+hithr.co.uk | FREE | No match for "hithr.co.uk".
+jauntie.co.uk | FREE | No match for "jauntie.co.uk".
+roundabout.co.uk | TAKEN | 123-Reg Limited t/a 123-reg [Tag = 123-REG]
+detourly.co.uk | FREE | No match for "detourly.co.uk".
+shindig.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY]
+hoopla.co.uk | TAKEN | Nom-IQ Limited t/a Com Laude [Tag = NOMIQ]
+frolic.co.uk | TAKEN | Register.com Inc t/a Network Solutions [Tag = NSI-US]
+romp.co.uk | TAKEN | Abion AB [Tag = ABION]
+sojourn.co.uk | TAKEN | Stenning Limited t/a Client Domain Management [Tag = DOF]
+gaggle.co.uk | TAKEN | Michael Burnham t/a Generic Domain [Tag = BURNHAM]
+tallyho.co.uk | TAKEN | Murray Gardener [Tag = MURRAY]
+tallyhoo.co.uk | FREE | No match for "tallyhoo.co.uk".
+offski.co.uk | TAKEN | Bee Internet Ltd [Tag = HALLIWELL]
+righto.co.uk | TAKEN | Rupert Hunt [Tag = PAGEDEVELOPERS]
+rightyho.co.uk | TAKEN | Heart Internet Limited t/a Heart Internet [Tag = HEARTINTERNET]
+caboodle.co.uk | TAKEN | Safenames Ltd [Tag = SAFENAMES]
+covey.co.uk | TAKEN | Pipe Ten Hosting Ltd t/a purely.website [Tag = PIPETEN]
+skein.co.uk | TAKEN | UK-2 Limited t/a UK2 [Tag = UK2NET]
+murmur.co.uk | TAKEN | Cronon GmbH [Tag = CRONON-DE]
+murmuro.co.uk | FREE | No match for "murmuro.co.uk".
+jamboree.co.uk | TAKEN | Hans Lempka [Tag = ALPHADOMAINS]
+kneesup.co.uk | TAKEN | Abion AB [Tag = ABION]
+allsorts.co.uk | TAKEN | Mellow Marsh Software Ltd [Tag = MMSUKNET]
+wahey.co.uk | TAKEN | Abion AB [Tag = ABION]
+wayhey.co.uk | FREE | No match for "wayhey.co.uk".
+huzzah.co.uk | TAKEN | Cloudflare, Inc. [Tag = CLOUDFLARE]
+okeydoke.co.uk | FREE | No match for "okeydoke.co.uk".
+jauntsy.co.uk | FREE | No match for "jauntsy.co.uk".
+jaunto.co.uk | FREE | No match for "jaunto.co.uk".
+jauntr.co.uk | TAKEN | 123-Reg Limited t/a 123-reg [Tag = 123-REG]
+wayfolk.co.uk | FREE | No match for "wayfolk.co.uk".
+flockabout.co.uk | FREE | No match for "flockabout.co.uk".
+gangabout.co.uk | FREE | No match for "gangabout.co.uk".
+crewabout.co.uk | FREE | No match for "crewabout.co.uk".
+herdabout.co.uk | TAKEN | 123-Reg Limited t/a 123-reg [Tag = 123-REG]
+getabout.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY]
+larkly.co.uk | TAKEN | 20i Ltd [Tag = STACK]
+larksome.co.uk | FREE | No match for "larksome.co.uk".
+holsy.co.uk | FREE | No match for "holsy.co.uk".
+holsly.co.uk | FREE | No match for "holsly.co.uk".
+jollyway.co.uk | FREE | No match for "jollyway.co.uk".
+awayly.co.uk | TAKEN | Realtime Register BV t/a Axidomains [Tag = AXIDOMAINS]
+plotwise.co.uk | TAKEN | Team Blue Internet Services UK Limited [Tag = GURUCLOUD]
+mapwise.co.uk | TAKEN | Namecheap, Inc. [Tag = NAMECHEAP-INC]
+kinway.co.uk | TAKEN | Tucows Inc t/a Tucows [Tag = TUCOWS-CA]
+kinly.co.uk | TAKEN | Ionos SE [Tag = 1AND1]
+pactway.co.uk | FREE | No match for "pactway.co.uk".
+nodly.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY]
+ayewise.co.uk | FREE | No match for "ayewise.co.uk".
+ayeup.co.uk | TAKEN | Hosting.com UK Services Ltd t/a Hosting.co.uk [Tag = HOSTINGUK]
+ayely.co.uk | FREE | No match for "ayely.co.uk".
+unanimo.co.uk | FREE | No match for "unanimo.co.uk".
+consensa.co.uk | FREE | No match for "consensa.co.uk".
+herdsy.co.uk | FREE | No match for "herdsy.co.uk".
+flocksy.co.uk | FREE | No match for "flocksy.co.uk".
+wingmate.co.uk | TAKEN | Tucows Inc t/a Tucows [Tag = TUCOWS-CA]
+podplan.co.uk | FREE | No match for "podplan.co.uk".
+podtrip.co.uk | FREE | No match for "podtrip.co.uk".
+gatherround.co.uk | TAKEN | Garth Piesse [Tag = COHERENT-NZ]
+gatherway.co.uk | TAKEN | Ionos SE [Tag = 1AND1]
+roundtable.co.uk | TAKEN | 123-Reg Limited t/a 123-reg [Tag = 123-REG]
+commonplan.co.uk | FREE | No match for "commonplan.co.uk".
+shareplan.co.uk | TAKEN | CSC Corporate Domains, Inc [Tag = CSC-CORP-DOMAINS]
+plotted.co.uk | TAKEN | Hosting.com UK Services Ltd t/a Hosting.co.uk [Tag = HOSTINGUK]
+plansy.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY]
+mapsy.co.uk | TAKEN | Premkumar Veerabadran t/a sitekart [Tag = PREMKUMARV]
+mappo.co.uk | TAKEN | Premkumar Veerabadran t/a sitekart [Tag = PREMKUMARV]
+pindo.co.uk | FREE | No match for "pindo.co.uk".
+joinly.co.uk | TAKEN | 20i Ltd [Tag = STACK]
+joyna.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY]
+togely.co.uk | FREE | No match for "togely.co.uk".
+allio.co.uk | TAKEN | Stenning Limited t/a Client Domain Management [Tag = DOF]
+hiveful.co.uk | FREE | No match for "hiveful.co.uk".
+beehived.co.uk | FREE | No match for "beehived.co.uk".
+swarmly.co.uk | FREE | No match for "swarmly.co.uk".
+squadup.co.uk | TAKEN | Stenning Limited t/a Client Domain Management [Tag = DOF]
+crewup.co.uk | TAKEN | Garth Piesse [Tag = COHERENT-NZ]
+gogang.co.uk | FREE | No match for "gogang.co.uk".
+thegang.co.uk | TAKEN | XNS Registrar B.V. [Tag = XNSREG]
+holspal.co.uk | FREE | No match for "holspal.co.uk".
+holsplan.co.uk | TAKEN | Mythic Beasts Limited [Tag = MYTHIC-BEASTS]
+awaywego.co.uk | TAKEN | Garth Piesse [Tag = COHERENT-NZ]
+letsgetaway.co.uk | TAKEN | 123-Reg Limited t/a 123-reg [Tag = 123-REG]
+wegoing.co.uk | FREE | No match for "wegoing.co.uk".
+showofhands.co.uk | TAKEN | 123-Reg Limited t/a 123-reg [Tag = 123-REG]
+countmein.co.uk | TAKEN | Garth Piesse [Tag = COHERENT-NZ]
+handsup.co.uk | TAKEN | Fasthosts Internet Ltd [Tag = LIVEDOMAINS]
+allaboard.co.uk | TAKEN | webber.ltd t/a DOMAINS FOR SALE [Tag = WEBBER]
+onboarded.co.uk | TAKEN | Tucows Inc t/a Tucows [Tag = TUCOWS-CA]
+gameon.co.uk | TAKEN | Nom-IQ Limited t/a Com Laude [Tag = NOMIQ]
+jollyup.co.uk | TAKEN | Websitebrokers Limited t/a websitebrokers limited [Tag = WEBSITEBROKERS]
+hitheryon.co.uk | FREE | No match for "hitheryon.co.uk".
+yonderly.co.uk | FREE | No match for "yonderly.co.uk".
+wanderfolk.co.uk | TAKEN | Team Blue Internet Services UK Limited t/a Team Blue Internet Services Limited t/a names.co.uk [Tag = NAMESCO]
+waywise.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY]
+gangsy.co.uk | FREE | No match for "gangsy.co.uk".
+ourlot.co.uk | TAKEN | Ionos SE [Tag = 1AND1]
+thelot.co.uk | TAKEN | CSC Corporate Domains, Inc [Tag = CSC-CORP-DOMAINS]
+bunchup.co.uk | FREE | No match for "bunchup.co.uk".
+bunchly.co.uk | TAKEN | Ionos SE [Tag = 1AND1]
+packwise.co.uk | TAKEN | Islam Hegazy [Tag = HEGAZY]
+packly.co.uk | TAKEN | Dynadot, LLC t/a Dynadot [Tag = DYNADOT]
+gangplank.co.uk | TAKEN | Easyspace Ltd [Tag = EASYSPACE]
+allhands.co.uk | TAKEN | Chris Conwell t/a Zycon Domains [Tag = ERWOOD]
+crewmates.co.uk | TAKEN | Greg Findley [Tag = MANTRA]
+kitbag.co.uk | TAKEN | Markmonitor Inc. [Tag = MARKMONITOR]
+holdall.co.uk | TAKEN | CSC Corporate Domains, Inc [Tag = CSC-CORP-DOMAINS]
+comealong.co.uk | TAKEN | Cloudflare, Inc. [Tag = CLOUDFLARE]
+goalong.co.uk | FREE | No match for "goalong.co.uk".
+joinin.co.uk | TAKEN | Mr DJ Wood t/a Domain Names Ltd [Tag = UNFORGETTABLE]
+waybound.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY]
+yonderway.co.uk | FREE | No match for "yonderway.co.uk".
+awaywise.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY]
+clanplan.co.uk | FREE | No match for "clanplan.co.uk".
+partyof.co.uk | FREE | No match for "partyof.co.uk".
+groupgo.co.uk | FREE | No match for "groupgo.co.uk".
+yeswego.co.uk | FREE | No match for "yeswego.co.uk".
+letsjaunt.co.uk | FREE | No match for "letsjaunt.co.uk".
+jauntful.co.uk | FREE | No match for "jauntful.co.uk".
+plotsmith.co.uk | TAKEN | Cloudflare, Inc. [Tag = CLOUDFLARE]
+waysmith.co.uk | TAKEN | Namecheap, Inc. [Tag = NAMECHEAP-INC]
+mapsmith.co.uk | FREE | No match for "mapsmith.co.uk".
+plotboard.co.uk | TAKEN | Cloudflare, Inc. [Tag = CLOUDFLARE]
+huddleway.co.uk | FREE | No match for "huddleway.co.uk".
+flocko.co.uk | FREE | No match for "flocko.co.uk".
+gangle.co.uk | FREE | No match for "gangle.co.uk".
+jolli.co.uk | TAKEN | Mr C Davies t/a parth.cymru [Tag = PARTH]
+jollo.co.uk | FREE | No match for "jollo.co.uk".
+planza.co.uk | TAKEN | 20i Ltd [Tag = STACK]
+plotza.co.uk | FREE | No match for "plotza.co.uk".
+tribely.co.uk | FREE | No match for "tribely.co.uk".
+wayva.co.uk | FREE | No match for "wayva.co.uk".
+matesy.co.uk | FREE | No match for "matesy.co.uk".
+squadgo.co.uk | FREE | No match for "squadgo.co.uk".
+getset.co.uk | TAKEN | Nom-IQ Limited t/a Com Laude [Tag = NOMIQ]
+readyset.co.uk | TAKEN | Garth Piesse [Tag = COHERENT-NZ]
+packup.co.uk | TAKEN | Garth Piesse [Tag = COHERENT-NZ]
+faraway.co.uk | TAKEN | Ionos SE [Tag = 1AND1]
+outly.co.uk | TAKEN | Namecheap, Inc. [Tag = NAMECHEAP-INC]
+gowith.co.uk | TAKEN | Garth Piesse [Tag = COHERENT-NZ]
+inwego.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY]
+flockjoy.co.uk | FREE | No match for "flockjoy.co.uk".
+okeydokey.co.uk | TAKEN | Abion AB [Tag = ABION]
+okidoki.co.uk | TAKEN | Dynadot, LLC t/a Dynadot [Tag = DYNADOT]
+hunkydory.co.uk | TAKEN | Peter Morgan t/a Domain For sale pete@pete.co.uk [Tag = MIRACLE]
+tickety.co.uk | TAKEN | HWYL LTD [Tag = HWYL]
+yondr.co.uk | TAKEN | Jonathan Gregory t/a isurveyor.com [Tag = ISURVEYOR]
+hither.co.uk | TAKEN | ANY-Web Limited [Tag = WEBHOUND]
+thither.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY]
+wayfarer.co.uk | TAKEN | Abion AB [Tag = ABION]
+waylark.co.uk | TAKEN | Cloudflare, Inc. [Tag = CLOUDFLARE]
+larkway.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY]
+jollyhols.co.uk | TAKEN | UK-2 Limited t/a UK2 [Tag = UK2NET]
+holsmate.co.uk | FREE | No match for "holsmate.co.uk".
+holsmates.co.uk | FREE | No match for "holsmates.co.uk".
+kinfolks.co.uk | FREE | No match for "kinfolks.co.uk".
+## batch 4 (.co.uk + .com)
+gangaway.co.uk | FREE | No match for "gangaway.co.uk". | com TAKEN
+crewaway.co.uk | FREE | No match for "crewaway.co.uk". | com TAKEN
+flockaway.co.uk | FREE | No match for "flockaway.co.uk". | com TAKEN
+jauntway.co.uk | FREE | No match for "jauntway.co.uk". | com FREE
+wayflock.co.uk | FREE | No match for "wayflock.co.uk". | com TAKEN
+awaygang.co.uk | FREE | No match for "awaygang.co.uk". | com FREE
+jauntgang.co.uk | FREE | No match for "jauntgang.co.uk". | com FREE
+hiveaway.co.uk | TAKEN | Tucows Inc t/a Tucows [Tag = TUCOWS-CA] | com TAKEN
+herdaway.co.uk | FREE | No match for "herdaway.co.uk". | com TAKEN
+clanaway.co.uk | FREE | No match for "clanaway.co.uk". | com TAKEN
+matesaway.co.uk | TAKEN | Cloudflare, Inc. [Tag = CLOUDFLARE] | com TAKEN
+holsgang.co.uk | FREE | No match for "holsgang.co.uk". | com FREE
+jollygang.co.uk | FREE | No match for "jollygang.co.uk". | com TAKEN
+allaway.co.uk | TAKEN | UK-2 Limited t/a UK2 [Tag = UK2NET] | com TAKEN
+nodaway.co.uk | FREE | No match for "nodaway.co.uk". | com TAKEN
+plotaway.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | com TAKEN
+mapaway.co.uk | FREE | No match for "mapaway.co.uk". | com TAKEN
+okeydo.co.uk | FREE | No match for "okeydo.co.uk". | com TAKEN
+ayeaye.co.uk | TAKEN | Mark Adams t/a 3DWeb.co.uk [Tag = 3DWEB] | com TAKEN
+jauntee.co.uk | FREE | No match for "jauntee.co.uk". | com TAKEN
+jauntio.co.uk | FREE | No match for "jauntio.co.uk". | com TAKEN
+wayhive.co.uk | FREE | No match for "wayhive.co.uk". | com TAKEN
+flockplan.co.uk | TAKEN | Fasthosts Internet Ltd [Tag = LIVEDOMAINS] | com TAKEN
+gangplan.co.uk | FREE | No match for "gangplan.co.uk". | com TAKEN
+plangang.co.uk | FREE | No match for "plangang.co.uk". | com TAKEN
+crewjaunt.co.uk | FREE | No match for "crewjaunt.co.uk". | com FREE
+flockday.co.uk | TAKEN | GoDaddy.com, LLC. [Tag = GODADDY] | com TAKEN
+squadaway.co.uk | FREE | No match for "squadaway.co.uk". | com TAKEN
+wherenext.co.uk | TAKEN | Mark Adams t/a 3DWeb.co.uk [Tag = 3DWEB] | com TAKEN
+whereto.co.uk | TAKEN | Garth Piesse [Tag = COHERENT-NZ] | com TAKEN
+## batch 5 (.co.uk + .com)
+allabroad.co.uk | Registrar: | .com: Domain Name: ALLABROAD.COM
+gangabroad.co.uk | No match for "gangabroad.co.uk". | .com: No match for domain "GANGABROAD.COM".
+crewabroad.co.uk | No match for "crewabroad.co.uk". | .com: Domain Name: CREWABROAD.COM
+matesabroad.co.uk | No match for "matesabroad.co.uk". | .com: Domain Name: MATESABROAD.COM
+gangaboard.co.uk | No match for "gangaboard.co.uk". | .com: No match for domain "GANGABOARD.COM".
+crewaboard.co.uk | No match for "crewaboard.co.uk". | .com: Domain Name: CREWABOARD.COM
+flockaboard.co.uk | No match for "flockaboard.co.uk". | .com: No match for domain "FLOCKABOARD.COM".
+awaymates.co.uk | No match for "awaymates.co.uk". | .com: Domain Name: AWAYMATES.COM
+groupaway.co.uk | No match for "groupaway.co.uk". | .com: Domain Name: GROUPAWAY.COM
+holibuddy.co.uk | No match for "holibuddy.co.uk". | .com: Domain Name: HOLIBUDDY.COM
+nodplan.co.uk | No match for "nodplan.co.uk". | .com: Domain Name: NODPLAN.COM
+thumbsy.co.uk | No match for "thumbsy.co.uk". | .com: Domain Name: THUMBSY.COM
+ayeteam.co.uk | No match for "ayeteam.co.uk". | .com: Domain Name: AYETEAM.COM
+plotbuddy.co.uk | No match for "plotbuddy.co.uk". | .com: Domain Name: PLOTBUDDY.COM
+## TLD checks (first pass; .app column in this pass failed - whois.nic.google does not resolve, superseded by RDAP below)
+jauntly | .uk FREE | .com TAKEN | .app UNK:whois: whois.nic.google: nodename nor servname provided, or not known: Invalid argument 
+wayfolk | .uk FREE | .com TAKEN | .app UNK:whois: whois.nic.google: nodename nor servname provided, or not known: Invalid argument 
+flockabout | .uk FREE | .com TAKEN | .app UNK:whois: whois.nic.google: nodename nor servname provided, or not known: Invalid argument 
+gangabout | .uk FREE | .com FREE | .app UNK:whois: whois.nic.google: nodename nor servname provided, or not known: Invalid argument 
+crewabout | .uk FREE | .com TAKEN | .app UNK:whois: whois.nic.google: nodename nor servname provided, or not known: Invalid argument 
+okeydoke | .uk FREE | .com TAKEN | .app UNK:whois: whois.nic.google: nodename nor servname provided, or not known: Invalid argument 
+wayhey | .uk FREE | .com TAKEN | .app UNK:whois: whois.nic.google: nodename nor servname provided, or not known: Invalid argument 
+ayeplan | .uk FREE | .com TAKEN | .app UNK:whois: whois.nic.google: nodename nor servname provided, or not known: Invalid argument 
+ayeway | .uk FREE | .com TAKEN | .app UNK:whois: whois.nic.google: nodename nor servname provided, or not known: Invalid argument 
+hiveplan | .uk FREE | .com TAKEN | .app UNK:whois: whois.nic.google: nodename nor servname provided, or not known: Invalid argument 
+flockwise | .uk FREE | .com TAKEN | .app UNK:whois: whois.nic.google: nodename nor servname provided, or not known: Invalid argument 
+planfolk | .uk FREE | .com TAKEN | .app UNK:whois: whois.nic.google: nodename nor servname provided, or not known: Invalid argument 
+consensa | .uk FREE | .com TAKEN | .app UNK:whois: whois.nic.google: nodename nor servname provided, or not known: Invalid argument 
+allonsy | .uk FREE | .com TAKEN | .app UNK:whois: whois.nic.google: nodename nor servname provided, or not known: Invalid argument 
+holsmates | .uk FREE | .com FREE | .app UNK:whois: whois.nic.google: nodename nor servname provided, or not known: Invalid argument 
+jollyway | .uk FREE | .com TAKEN | .app UNK:whois: whois.nic.google: nodename nor servname provided, or not known: Invalid argument 
+groupgo | .uk FREE | .com TAKEN | .app UNK:whois: whois.nic.google: nodename nor servname provided, or not known: Invalid argument 
+partyof | .uk FREE | .com TAKEN | .app UNK:whois: whois.nic.google: nodename nor servname provided, or not known: Invalid argument 
+bunchup | .uk FREE | .com TAKEN | .app UNK:whois: whois.nic.google: nodename nor servname provided, or not known: Invalid argument 
+goalong | .uk FREE | .com TAKEN | .app UNK:whois: whois.nic.google: nodename nor servname provided, or not known: Invalid argument 
+yeswego | .uk FREE | .com TAKEN | .app UNK:whois: whois.nic.google: nodename nor servname provided, or not known: Invalid argument 
+letsjaunt | .uk FREE | .com TAKEN | .app UNK:whois: whois.nic.google: nodename nor servname provided, or not known: Invalid argument 
+jaunto | .uk FREE | .com TAKEN | .app UNK:whois: whois.nic.google: nodename nor servname provided, or not known: Invalid argument 
+flocko | .uk FREE | .com TAKEN | .app UNK:whois: whois.nic.google: nodename nor servname provided, or not known: Invalid argument 
+pactway | .uk FREE | .com TAKEN | .app UNK:whois: whois.nic.google: nodename nor servname provided, or not known: Invalid argument 
+huddleway | .uk FREE | .com TAKEN | .app UNK:whois: whois.nic.google: nodename nor servname provided, or not known: Invalid argument 
+wayfellow | .uk FREE | .com TAKEN | .app UNK:whois: whois.nic.google: nodename nor servname provided, or not known: Invalid argument 
+podplan | .uk TAKEN | .com TAKEN | .app UNK:whois: whois.nic.google: nodename nor servname provided, or not known: Invalid argument 
+gruvi | .uk FREE | .com TAKEN | .app UNK:whois: whois.nic.google: nodename nor servname provided, or not known: Invalid argument 
+matesy | .uk FREE | .com TAKEN | .app UNK:whois: whois.nic.google: nodename nor servname provided, or not known: Invalid argument 
+commonplan | .uk FREE | .com TAKEN | .app UNK:whois: whois.nic.google: nodename nor servname provided, or not known: Invalid argument 
+unanimo | .uk FREE | .com TAKEN | .app UNK:whois: whois.nic.google: nodename nor servname provided, or not known: Invalid argument 
+mapcrew | .uk FREE | .com TAKEN | .app UNK:whois: whois.nic.google: nodename nor servname provided, or not known: Invalid argument 
+jauntie | .uk FREE | .com TAKEN | .app UNK:whois: whois.nic.google: nodename nor servname provided, or not known: Invalid argument 
+## .app RDAP first pass
+jauntly.app | TAKEN (RDAP 200, registration: )
+wayfolk.app | TAKEN (RDAP 200, registration: )
+flockabout.app | FREE ("flockabout.app not found")
+gangabout.app | FREE ("gangabout.app not found")
+crewabout.app | FREE ("crewabout.app not found")
+okeydoke.app | TAKEN (RDAP 200, registration: )
+wayhey.app | TAKEN (RDAP 200, registration: )
+ayeplan.app | FREE ("ayeplan.app not found")
+ayeway.app | FREE ("ayeway.app not found")
+hiveplan.app | FREE ("hiveplan.app not found")
+flockwise.app | UNK 429
+planfolk.app | FREE ("planfolk.app not found")
+consensa.app | TAKEN (RDAP 200, registration: )
+allonsy.app | TAKEN (RDAP 200, registration: )
+holsmates.app | FREE ("holsmates.app not found")
+jollyway.app | FREE ("jollyway.app not found")
+groupgo.app | TAKEN (RDAP 200, registration: )
+partyof.app | TAKEN (RDAP 200, registration: )
+bunchup.app | FREE ("bunchup.app not found")
+goalong.app | TAKEN (RDAP 200, registration: )
+yeswego.app | FREE ("yeswego.app not found")
+letsjaunt.app | UNK 429
+jaunto.app | TAKEN (RDAP 200, registration: )
+flocko.app | TAKEN (RDAP 200, registration: )
+pactway.app | FREE ("pactway.app not found")
+huddleway.app | FREE ("huddleway.app not found")
+wayfellow.app | TAKEN (RDAP 200, registration: )
+podplan.app | TAKEN (RDAP 200, registration: )
+gruvi.app | TAKEN (RDAP 200, registration: )
+matesy.app | FREE ("matesy.app not found")
+commonplan.app | FREE ("commonplan.app not found")
+unanimo.app | TAKEN (RDAP 200, registration: )
+mapcrew.app | UNK 429
+jauntie.app | FREE ("jauntie.app not found")
+## TLD second pass
+gangaway | .uk: No match for "gangaway.uk". | .com: Domain Name: GANGAWAY.COM | .app RDAP HTTP 404
+gangaboard | .uk: No match for "gangaboard.uk". | .com: No match for domain "GANGABOARD.COM". | .app RDAP HTTP 404
+flockaboard | .uk: No match for "flockaboard.uk". | .com: No match for domain "FLOCKABOARD.COM". | .app RDAP HTTP 404
+gangabroad | .uk: No match for "gangabroad.uk". | .com: No match for domain "GANGABROAD.COM". | .app RDAP HTTP 404
+awaymates | .uk: No match for "awaymates.uk". | .com: Domain Name: AWAYMATES.COM | .app RDAP HTTP 404
+holsy | .uk: No match for "holsy.uk". | .com: Domain Name: HOLSY.COM | .app RDAP HTTP 404
+squadaway | .uk: No match for "squadaway.uk". | .com: Domain Name: SQUADAWAY.COM | .app RDAP HTTP 404
+mapaway | .uk: No match for "mapaway.uk". | .com: Domain Name: MAPAWAY.COM | .app RDAP HTTP 404
+crewaway | .uk: No match for "crewaway.uk". | .com: Domain Name: CREWAWAY.COM | .app RDAP HTTP 404
+awaygang | .uk: No match for "awaygang.uk". | .com: No match for domain "AWAYGANG.COM". | .app RDAP HTTP 404
+## Final shortlist verification
+=== gangaboard
+co.uk: No match for "gangaboard.co.uk". / WHOIS lookup made at 12:49:12 23-Dec-2026
+uk: No match for "gangaboard.uk".
+com: No match for domain "GANGABOARD.COM".
+app: RDAP HTTP 404 "gangaboard.app not found"
+=== gangaway
+co.uk: No match for "gangaway.co.uk". / WHOIS lookup made at 12:49:17 23-Dec-2026
+uk: No match for "gangaway.uk".
+com: Domain Name: GANGAWAY.COM
+app: RDAP HTTP 404 "gangaway.app not found"
+=== holsmates
+co.uk: No match for "holsmates.co.uk". / WHOIS lookup made at 12:49:22 23-Dec-2026
+uk: No match for "holsmates.uk".
+com: No match for domain "HOLSMATES.COM".
+app: RDAP HTTP 404 "holsmates.app not found"
+=== flockaboard
+co.uk: No match for "flockaboard.co.uk". / WHOIS lookup made at 12:49:26 23-Dec-2026
+uk: No match for "flockaboard.uk".
+com: No match for domain "FLOCKABOARD.COM".
+app: RDAP HTTP 404 "flockaboard.app not found"
+=== gangabout
+co.uk: No match for "gangabout.co.uk". / WHOIS lookup made at 12:49:31 23-Dec-2026
+uk: No match for "gangabout.uk".
+com: No match for domain "GANGABOUT.COM".
+app: RDAP HTTP 404 "gangabout.app not found"
+=== awaygang
+co.uk: No match for "awaygang.co.uk". / WHOIS lookup made at 12:49:36 23-Dec-2026
+uk: No match for "awaygang.uk".
+com: No match for domain "AWAYGANG.COM".
+app: RDAP HTTP 404 "awaygang.app not found"
+=== gangabroad
+co.uk: No match for "gangabroad.co.uk". / WHOIS lookup made at 12:49:41 23-Dec-2026
+uk: No match for "gangabroad.uk".
+com: No match for domain "GANGABROAD.COM".
+app: RDAP HTTP 404 "gangabroad.app not found"
+=== okeydoke
+co.uk: No match for "okeydoke.co.uk". / WHOIS lookup made at 12:49:45 23-Dec-2026
+uk: No match for "okeydoke.uk".
+com: Domain Name: OKEYDOKE.COM
+app: RDAP HTTP 200 
+=== ayeplan
+co.uk: No match for "ayeplan.co.uk". / WHOIS lookup made at 12:49:50 23-Dec-2026
+uk: No match for "ayeplan.uk".
+com: Domain Name: AYEPLAN.COM
+app: RDAP HTTP 404 "ayeplan.app not found"
+=== flockabout
+co.uk: No match for "flockabout.co.uk". / WHOIS lookup made at 12:49:55 23-Dec-2026
+uk: No match for "flockabout.uk".
+com: Domain Name: FLOCKABOUT.COM
+app: RDAP HTTP 404 "flockabout.app not found"
+=== jollyway
+co.uk: No match for "jollyway.co.uk". / WHOIS lookup made at 12:50:00 23-Dec-2026
+uk: No match for "jollyway.uk".
+com: Domain Name: JOLLYWAY.COM
+app: RDAP HTTP 404 "jollyway.app not found"
+=== hiveplan
+co.uk: No match for "hiveplan.co.uk". / WHOIS lookup made at 12:50:04 23-Dec-2026
+uk: No match for "hiveplan.uk".
+com: Domain Name: HIVEPLAN.COM
+app: RDAP HTTP 404 "hiveplan.app not found"
+=== crewabout
+co.uk: No match for "crewabout.co.uk". / WHOIS lookup made at 12:50:09 23-Dec-2026
+uk: No match for "crewabout.uk".
+com: Domain Name: CREWABOUT.COM
+app: RDAP HTTP 404 "crewabout.app not found"
+=== squadaway
+co.uk: No match for "squadaway.co.uk". / WHOIS lookup made at 12:50:14 23-Dec-2026
+uk: No match for "squadaway.uk".
+com: Domain Name: SQUADAWAY.COM
+app: RDAP HTTP 404 "squadaway.app not found"
+=== holsy
+co.uk: No match for "holsy.co.uk". / WHOIS lookup made at 12:50:18 23-Dec-2026
+uk: No match for "holsy.uk".
+com: Domain Name: HOLSY.COM
+app: RDAP HTTP 404 "holsy.app not found"
+## App Store GB (iTunes Search API, top 5 results)
+okeydoke => Okey Doke! [Entertainment]; Okey Online [Games]; Çanak Okey Plus [Games]; 101 Yuzbir Okey [Games]; Okey Pro [Games]
+gangaway => Pathao [Travel]; Delhi Metro Interactive Map [Navigation]; The Ganges [Food & Drink]; Bharat Gangaram [Food & Drink]; Sangam 1 Restaurant [Food & Drink]
+gangabout => Gangasagar Mela Sahayata [Travel]; Maa Ganga Asthi Visarjan Yojna [Utilities]
+flockabout => Chicken Scratch: Flock Tracker [Lifestyle]
+ayeway => Amway Xperience [Education]
+ayeplan => Anaplan [Business]; MEMOplanner Go [Medical]
+hiveplan => DrawPlan: 3D Floor Plan & AI [Productivity]; RoomScan Classic [Utilities]; PlanUp [Business]; Homestyler -House design 3D [Lifestyle]; Hive® Game [Games]
+planfolk => Routine Planner - Daily Tasks [Productivity]; PlanUp [Business]; eezy: your mood driven planner [Lifestyle]; Paper Planner, Diary, Calendar [Productivity]; Daily Planner, To-Do List [Productivity]
+holsmates => Chunkr [Social Networking]; Hoco: Sublets & Roommates [Lifestyle]; JoinMaison [Lifestyle]; Hospersa Members [Social Networking]
+jollyway => Giant Bradley's Sweet Shop [Shopping]; Sweet Candy - Puzzle Mania [Games]; Puffing Billy 2023 [Social Networking]; Pinkfong Christmas Fun [Education]
+huddleway => Colonels [Food & Drink]
+flockaway => Flock Away: Bird Escape [Games]; Flock Away! [Games]; Lucky House [Food & Drink]
+wayflock => Wayflock: Group Trip Planner [Travel]; DClock - Digital Flip Clock [Reference]; flipclock [Utilities]
+bunchup => 
+crewabout => RosterBuster Airline Crew App [Business]; Crew Access Mobile [Productivity]; Yachting World Magazine UK [Lifestyle]; eCrew [Business]; Liveforce [Utilities]
+wayhey => 
+pactway => Vowmark [Lifestyle]; Contract Maker - Legal Docs [Business]; Quko: Agreements in seconds [Business]; DreamFolks Partner [Travel]; Promise Page [Lifestyle]
+commonplan => IEP Goals & Objectives w Common Core Standards II [Education]; Common Sense Media Events [Business]; PRAXIS VALUES [Education]; Elsy: Shared Collections [Lifestyle]
+matesy => MateUnity - odoo [Business]; Coty [Business]
+flockwise => Flockwise-app [Reference]; Herdwatch Livestock Management [Productivity]; Birdwatch Magazine [Lifestyle]
+awaygang => Football bingo (by away stand) [Sports]; OffSide – Leagues & Cups [Sports]
+crewaway => Celebrity Cruises [Travel]; Click&Boat – Yacht Charters [Travel]; Yachting World Magazine UK [Lifestyle]; Cruise Tycoon: Simulator [Games]
+nodaway => West Nodaway Rockets [Education]; Nodaway-Holt R-VII MO [Education]; South Nodaway R-IV District [Education]
+herdaway => Come Bye: Sheepdog Herding [Games]; Cattle Trail: Herding Dog [Games]; Cows and Boys [Games]
+clanaway => Clan Away: Group Trip Helper [Travel]; Chest Simulator Clicker for CR [Games]; Clashtasia - Base layout link [Entertainment]; War Report for Clash of Clans [Entertainment]
+squadaway => Squad Alpha - Action Shooting [Games]; Futnet - FC 25 Cards & Squads [Sports]
+mapaway => MAPS.ME: Offline Maps, GPS Nav [Travel]; CityMaps2Go Pro  Offline Maps [Travel]; MapChart App [Graphics & Design]; UK Map [Navigation]; Maps of our World [Games]
+holsy => 
+tribeway => Clannit [Social Networking]; Amway Xperience [Education]; BLAKELEY [Shopping]; CIC Tribe [Business]
+yeswego => Plan WeGo - AI Travel Planner [Travel]; Yepngo [Social Networking]; Laker Life [Education]; Go Oswego [Business]
+gruvi => Gruvi [Lifestyle]; Condomínio | Área do condômino [Productivity]; Grubhub: Food Delivery [Food & Drink]; Condfy [Utilities]; Grooves - Rate Music [Social Networking]
+consensa => VerifiCasa - Imobiliare sigure [Lifestyle]; Comuna Gardani [Lifestyle]; CalmaMente [Health & Fitness]; Comuna Sarasau [Lifestyle]
+allonsy => Allons Y [Book]; Loafy: Sourdough Bread Baking [Food & Drink]; AllEasyWay [Social Networking]; Cerebro: AI Dictation Keyboard [Productivity]
+## Companies House search (top 3 results)
+gangaway => NO RESULTS
+gangabout => NO RESULTS
+flockabout => NO RESULTS
+ayeway => NO RESULTS
+ayeplan => NO RESULTS
+hiveplan => NO RESULTS
+holsmates => NO RESULTS
+jollyway => JOLLY WAY LIMITED (07887635 - Dissolved on 30 July 2013)
+bunchup => NO RESULTS
+crewabout => NO RESULTS
+wayhey => WAYHEY LTD (15993582 - Incorporated on 2 October 2024)
+pactway => NO RESULTS
+commonplan => NO RESULTS
+matesy => MATESYS LP (SL031591 - Registered on 31 May 2017)
+awaygang => NO RESULTS
+crewaway => NO RESULTS
+herdaway => HERD AWAY LTD (15794897 - Dissolved on 25 November 2025)
+squadaway => NO RESULTS
+mapaway => NO RESULTS
+holsy => NO RESULTS
+tribeway => TRIBEWAY LIMITED (01984123 - Dissolved on 2 February 2016)
+okeydoke => OKEYDOKEY HR SOLUTIONS LIMITED (05322672 - Dissolved on 15 February 2022) ; OKEY DOKEY LIMITED (08912829 - Incorporated on 26 February 2014) ; OKEY DOKEY DEVELOPMENTS LIMITED (17122559 - Incorporated on 27 March 2026)
+flockaway => FLOCK AWAY LIMITED (11381575 - Dissolved on 29 October 2019)
+huddleway => NO RESULTS
+planfolk => NO RESULTS
